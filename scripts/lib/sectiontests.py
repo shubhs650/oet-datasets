@@ -40,7 +40,7 @@ def make_tests(name: str, generate_module, label_fn):
             with tempfile.TemporaryDirectory() as tmp:
                 t = pathlib.Path(tmp)
                 sectiongen.run(obs_path, here / "sources.json", generate_module.CONFIG,
-                               t / "d.json", t / "v.json", t / "r.md")
+                               t / "d.json", t / "v.json", t / "r.md", getattr(generate_module, "EDITION_NOTE", ""))
                 self.assertEqual((t / "d.json").read_text(encoding="utf-8"), dataset_path.read_text(encoding="utf-8"))
                 self.assertEqual((t / "v.json").read_text(encoding="utf-8"),
                                  verification_path.read_text(encoding="utf-8"))

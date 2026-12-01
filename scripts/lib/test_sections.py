@@ -97,6 +97,7 @@ class Labels(unittest.TestCase):
             "SC 200": ("ISSC 200", "ISSC"), "HB 150": ("ISHB 150", "ISHB"), "WB 600": ("ISWB 600", "ISWB"),
             "LC 75": ("ISLC 75", "ISLC"), "JC 100": ("ISJC 100", "ISJC"), "LB 75": ("ISLB 75", "ISLB"),
             "ISA 50X50X6": ("ISA 50X50X6", "ISA equal"), "ISA 200X100X10": ("ISA 200X100X10", "ISA unequal"),
+            "HB 150 @ 30.6": ("ISHB 150 @ 30.6", "ISHB"), "ISHB 150 @30.6": ("ISHB 150 @ 30.6", "ISHB"),
         }
         for text, want in cases.items():
             self.assertEqual(s.is_designation(text), want, text)

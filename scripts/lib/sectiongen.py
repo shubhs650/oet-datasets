@@ -1,7 +1,8 @@
 """Build a section.<region> dataset, its verification file and REVIEW.md from committed observations.
 
 Used by scripts/section.<region>/generate.py, which supplies the dataset metadata (CONFIG).
-Rule (no value is typed by hand): see sections.consensus. Kept rows carry the printed text of the
+Rule (no value is typed by hand): see sections.consensus. Sources marked "compareOnly" in sources.json
+are left out of the consensus and compared with the kept rows in REVIEW.md. Kept rows carry the printed text of the
 highest-precedence agreeing source in srcValue and verifiedBy = CONFIG['verifier'].
 """
 from __future__ import annotations
@@ -50,9 +51,19 @@ def area_flags(obs: list[dict]) -> list[dict]:
     return out
 
 
+def compare_ids(sources: dict) -> list[str]:
+    """Sources marked "compareOnly" in sources.json: reported in REVIEW.md, never counted by consensus."""
+    return [s["id"] for s in sources["sources"] if s.get("compareOnly")]
+
+
 def build(obs: list[dict], sources: dict, cfg: dict):
     prec = {s["id"]: s["precedence"] for s in sources["sources"]}
-    acc, rev = consensus(obs, prec)
+    cmp_ids = set(compare_ids(sources))
+    acc, rev = consensus([o for o in obs if o["source"] not in cmp_ids], prec)
+    for r in rev:  # show what a comparison source prints for a left-out designation (information only)
+        for o in obs:
+            if o["source"] in cmp_ids and o["designation"] == r["designation"]:
+                r["values"].setdefault(f"{o['source']} (comparison)", o["massText"])
     key = _sort_key(cfg["seriesOrder"])
     acc.sort(key=key)
     rev.sort(key=key)
@@ -80,7 +91,36 @@ def build(obs: list[dict], sources: dict, cfg: dict):
     return dataset, verification, acc, rev
 
 
-def review_md(cfg: dict, obs: list[dict], acc: list[dict], rev: list[dict], extra: str = "") -> str:
+def comparison_md(sid: str, title: str, obs: list[dict], acc: list[dict], rev: list[dict], cfg: dict) -> list[str]:
+    """REVIEW.md section: kept rows against a comparison-only source, and what only that source prints."""
+    theirs: dict[str, list[dict]] = {}
+    for o in obs:
+        if o["source"] == sid:
+            theirs.setdefault(o["designation"], []).append(o)
+    same, differ, missing = 0, [], 0
+    for a in acc:
+        os_ = theirs.get(a["designation"])
+        if not os_:
+            missing += 1
+        elif all(agrees(a["obs"], o) for o in os_):
+            same += 1
+        else:
+            differ.append((a, os_))
+    ours = {a["designation"] for a in acc} | {r["designation"] for r in rev}
+    only = sorted((os_[0] for d, os_ in theirs.items() if d not in ours), key=_sort_key(cfg["seriesOrder"]))
+    L = [f"## Comparison with {sid}: {title} (not counted)", "",
+         f"Of the {len(acc)} kept rows, {same} print the same mass in {sid}, {len(differ)} a different one "
+         f"(listed), and {missing} were not read from it.", "",
+         f"| designation | kept | {sid} |", "| --- | --- | --- |"]
+    for a, os_ in differ:
+        L.append(f"| {a['designation']} | {a['massText']} {a['unit']} | {' / '.join(o['massText'] for o in os_)} |")
+    L += ["", f"Designations read only from {sid}: "
+          + (", ".join(f"{o['designation']} ({o['massText']})" for o in only) or "none") + ".", ""]
+    return L
+
+
+def review_md(cfg: dict, obs: list[dict], acc: list[dict], rev: list[dict], extra: str = "",
+              sources: dict | None = None) -> str:
     by_series: dict[str, int] = {}
     for a in acc:
         by_series[a["series"]] = by_series.get(a["series"], 0) + 1
@@ -102,6 +142,12 @@ def review_md(cfg: dict, obs: list[dict], acc: list[dict], rev: list[dict], extr
             d = [f"{s}: {t}" for s, t in a["dissent"].items()]
             d += [f"{s}: {' / '.join(t)} (contradicts itself)" for s, t in a["selfConflict"].items()]
             L.append(f"| {a['designation']} | {a['massText']} {a['unit']} ({'+'.join(a['agree'])}) | {', '.join(d)} |")
+    L.append("")
+    for src in (sources or {}).get("sources", []):
+        if src.get("compareOnly"):
+            L += comparison_md(src["id"], src.get("short", src["title"]), obs, acc, rev, cfg)
+    if L[-1] == "":
+        L.pop()
     flags = area_flags(obs)
     L += ["", "## Printed mass vs 0.785 x printed area beyond rounding + 1 %", "",
           "Information only (some sections are rolled to a different density basis or have rounded areas); "
@@ -131,7 +177,7 @@ def run(obs_path, sources_path, cfg, dataset_path, verification_path, review_pat
     write_json(dataset_path, dataset)
     write_json(verification_path, verification)
     with open(review_path, "w", encoding="utf-8") as fh:
-        fh.write(review_md(cfg, obs, acc, rev, extra_review))
+        fh.write(review_md(cfg, obs, acc, rev, extra_review, sources))
     print(f"{cfg['name']}: {len(acc)} rows kept, {len(rev)} left out -> {dataset_path}")
     return dataset, acc, rev
 

@@ -16,11 +16,11 @@ verification/<name>.json    second-source spot-check rows used by tests
 
 ## Datasets (see Tonnage docs/DATASETS.md)
 
-Available: `pipe.b36` 1.0.0, `tube.tema` 1.0.0 and `bolting.b165` 1.0.0 (computed, dimensions only), `flange.texasflange` 1.0.0, `fitting.b169` 1.0.0, `section.eu` 1.0.0 and `section.us` 1.0.0 (transcribed). Provenance in `scripts/<name>/SOURCE.md`, open items in `scripts/<name>/REVIEW.md`. `section.is` has scripts but no dataset yet (see `scripts/section.is/REVIEW.md`).
+Available: `pipe.b36` 1.0.0, `tube.tema` 1.0.0 and `bolting.b165` 1.0.0 (computed, dimensions only), `flange.texasflange` 1.0.0, `fitting.b169` 1.0.0, `section.eu` 1.0.0, `section.us` 1.0.0 and `section.is` 1.0.0 (IS 808:1989) (transcribed). Provenance in `scripts/<name>/SOURCE.md`, open items in `scripts/<name>/REVIEW.md`.
 
 Planned:
 
-`flange.<second>` · `section.is` · `preset.*` · `rules.supports` · `heads.blank` · `stress.sec2d-small` · `materials`
+`flange.<second>` · `preset.*` · `rules.supports` · `heads.blank` · `stress.sec2d-small` · `materials`
 
 ## Rules
 

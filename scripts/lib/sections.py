@@ -160,11 +160,13 @@ _IS_SERIES = ("MCP", "MB", "MC", "JB", "LB", "WB", "SC", "HB", "JC", "LC")
 
 def is_designation(text: str) -> tuple[str, str] | None:
     """Indian Standard label and series: ISMB 200, ISMC 75, ISMCP 200, ISJB/ISLB/ISWB/ISSC/ISHB,
-    ISJC/ISLC, ISA 50X50X6 (equal) / ISA 200X100X10 (unequal)."""
+    ISJC/ISLC, ISA 50X50X6 (equal) / ISA 200X100X10 (unequal). IS 808 rolls some sizes heavier from the
+    same rolls (marked *, 'mass should be mentioned while ordering'): labelled by mass, ISHB 150 @ 30.6."""
     t = re.sub(r"\s+", " ", (text or "").replace(" ", " ")).strip().upper()
-    m = re.fullmatch(r"(?:IS)?(" + "|".join(_IS_SERIES) + r")\s*(\d+)", t)
+    m = re.fullmatch(r"(?:IS)?(" + "|".join(_IS_SERIES) + r")\s*(\d+)(?:\s*@\s*(\d+(?:\.\d+)?))?", t)
     if m:
-        return f"IS{m.group(1)} {m.group(2)}", f"IS{m.group(1)}"
+        heavier = f" @ {m.group(3)}" if m.group(3) else ""  # heavier rolling of the same size, by mass
+        return f"IS{m.group(1)} {m.group(2)}{heavier}", f"IS{m.group(1)}"
     m = re.fullmatch(r"(?:ISA|L)\s*(" + _DIM + ")" + _X + "(" + _DIM + ")" + _X + "(" + _DIM + ")", t)
     if m:
         a, b, th = (_dim(g) for g in m.groups())
