@@ -10,7 +10,7 @@ for f in sorted((root / "datasets").glob("*.json")):
     d = json.loads(f.read_text())
     validate(d, schema)
     cols = d["columns"]
-    keycols = [c for c in cols if c in ("nps", "cls", "type", "schedule", "od", "wall", "odIn", "bwg", "designation", "key", "spec", "form")]
+    keycols = [c for c in cols if c in ("nps", "cls", "type", "schedule", "od", "wall", "odIn", "bwg", "designation", "key", "spec", "form", "id")]
     seen = set()
     for i, r in enumerate(d["rows"]):
         if len(r) != len(cols):

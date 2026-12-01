@@ -1,0 +1,29 @@
+{
+  "name": "heads.blank",
+  "version": "1.0.0",
+  "kind": "preset",
+  "source": "Head blank-diameter and forming-thinning factors of Tonnage KERNEL §2.1 (ADR-0020), extracted by scripts/heads.blank and checked against the kernel's DEFAULT_HEAD_BLANK",
+  "sourceUrl": "https://github.com/shubhs650/oet-datasets/blob/main/scripts/heads.blank/SOURCE.md",
+  "sourceRevision": "oet-tonnage 0edcd63",
+  "license": "MIT (oet-tonnage specification)",
+  "units": {
+    "length": "mm"
+  },
+  "note": "Approximate forming practice; published variants differ (some use OD, add t or a trim; 2:1 factors of 1.16-1.25 appear). Affects ordered (blank) weight only, never the five weights. D = inside diameter, sf = straight flange, rk = knuckle radius, A_mid = mid-surface area; thinningPct is a fraction. null = the factor is not used by that head type's rule. Key: type (Element head type). Under maintainer review: oet-tonnage issue #27.",
+  "columns": [
+    "type",
+    "thinningPct",
+    "ellipFactor",
+    "toriDivisor",
+    "toriKnuckleFactor",
+    "extraMm",
+    "rule",
+    "srcValue"
+  ],
+  "rows": [
+    ["head-hemi", 0.1, null, null, null, 0, "Db = sqrt(4/pi * A_mid * (1 + thinningPct)) + extraMm (A_mid: dish + straight flange mid-surface); ordered t = t / (1 - thinningPct)", "thinningPct: KERNEL.md 'default thinning 0.10' = heads.ts 'thinningPct: 0.1'; extraMm: KERNEL.md '`extraMm` (default 0)' = heads.ts 'extraMm: 0'"],
+    ["head-ellip", 0.1, 1.24, null, null, 0, "Db = ellipFactor * D + 2 * sf + extraMm; ordered t = t / (1 - thinningPct)", "thinningPct: KERNEL.md 'default thinning 0.10' = heads.ts 'thinningPct: 0.1'; ellipFactor: KERNEL.md '2:1 ellipsoidal 1.24·D + 2·sf' = heads.ts 'ellipFactor: 1.24'; extraMm: KERNEL.md '`extraMm` (default 0)' = heads.ts 'extraMm: 0'"],
+    ["head-tori", 0.1, null, 42, 0.6666666666666666, 0, "Db = D + D / toriDivisor + 2 * sf + toriKnuckleFactor * rk + extraMm; ordered t = t / (1 - thinningPct)", "thinningPct: KERNEL.md 'default thinning 0.10' = heads.ts 'thinningPct: 0.1'; toriDivisor: KERNEL.md 'torispherical D + D/42 +' = heads.ts 'toriDivisor: 42'; toriKnuckleFactor: KERNEL.md '+ (2/3)·rk' = heads.ts 'toriKnuckleFactor: 2 / 3'; extraMm: KERNEL.md '`extraMm` (default 0)' = heads.ts 'extraMm: 0'"],
+    ["head-flat", null, null, null, null, 0, "Db = D + 2 * sf + extraMm; ordered t = t", "extraMm: KERNEL.md '`extraMm` (default 0)' = heads.ts 'extraMm: 0'"]
+  ]
+}
