@@ -1,0 +1,140 @@
+dataset,key,column,value,unit,bound,source,srcText,where
+input.cladding,ALUMINIUM,kgPerM3,2700,kg/m3,nominal,wikipedia-aluminium,The density of aluminium is 2.70 g/cm,wikipedia-aluminium.wikitext
+input.cladding,ALUMINIUM 0.016,thicknessMm,0.4064,mm,nominal,jm-metal-jacketing,"The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.",jm-metal-jacketing.pdf p2
+input.cladding,ALUMINIUM 0.020,thicknessMm,0.508,mm,nominal,jm-metal-jacketing,"The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.",jm-metal-jacketing.pdf p2
+input.cladding,ALUMINIUM 0.024,thicknessMm,0.6096,mm,nominal,jm-metal-jacketing,"The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.",jm-metal-jacketing.pdf p2
+input.cladding,ALUMINIUM 0.032,thicknessMm,0.8128,mm,nominal,jm-metal-jacketing,"The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.",jm-metal-jacketing.pdf p2
+input.cladding,ALUMINIUM 0.040,thicknessMm,1.016,mm,nominal,jm-metal-jacketing,"The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.",jm-metal-jacketing.pdf p2
+input.handrail,PIPE NPS,value,1 1/2,text,nominal,cfr-1910-23-2015,"For pipe railings, posts and top and intermediate railings shall be at least 1 1/2 inches nominal diameter with posts spaced not more than 8 feet on centers",cfr-2015-29-1910-23.xml
+input.handrail,POST SPACING,value,2438.4,mm,max,cfr-1910-23-2015,"For pipe railings, posts and top and intermediate railings shall be at least 1 1/2 inches nominal diameter with posts spaced not more than 8 feet on centers",cfr-2015-29-1910-23.xml
+input.handrail,RAIL HEIGHT,value,1066.8,mm,nominal,cfr-1910-23-2015,"A standard railing shall consist of top rail, intermediate rail, and posts, and shall have a vertical height of 42 inches nominal",cfr-2015-29-1910-23.xml
+input.otl,FACTOR,value,2,count,nominal,tonnage-kernel,OTL = shell ID − clearance(type): fixed/U → 2·(shell ID ≤ 600 ? 8 : 12) mm,tonnage-kernel.md
+input.otl,ID BREAK,value,600,mm,nominal,tonnage-kernel,OTL = shell ID − clearance(type): fixed/U → 2·(shell ID ≤ 600 ? 8 : 12) mm,tonnage-kernel.md
+input.otl,LARGE,value,12,mm,nominal,tonnage-kernel,OTL = shell ID − clearance(type): fixed/U → 2·(shell ID ≤ 600 ? 8 : 12) mm,tonnage-kernel.md
+input.otl,SMALL,value,8,mm,nominal,tonnage-kernel,OTL = shell ID − clearance(type): fixed/U → 2·(shell ID ≤ 600 ? 8 : 12) mm,tonnage-kernel.md
+preset.demister,METAL MESH 107,kgPerM3,107,kg/m3,nominal,sulzer-knitmesh,9059 98.5% 7 107,sulzer-gas-liquid-separation.pdf p11
+preset.demister,METAL MESH 144,kgPerM3,144,kg/m3,nominal,sulzer-knitmesh,9030 98% 9 144,sulzer-gas-liquid-separation.pdf p11
+preset.demister,METAL MESH 144,kgPerM3,144,kg/m3,nominal,sulzer-knitmesh,9030-L2 98% 9 144,sulzer-gas-liquid-separation.pdf p11
+preset.demister,METAL MESH 170,kgPerM3,170,kg/m3,nominal,sulzer-knitmesh,9032 97.75% 10.5 170,sulzer-gas-liquid-separation.pdf p11
+preset.demister,METAL MESH 192,kgPerM3,192,kg/m3,nominal,sulzer-knitmesh,9033 97.5% 12 192,sulzer-gas-liquid-separation.pdf p11
+preset.demister,METAL MESH 192,kgPerM3,192,kg/m3,nominal,sulzer-knitmesh,Metal 9001 97.5% 12 192,sulzer-gas-liquid-separation.pdf p11
+preset.demister,METAL MESH 80,kgPerM3,80,kg/m3,nominal,sulzer-knitmesh,4540 99% 5 80,sulzer-gas-liquid-separation.pdf p11
+preset.demister,METAL MESH 96,kgPerM3,96,kg/m3,nominal,sulzer-knitmesh,4530 98.75% 6 96,sulzer-gas-liquid-separation.pdf p11
+preset.demister,METAL MESH 96,kgPerM3,96,kg/m3,nominal,sulzer-knitmesh,9036 98.75% 6 96,sulzer-gas-liquid-separation.pdf p11
+preset.fireproofing,CEMENTITIOUS,kgPerM3,881.015,kg/m3,nominal,carboline-pyrocrete-241,"A 55 lb./ft³ (881 kg/m³) density, Portland cement based, cementitious fireproofing",carboline-pyrocrete-241.html
+preset.fireproofing,CEMENTITIOUS,kgPerM3,775,kg/m3,nominal,promat-fendolite-mii,Density ASTM E605 775 kg/m3 (48.4pcf),promat-fendolite-mii-tds.pdf p1
+preset.fireproofing,EPOXY INTUMESCENT,kgPerM3,1000,kg/m3,nominal,akzonobel-chartek,Density 1000 kg/m³ (62.427 lb/ft³),akzonobel-chartek-8e.pdf p1
+preset.fireproofing,EPOXY INTUMESCENT,kgPerM3,999.985,kg/m3,nominal,akzonobel-chartek,Density 62.427 lb/ft³ (1000 kg/m³),akzonobel-chartek-7.pdf p1
+preset.insulation,CALCIUM SILICATE,kgPerM3,240.277,kg/m3,max,jm-thermo-1200,Density (Dry) Average <15pcf,jm-thermo1200-ds.pdf p2
+preset.insulation,CALCIUM SILICATE TYPE II,kgPerM3,288.332,kg/m3,nominal,jm-super-caltemp-1700,ASTM C533 Type II Density (Average) 18 pcf,jm-super-caltemp-gold-1700.pdf p1
+preset.insulation,CELLULAR GLASS,kgPerM3,117,kg/m3,nominal,foamglas-one,Density (±12%) C303 117 kg/m3,foamglas-one-pds.pdf p2
+preset.insulation,EXPANDED PERLITE,kgPerM3,240.277,kg/m3,max,perlite-institute,Density lb/ft3 (kg/m3) < 15 (240),perlite-institute-molded.pdf p3
+preset.insulation,MINERAL WOOL PIPE SECTION,kgPerM3,99.3145,kg/m3,min,rockwool-prorox-ps960,Actual density > 6.2 lb/ft³,rockwool-prorox-ps960-astm.pdf p1
+preset.insulation,MINERAL WOOL PIPE SECTION,kgPerM3,100,kg/m3,min,rockwool-prorox-ps960,Nominal density (*) ≥ 100 kg/m3,rockwool-prorox-ps960-en.pdf p1
+preset.insulation,MINERAL WOOL PIPE SECTION,kgPerM3,128.148,kg/m3,nominal,rockwool-prorox-ps960,Nominal density 8 lb/ft³ (128 kg/m3),rockwool-prorox-ps960-astm.pdf p1
+preset.insulation,MINERAL WOOL WIRED MAT,kgPerM3,99.3145,kg/m3,nominal,rockwool-prorox-wm960,Density 6.2 lb/ft3 (100 kg/m3) ASTM C167,rockwool-prorox-wm960-astm.pdf p1
+preset.insulation,MINERAL WOOL WIRED MAT,kgPerM3,100,kg/m3,nominal,rockwool-prorox-wm960,Nominal density 100 kg/m3 EN 1602,rockwool-prorox-wm960-en.pdf p1
+preset.insulation,POLYISOCYANURATE,kgPerM3,32.8378,kg/m3,nominal,jm-trymer,"Density, ASTM D1622 2.05 lb/ft3",jm-trymer-2000xp.pdf p2
+preset.insulation,POLYISOCYANURATE,kgPerM3,40.0462,kg/m3,nominal,jm-trymer,"Density, ASTM D1622(3) 2.5 lb/ft3",jm-trymer-2500.pdf p2
+preset.packing,PALL RING 10 METAL,kgPerM3,520,kg/m3,nominal,raschig-mass-transfer,"10x0,3 520",raschig-mass-transfer-products.pdf p3
+preset.packing,PALL RING 100 CERAMIC,kgPerM3,500,kg/m3,nominal,raschig-mass-transfer,100 500,raschig-mass-transfer-products.pdf p10
+preset.packing,PALL RING 15 METAL,kgPerM3,385,kg/m3,nominal,raschig-mass-transfer,"15x0,3 385",raschig-mass-transfer-products.pdf p3
+preset.packing,PALL RING 15 PLASTIC,kgPerM3,110,kg/m3,nominal,raschig-mass-transfer,15 110,raschig-mass-transfer-products.pdf p7
+preset.packing,PALL RING 16 METAL,kgPerM3,535,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 / Bulk weight** kg/m3 535 325 208 198 135 141 [16: 535],kg-metal-random-packing.pdf p6
+preset.packing,PALL RING 16 PLASTIC,kgPerM3,95,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 100 / Bulk Weight* kg/m3 95 71 70 60 43 60 36 [16: 95],kg-plastic-random-packing.pdf p5
+preset.packing,PALL RING 25 CERAMIC,kgPerM3,620,kg/m3,nominal,raschig-mass-transfer,25 620,raschig-mass-transfer-products.pdf p10
+preset.packing,PALL RING 25 METAL,kgPerM3,325,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 / Bulk weight** kg/m3 535 325 208 198 135 141 [25: 325],kg-metal-random-packing.pdf p6
+preset.packing,PALL RING 25 METAL,kgPerM3,385,kg/m3,nominal,raschig-mass-transfer,"25x0,5 385",raschig-mass-transfer-products.pdf p3
+preset.packing,PALL RING 25 METAL,kgPerM3,460,kg/m3,nominal,raschig-mass-transfer,"25x0,6 460",raschig-mass-transfer-products.pdf p3
+preset.packing,PALL RING 25 PLASTIC,kgPerM3,71,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 100 / Bulk Weight* kg/m3 95 71 70 60 43 60 36 [25: 71],kg-plastic-random-packing.pdf p5
+preset.packing,PALL RING 25 PLASTIC,kgPerM3,75,kg/m3,nominal,raschig-mass-transfer,25 75,raschig-mass-transfer-products.pdf p7
+preset.packing,PALL RING 35 CERAMIC,kgPerM3,540,kg/m3,nominal,raschig-mass-transfer,35 540,raschig-mass-transfer-products.pdf p10
+preset.packing,PALL RING 38 METAL,kgPerM3,208,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 / Bulk weight** kg/m3 535 325 208 198 135 141 [38: 208],kg-metal-random-packing.pdf p6
+preset.packing,PALL RING 38 METAL,kgPerM3,310,kg/m3,nominal,raschig-mass-transfer,"38x0,6 310",raschig-mass-transfer-products.pdf p3
+preset.packing,PALL RING 38 PLASTIC,kgPerM3,70,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 100 / Bulk Weight* kg/m3 95 71 70 60 43 60 36 [38: 70],kg-plastic-random-packing.pdf p5
+preset.packing,PALL RING 50 CERAMIC,kgPerM3,555,kg/m3,nominal,raschig-mass-transfer,50 555,raschig-mass-transfer-products.pdf p10
+preset.packing,PALL RING 50 METAL,kgPerM3,198,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 / Bulk weight** kg/m3 535 325 208 198 135 141 [50: 198],kg-metal-random-packing.pdf p6
+preset.packing,PALL RING 50 METAL,kgPerM3,320,kg/m3,nominal,raschig-mass-transfer,"50x0,8 320",raschig-mass-transfer-products.pdf p3
+preset.packing,PALL RING 50 PLASTIC,kgPerM3,60,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 100 / Bulk Weight* kg/m3 95 71 70 60 43 60 36 [50: 60],kg-plastic-random-packing.pdf p5
+preset.packing,PALL RING 80 CERAMIC,kgPerM3,520,kg/m3,nominal,raschig-mass-transfer,80 520,raschig-mass-transfer-products.pdf p10
+preset.packing,PALL RING 80 METAL,kgPerM3,300,kg/m3,nominal,raschig-mass-transfer,"80x1,2 300",raschig-mass-transfer-products.pdf p3
+preset.packing,PALL RING 90 METAL,kgPerM3,135,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 / Bulk weight** kg/m3 535 325 208 198 135 141 [90: 135],kg-metal-random-packing.pdf p6
+preset.packing,PALL RING 90 PLASTIC,kgPerM3,43,kg/m3,nominal,koch-glitsch-random-packing,mm 16 25 38 50 90 50 100 / Bulk Weight* kg/m3 95 71 70 60 43 60 36 [90: 43],kg-plastic-random-packing.pdf p5
+preset.packing,PALL RING 90 PLASTIC,kgPerM3,50,kg/m3,nominal,raschig-mass-transfer,90 50,raschig-mass-transfer-products.pdf p7
+preset.packing,RASCHIG RING 10 CERAMIC,kgPerM3,900,kg/m3,nominal,raschig-mass-transfer,10 900,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 10 METAL,kgPerM3,600,kg/m3,nominal,raschig-mass-transfer,"10x10x0,3 600",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 10 METAL,kgPerM3,920,kg/m3,nominal,raschig-mass-transfer,"10x10x0,5 920",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 100 CERAMIC,kgPerM3,500,kg/m3,nominal,raschig-mass-transfer,100 500,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 100 METAL,kgPerM3,300,kg/m3,nominal,raschig-mass-transfer,"100x100x1,5 300",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 12 CERAMIC,kgPerM3,820,kg/m3,nominal,raschig-mass-transfer,12 820,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 12 METAL,kgPerM3,500,kg/m3,nominal,raschig-mass-transfer,"12x12x0,3 500",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 12 METAL,kgPerM3,820,kg/m3,nominal,raschig-mass-transfer,"12x12x0,5 820",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 15 CERAMIC,kgPerM3,700,kg/m3,nominal,raschig-mass-transfer,15 700,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 15 METAL,kgPerM3,380,kg/m3,nominal,raschig-mass-transfer,"15x15x0,3 380",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 15 METAL,kgPerM3,600,kg/m3,nominal,raschig-mass-transfer,"15x15x0,5 600",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 25 CERAMIC,kgPerM3,600,kg/m3,nominal,raschig-mass-transfer,25 600,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 25 METAL,kgPerM3,400,kg/m3,nominal,raschig-mass-transfer,"25x25x0,5 400",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 25 METAL,kgPerM3,600,kg/m3,nominal,raschig-mass-transfer,"25x25x0,8 600",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 35 CERAMIC,kgPerM3,570,kg/m3,nominal,raschig-mass-transfer,35 570,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 35 METAL,kgPerM3,430,kg/m3,nominal,raschig-mass-transfer,"35x35x0,8 430",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 5 CERAMIC,kgPerM3,900,kg/m3,nominal,raschig-mass-transfer,5 900,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 5 METAL,kgPerM3,1000,kg/m3,nominal,raschig-mass-transfer,"5x5x0,3 1.000",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 50 CERAMIC,kgPerM3,555,kg/m3,nominal,raschig-mass-transfer,50 555,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 50 METAL,kgPerM3,320,kg/m3,nominal,raschig-mass-transfer,"50x50x0,8 320",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 6 CERAMIC,kgPerM3,800,kg/m3,nominal,raschig-mass-transfer,6 800,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 6 METAL,kgPerM3,900,kg/m3,nominal,raschig-mass-transfer,"6x6x0,3 900",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 8 CERAMIC,kgPerM3,850,kg/m3,nominal,raschig-mass-transfer,8 850,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 8 METAL,kgPerM3,700,kg/m3,nominal,raschig-mass-transfer,"8x8x0,3 700",raschig-mass-transfer-products.pdf p4
+preset.packing,RASCHIG RING 80 CERAMIC,kgPerM3,535,kg/m3,nominal,raschig-mass-transfer,80 535,raschig-mass-transfer-products.pdf p10
+preset.packing,RASCHIG RING 80 METAL,kgPerM3,300,kg/m3,nominal,raschig-mass-transfer,"80x80x1,2 300",raschig-mass-transfer-products.pdf p4
+preset.packing,SADDLE 12 CERAMIC,kgPerM3,700,kg/m3,nominal,raschig-mass-transfer,12 700,raschig-mass-transfer-products.pdf p9
+preset.packing,SADDLE 20 CERAMIC,kgPerM3,660,kg/m3,nominal,raschig-mass-transfer,20 660,raschig-mass-transfer-products.pdf p9
+preset.packing,SADDLE 25 CERAMIC,kgPerM3,630,kg/m3,nominal,raschig-mass-transfer,25 630,raschig-mass-transfer-products.pdf p9
+preset.packing,SADDLE 38 CERAMIC,kgPerM3,620,kg/m3,nominal,raschig-mass-transfer,38 620,raschig-mass-transfer-products.pdf p9
+preset.packing,SADDLE 50 CERAMIC,kgPerM3,580,kg/m3,nominal,raschig-mass-transfer,50 580,raschig-mass-transfer-products.pdf p9
+preset.packing,SADDLE 90 CERAMIC,kgPerM3,580,kg/m3,nominal,raschig-mass-transfer,90 580,raschig-mass-transfer-products.pdf p9
+preset.platform,BAR GRATING 1 X 1/8 IN 19-W-2,kgPerM2,29.7828,kg/m2,nominal,mcnichols-gw,"1"" 1/8"" 52"" 5.2 6.1",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1 X 1/8 IN 19-W-4,kgPerM2,25.3886,kg/m2,nominal,mcnichols-gw,"1"" 1/8"" 52"" 5.2 6.1",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1 X 3/16 IN 19-W-2,kgPerM2,41.0124,kg/m2,nominal,mcnichols-gw,"1"" 3/16"" 57"" 7.5 8.4",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1 X 3/16 IN 19-W-4,kgPerM2,36.6182,kg/m2,nominal,mcnichols-gw,"1"" 3/16"" 57"" 7.5 8.4",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-1/2 X 1/8 IN 19-W-2,kgPerM2,40.5241,kg/m2,nominal,mcnichols-gw,"1-1/2"" 1/8"" 70"" 7.4 8.3",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-1/2 X 1/8 IN 19-W-4,kgPerM2,36.13,kg/m2,nominal,mcnichols-gw,"1-1/2"" 1/8"" 70"" 7.4 8.3",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-1/2 X 3/16 IN 19-W-2,kgPerM2,57.1244,kg/m2,nominal,mcnichols-gw,"1-1/2"" 3/16"" 77"" 10.8 11.7",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-1/2 X 3/16 IN 19-W-4,kgPerM2,52.7302,kg/m2,nominal,mcnichols-gw,"1-1/2"" 3/16"" 77"" 10.8 11.7",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-1/4 X 1/8 IN 19-W-2,kgPerM2,35.1535,kg/m2,nominal,mcnichols-gw,"1-1/4"" 1/8"" 61"" 6.3 7.2",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-1/4 X 1/8 IN 19-W-4,kgPerM2,30.7593,kg/m2,nominal,mcnichols-gw,"1-1/4"" 1/8"" 61"" 6.3 7.2",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-1/4 X 3/16 IN 19-W-2,kgPerM2,48.8243,kg/m2,nominal,mcnichols-gw,"1-1/4"" 3/16"" 67"" 9.1 10.0",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-1/4 X 3/16 IN 19-W-4,kgPerM2,44.4301,kg/m2,nominal,mcnichols-gw,"1-1/4"" 3/16"" 67"" 9.1 10.0",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-3/4 X 3/16 IN 19-W-2,kgPerM2,65.4245,kg/m2,nominal,mcnichols-gw,"1-3/4"" 3/16"" 87"" 12.5 13.4",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 1-3/4 X 3/16 IN 19-W-4,kgPerM2,61.0303,kg/m2,nominal,mcnichols-gw,"1-3/4"" 3/16"" 87"" 12.5 13.4",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 2 X 3/16 IN 19-W-2,kgPerM2,73.2364,kg/m2,nominal,mcnichols-gw,"2"" 3/16"" 96"" 14.1 15.0",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 2 X 3/16 IN 19-W-4,kgPerM2,68.8422,kg/m2,nominal,mcnichols-gw,"2"" 3/16"" 96"" 14.1 15.0",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 2-1/2 X 3/16 IN 19-W-2,kgPerM2,89.3484,kg/m2,nominal,mcnichols-gw,"2-1/2"" 3/16"" 113"" 17.4 18.3",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 2-1/2 X 3/16 IN 19-W-4,kgPerM2,84.9542,kg/m2,nominal,mcnichols-gw,"2-1/2"" 3/16"" 113"" 17.4 18.3",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 2-1/4 X 3/16 IN 19-W-2,kgPerM2,81.5365,kg/m2,nominal,mcnichols-gw,"2-1/4"" 3/16"" 105"" 15.8 16.7",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 2-1/4 X 3/16 IN 19-W-4,kgPerM2,77.1424,kg/m2,nominal,mcnichols-gw,"2-1/4"" 3/16"" 105"" 15.8 16.7",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 25X3 MM 30X100,kgPerM2,19.8,kg/m2,nominal,preet-grating,25 × 3 | 30 | 100 | 19.8 |,preetgrating-weight-chart.html
+preset.platform,BAR GRATING 25X5 MM 30X100,kgPerM2,27.5,kg/m2,nominal,preet-grating,25 × 5 | 30 | 100 | 27.5 |,preetgrating-weight-chart.html
+preset.platform,BAR GRATING 3/4 X 1/8 IN 19-W-2,kgPerM2,24.4121,kg/m2,nominal,mcnichols-gw,"3/4"" 1/8"" 42"" 4.1 5.0",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 3/4 X 1/8 IN 19-W-4,kgPerM2,20.018,kg/m2,nominal,mcnichols-gw,"3/4"" 1/8"" 42"" 4.1 5.0",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 3/4 X 3/16 IN 19-W-2,kgPerM2,32.7123,kg/m2,nominal,mcnichols-gw,"3/4"" 3/16"" 46"" 5.8 6.7",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 3/4 X 3/16 IN 19-W-4,kgPerM2,28.3181,kg/m2,nominal,mcnichols-gw,"3/4"" 3/16"" 46"" 5.8 6.7",mcnichols-gw-load-table.pdf p1
+preset.platform,BAR GRATING 30X3 MM 30X100,kgPerM2,23.6,kg/m2,nominal,preet-grating,30 × 3 | 30 | 100 | 23.6 |,preetgrating-weight-chart.html
+preset.platform,BAR GRATING 32X5 MM 30X100,kgPerM2,33.8,kg/m2,nominal,preet-grating,32 × 5 | 30 | 100 | 33.8 |,preetgrating-weight-chart.html
+preset.platform,BAR GRATING 40X5 MM 30X100,kgPerM2,41.5,kg/m2,nominal,preet-grating,40 × 5 | 30 | 100 | 41.5 |,preetgrating-weight-chart.html
+preset.platform,BAR GRATING 50X5 MM 30X100,kgPerM2,51.8,kg/m2,nominal,preet-grating,50 × 5 | 30 | 100 | 51.8 |,preetgrating-weight-chart.html
+preset.trays,GENERIC,kgPerM2,101.972,kg/m2,nominal,nptel-103103027,Tray loading (excluding liquid) = 1.0 KN/m2 of tray area,nptel-103103027-mod6.pdf p25
+rules.supports,SADDLE COUNT,value,2,count,nominal,tonnage-kernel,**Saddles** (×2 default): web plate (width 0.3·OD,tonnage-kernel.md
+rules.supports,SADDLE MIN PLATE THICKNESS,value,8,mm,nominal,tonnage-kernel,"wear plate (arc 120°, width 0.3·OD... table), all thickness defaults ≈ shell t floored at 8 mm",tonnage-kernel.md
+rules.supports,SADDLE WEAR PLATE ARC,value,120,deg,nominal,tonnage-kernel,"wear plate (arc 120°, width 0.3·OD... table), all thickness defaults ≈ shell t floored at 8 mm",tonnage-kernel.md
+rules.supports,SADDLE WEAR PLATE WIDTH PER OD,value,0.3,ratio,nominal,tonnage-kernel,"wear plate (arc 120°, width 0.3·OD... table), all thickness defaults ≈ shell t floored at 8 mm",tonnage-kernel.md
+rules.supports,SADDLE WEB WIDTH PER OD,value,0.3,ratio,nominal,tonnage-kernel,**Saddles** (×2 default): web plate (width 0.3·OD,tonnage-kernel.md
+rules.supports,SKIRT ANCHOR CHAIRS 1,odMaxMm,1000,mm,nominal,tonnage-kernel,"anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)",tonnage-kernel.md
+rules.supports,SKIRT ANCHOR CHAIRS 1,value,4,count,nominal,tonnage-kernel,"anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)",tonnage-kernel.md
+rules.supports,SKIRT ANCHOR CHAIRS 2,odMaxMm,2000,mm,nominal,tonnage-kernel,"anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)",tonnage-kernel.md
+rules.supports,SKIRT ANCHOR CHAIRS 2,value,8,count,nominal,tonnage-kernel,"anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)",tonnage-kernel.md
+rules.supports,SKIRT ANCHOR CHAIRS 3,odMaxMm,3000,mm,nominal,tonnage-kernel,"anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)",tonnage-kernel.md
+rules.supports,SKIRT ANCHOR CHAIRS 3,value,12,count,nominal,tonnage-kernel,"anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)",tonnage-kernel.md
+rules.supports,SKIRT ANCHOR CHAIRS 4,value,16,count,nominal,tonnage-kernel,"anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)",tonnage-kernel.md
+rules.supports,SKIRT BASE RING THICKNESS PER SKIRT T,value,1.5,ratio,nominal,tonnage-kernel,"base ring annulus (width default 0.08·OD, t default 1.5·t_skirt)",tonnage-kernel.md
+rules.supports,SKIRT BASE RING WIDTH PER OD,value,0.08,ratio,nominal,tonnage-kernel,"base ring annulus (width default 0.08·OD, t default 1.5·t_skirt)",tonnage-kernel.md

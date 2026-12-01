@@ -1,0 +1,32 @@
+{
+  "name": "preset.insulation",
+  "version": "1.0.0",
+  "kind": "preset",
+  "source": "Insulation densities from manufacturers' data sheets. Sources: [rockwool-prorox-wm960] ROCKWOOL ProRox WM 960 wired mat, product data sheets (EN and ASTM editions); [rockwool-prorox-ps960] ROCKWOOL ProRox PS 960 pipe sections, product data sheets (ASTM and EN editions); [jm-thermo-1200] Johns Manville Thermo-1200 calcium silicate (ASTM C533 Type I), data sheet; [jm-super-caltemp-1700] Johns Manville Super Caltemp Gold 1700 calcium silicate (ASTM C533 Type II), technical data sheet (General Insulation copy); [perlite-institute] Perlite Institute, 'Perlite Molded Insulation' data sheet (ASTM C610 properties); [foamglas-one] Owens Corning FOAMGLAS ONE cellular glass, product data sheet 10024264; [jm-trymer] Johns Manville Trymer PIR 2000XP and 2500 polyisocyanurate, data sheets",
+  "sourceRevision": "retrieved 2026-12-01; sha256 per file in scripts/presets/sources.json",
+  "license": "Public product data sheet; factual values extracted with attribution",
+  "units": {
+    "mass": "kg",
+    "length": "mm"
+  },
+  "note": "Density of the insulation material, kg/m3. Cladding: preset.cladding. Approximate engineering default for estimating; every value is editable per project. Not a design value: check the vendor data for the product actually supplied.",
+  "columns": [
+    "key",
+    "kgPerM3",
+    "kgPerM3Lo",
+    "kgPerM3Hi",
+    "nSources",
+    "basis",
+    "sources",
+    "srcValue"
+  ],
+  "rows": [
+    ["CALCIUM SILICATE", 240.3, 240.3, 240.3, 1, "published upper limit", "jm-thermo-1200", "[jm-thermo-1200] Density (Dry) Average <15pcf"],
+    ["CALCIUM SILICATE TYPE II", 288.3, 288.3, 288.3, 1, "published nominal", "jm-super-caltemp-1700", "[jm-super-caltemp-1700] ASTM C533 Type II Density (Average) 18 pcf"],
+    ["CELLULAR GLASS", 117, 117, 117, 1, "published nominal", "foamglas-one", "[foamglas-one] Density (±12%) C303 117 kg/m3"],
+    ["EXPANDED PERLITE", 240.3, 240.3, 240.3, 1, "published upper limit", "perlite-institute", "[perlite-institute] Density lb/ft3 (kg/m3) < 15 (240)"],
+    ["MINERAL WOOL PIPE SECTION", 128.1, 99.3, 128.1, 1, "published nominal", "rockwool-prorox-ps960", "[rockwool-prorox-ps960] Actual density > 6.2 lb/ft³; [rockwool-prorox-ps960] Nominal density (*) ≥ 100 kg/m3; [rockwool-prorox-ps960] Nominal density 8 lb/ft³ (128 kg/m3)"],
+    ["MINERAL WOOL WIRED MAT", 99.7, 99.3, 100, 1, "median of 2 published nominal values", "rockwool-prorox-wm960", "[rockwool-prorox-wm960] Density 6.2 lb/ft3 (100 kg/m3) ASTM C167; [rockwool-prorox-wm960] Nominal density 100 kg/m3 EN 1602"],
+    ["POLYISOCYANURATE", 36.4, 32.8, 40, 1, "median of 2 published nominal values", "jm-trymer", "[jm-trymer] Density, ASTM D1622 2.05 lb/ft3; [jm-trymer] Density, ASTM D1622(3) 2.5 lb/ft3"]
+  ]
+}

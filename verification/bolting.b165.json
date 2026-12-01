@@ -1,0 +1,233 @@
+{
+  "name": "bolting.b165.verification",
+  "dataset": "bolting.b165",
+  "version": "1.0.0",
+  "note": "Second-source values for every bolting.b165 row: count and diameter as voted, and the stud length a second agreeing source prints (within 1/4 in of the kept length). nutLbPublished is Engineers Edge's approximate weight per heavy hex nut. 'nuts' compares those weights with the hex-prism formula at 7850 kg/m3.",
+  "retrieved": "2026-12-01",
+  "columns": [
+    "nps",
+    "cls",
+    "count",
+    "boltDia",
+    "studLenMm",
+    "nutLbPublished",
+    "source"
+  ],
+  "nuts": {
+    "columns": [
+      "size",
+      "publishedLb",
+      "computedKg"
+    ],
+    "rows": [
+      [
+        "3/8",
+        0.03,
+        0.0138
+      ],
+      [
+        "1/2",
+        0.07,
+        0.0291
+      ],
+      [
+        "5/8",
+        0.12,
+        0.0526
+      ],
+      [
+        "3/4",
+        0.2,
+        0.0861
+      ],
+      [
+        "7/8",
+        0.3,
+        0.1314
+      ],
+      [
+        "1",
+        0.43,
+        0.1901
+      ],
+      [
+        "1-1/8",
+        0.59,
+        0.2642
+      ],
+      [
+        "1-1/4",
+        0.79,
+        0.3507
+      ],
+      [
+        "1-3/8",
+        1.02,
+        0.4597
+      ],
+      [
+        "1-1/2",
+        1.31,
+        0.5891
+      ],
+      [
+        "1-5/8",
+        1.62,
+        0.7407
+      ],
+      [
+        "1-3/4",
+        2.04,
+        0.9162
+      ],
+      [
+        "1-7/8",
+        2.41,
+        1.1175
+      ],
+      [
+        "2",
+        2.99,
+        1.3462
+      ],
+      [
+        "2-1/4",
+        4.19,
+        1.8798
+      ],
+      [
+        "2-1/2",
+        5.64,
+        2.5546
+      ],
+      [
+        "2-3/4",
+        7.38,
+        3.374
+      ],
+      [
+        "3",
+        9.5,
+        4.3521
+      ],
+      [
+        "3-1/4",
+        11.94,
+        5.476
+      ],
+      [
+        "3-1/2",
+        15.26,
+        6.8093
+      ],
+      [
+        "3-3/4",
+        18.12,
+        8.3431
+      ],
+      [
+        "4",
+        21.8,
+        10.0913
+      ]
+    ]
+  },
+  "rows": [
+    ["1/2", 150, 4, "1/2", 63.5, 0.07, "engineeringtoolbox"],
+    ["1/2", 300, 4, "1/2", 69.85, 0.07, "engineeringtoolbox"],
+    ["1/2", 600, 4, "1/2", 82.55, 0.07, "engineeringtoolbox"],
+    ["1/2", 900, 4, "3/4", 114.3, 0.2, "engineeringtoolbox"],
+    ["1/2", 1500, 4, "3/4", 114.3, 0.2, "engineeringtoolbox"],
+    ["3/4", 150, 4, "1/2", 63.5, 0.07, "engineeringtoolbox"],
+    ["3/4", 300, 4, "5/8", 82.55, 0.12, "engineeringtoolbox"],
+    ["3/4", 600, 4, "5/8", 82.55, 0.12, "projectmaterials"],
+    ["3/4", 900, 4, "3/4", 120.65, 0.2, "engineeringtoolbox"],
+    ["3/4", 1500, 4, "3/4", 120.65, 0.2, "engineeringtoolbox"],
+    ["1", 150, 4, "1/2", 69.85, 0.07, "engineeringtoolbox"],
+    ["1", 300, 4, "5/8", 82.55, 0.12, "engineeringtoolbox"],
+    ["1", 600, 4, "5/8", 95.25, 0.12, "engineeringtoolbox"],
+    ["1", 900, 4, "7/8", 133.35, 0.3, "engineeringtoolbox"],
+    ["1", 1500, 4, "7/8", 133.35, 0.3, "engineeringtoolbox"],
+    ["1-1/4", 150, 4, "1/2", 69.85, 0.07, "engineeringtoolbox"],
+    ["1-1/4", 300, 4, "5/8", 88.9, 0.12, "engineeringtoolbox"],
+    ["1-1/4", 600, 4, "5/8", 101.6, 0.12, "engineeringtoolbox"],
+    ["1-1/4", 900, 4, "7/8", 133.35, 0.3, "engineeringtoolbox"],
+    ["1-1/4", 1500, 4, "7/8", 133.35, 0.3, "engineeringtoolbox"],
+    ["1-1/2", 150, 4, "1/2", 76.2, 0.07, "engineeringtoolbox"],
+    ["1-1/2", 300, 4, "3/4", 95.25, 0.2, "engineeringtoolbox"],
+    ["1-1/2", 600, 4, "3/4", 101.6, 0.2, "projectmaterials"],
+    ["1-1/2", 900, 4, "1", 146.05, 0.43, "engineeringtoolbox"],
+    ["1-1/2", 1500, 4, "1", 146.05, 0.43, "engineeringtoolbox"],
+    ["2", 150, 4, "5/8", 88.9, 0.12, "engineeringtoolbox"],
+    ["2", 300, 8, "5/8", 95.25, 0.12, "engineeringtoolbox"],
+    ["2", 600, 8, "5/8", 114.3, 0.12, "engineeringtoolbox"],
+    ["2", 900, 8, "7/8", 152.4, 0.3, "engineeringtoolbox"],
+    ["2", 1500, 8, "7/8", 152.4, 0.3, "engineeringtoolbox"],
+    ["2-1/2", 150, 4, "5/8", 95.25, 0.12, "engineeringtoolbox"],
+    ["2-1/2", 300, 8, "3/4", 107.95, 0.2, "engineeringtoolbox"],
+    ["2-1/2", 600, 8, "3/4", 127.0, 0.2, "engineeringtoolbox"],
+    ["2-1/2", 900, 8, "1", 165.1, 0.43, "engineeringtoolbox"],
+    ["2-1/2", 1500, 8, "1", 165.1, 0.43, "engineeringtoolbox"],
+    ["3", 150, 4, "5/8", 95.25, 0.12, "engineeringtoolbox"],
+    ["3", 300, 8, "3/4", 114.3, 0.2, "engineeringtoolbox"],
+    ["3", 600, 8, "3/4", 120.65, 0.2, "projectmaterials"],
+    ["3", 900, 8, "7/8", 152.4, 0.3, "engineeringtoolbox"],
+    ["3", 1500, 8, "1-1/8", 184.15, 0.59, "engineeringtoolbox"],
+    ["3-1/2", 150, 8, "5/8", 95.25, 0.12, "engineeringtoolbox"],
+    ["3-1/2", 300, 8, "3/4", 114.3, 0.2, "engineeringtoolbox"],
+    ["3-1/2", 600, 8, "7/8", 146.05, 0.3, "engineeringtoolbox"],
+    ["4", 150, 8, "5/8", 95.25, 0.12, "engineeringtoolbox"],
+    ["4", 300, 8, "3/4", 120.65, 0.2, "engineeringtoolbox"],
+    ["4", 600, 8, "7/8", 139.7, 0.3, "projectmaterials"],
+    ["4", 900, 8, "1-1/8", 177.8, 0.59, "engineeringtoolbox"],
+    ["4", 1500, 8, "1-1/4", 203.2, 0.79, "engineeringtoolbox"],
+    ["5", 150, 8, "3/4", 101.6, 0.2, "engineeringtoolbox"],
+    ["5", 300, 8, "3/4", 127.0, 0.2, "engineeringtoolbox"],
+    ["5", 600, 8, "1", 171.45, 0.43, "engineeringtoolbox"],
+    ["5", 900, 8, "1-1/4", 196.85, 0.79, "engineeringtoolbox"],
+    ["5", 1500, 8, "1-1/2", 254.0, 1.31, "engineeringtoolbox"],
+    ["6", 150, 8, "3/4", 107.95, 0.2, "engineeringtoolbox"],
+    ["6", 300, 12, "3/4", 127.0, 0.2, "engineeringtoolbox"],
+    ["6", 600, 12, "1", 177.8, 0.43, "engineeringtoolbox"],
+    ["6", 900, 12, "1-1/8", 196.85, 0.59, "engineeringtoolbox"],
+    ["6", 1500, 12, "1-3/8", 266.7, 1.02, "engineeringtoolbox"],
+    ["8", 150, 8, "3/4", 114.3, 0.2, "engineeringtoolbox"],
+    ["8", 300, 12, "7/8", 146.05, 0.3, "engineeringtoolbox"],
+    ["8", 600, 12, "1-1/8", 196.85, 0.59, "engineeringtoolbox"],
+    ["8", 900, 12, "1-3/8", 228.6, 1.02, "engineeringtoolbox"],
+    ["8", 1500, 12, "1-5/8", 298.45, 1.62, "engineeringtoolbox"],
+    ["10", 150, 12, "7/8", 120.65, 0.3, "engineeringtoolbox"],
+    ["10", 300, 16, "1", 165.1, 0.43, "engineeringtoolbox"],
+    ["10", 600, 16, "1-1/4", 222.25, 0.79, "engineeringtoolbox"],
+    ["10", 900, 16, "1-3/8", 241.3, 1.02, "engineeringtoolbox"],
+    ["10", 1500, 12, "1-7/8", 342.9, 2.41, "engineeringtoolbox"],
+    ["12", 150, 12, "7/8", 127.0, 0.3, "engineeringtoolbox"],
+    ["12", 300, 16, "1-1/8", 177.8, 0.59, "engineeringtoolbox"],
+    ["12", 600, 20, "1-1/4", 228.6, 0.79, "engineeringtoolbox"],
+    ["12", 900, 20, "1-3/8", 260.35, 1.02, "engineeringtoolbox"],
+    ["12", 1500, 16, "2", 381.0, 2.99, "engineeringtoolbox"],
+    ["14", 150, 12, "1", 139.7, 0.43, "engineeringtoolbox"],
+    ["14", 300, 20, "1-1/8", 184.15, 0.59, "engineeringtoolbox"],
+    ["14", 600, 20, "1-3/8", 241.3, 1.02, "engineeringtoolbox"],
+    ["14", 900, 20, "1-1/2", 279.4, 1.31, "engineeringtoolbox"],
+    ["16", 150, 16, "1", 139.7, 0.43, "engineeringtoolbox"],
+    ["16", 300, 20, "1-1/4", 196.85, 0.79, "engineeringtoolbox"],
+    ["16", 600, 20, "1-1/2", 260.35, 1.31, "engineeringtoolbox"],
+    ["16", 900, 20, "1-5/8", 292.1, 1.62, "engineeringtoolbox"],
+    ["18", 150, 16, "1-1/8", 152.4, 0.59, "engineeringtoolbox"],
+    ["18", 300, 24, "1-1/4", 203.2, 0.79, "engineeringtoolbox"],
+    ["18", 600, 20, "1-5/8", 279.4, 1.62, "engineeringtoolbox"],
+    ["18", 900, 20, "1-7/8", 330.2, 2.41, "engineeringtoolbox"],
+    ["18", 1500, 16, "2-3/4", 495.3, 7.38, "engineeringtoolbox"],
+    ["20", 150, 20, "1-1/8", 165.1, 0.59, "engineeringtoolbox"],
+    ["20", 300, 24, "1-1/4", 209.55, 0.79, "engineeringtoolbox"],
+    ["20", 600, 24, "1-5/8", 292.1, 1.62, "engineeringtoolbox"],
+    ["20", 900, 20, "2", 355.6, 2.99, "engineeringtoolbox"],
+    ["20", 1500, 16, "3", 546.1, 9.5, "engineeringtoolbox"],
+    ["24", 150, 20, "1-1/4", 177.8, 0.79, "engineeringtoolbox"],
+    ["24", 300, 24, "1-1/2", 234.95, 1.31, "engineeringtoolbox"],
+    ["24", 600, 24, "1-7/8", 330.2, 2.41, "engineeringtoolbox"],
+    ["24", 900, 20, "2-1/2", 444.5, 5.64, "engineeringtoolbox"],
+    ["24", 1500, 16, "3-1/2", 622.3, 15.26, "engineeringtoolbox"]
+  ]
+}
