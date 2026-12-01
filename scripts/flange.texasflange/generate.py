@@ -16,7 +16,6 @@ from __future__ import annotations
 
 import csv
 import math
-import json
 import pathlib
 import sys
 from dataclasses import dataclass, field
@@ -24,6 +23,7 @@ from fractions import Fraction
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "lib"))
+from flangecheck import sanity_flags as flange_sanity_flags, write_table_json  # noqa: E402
 from pipenorm import parse_nps  # noqa: E402
 
 KG_PER_LB = 0.45359237
@@ -142,44 +142,11 @@ def build(observations: list[dict]) -> Result:
 
 
 def sanity_flags(rows: list[dict]) -> list[str]:
-    """Weight should not fall as NPS rises (same class and type) or as class rises (same NPS and
-    type). Series B rows identical to Series A rows are also listed."""
-    flags = []
-    by_ct: dict[tuple, list[dict]] = {}
-    by_nt: dict[tuple, list[dict]] = {}
-    for r in rows:
-        by_ct.setdefault((r["cls"], r["type"]), []).append(r)
-        by_nt.setdefault((r["nps"], r["type"]), []).append(r)
-    for (cls, typ), rs in sorted(by_ct.items(), key=lambda kv: (TYPE_ORDER.index(kv[0][1]), kv[0][0])):
-        rs = sorted(rs, key=lambda r: parse_nps(r["nps"]))
-        for a, b in zip(rs, rs[1:]):
-            if b["massKg"] < a["massKg"]:
-                flags.append(f"Class {cls} {typ}: NPS {b['nps']} ({b['massKg']} kg) lighter than NPS {a['nps']} ({a['massKg']} kg)")
-    for (nps, typ), rs in sorted(by_nt.items(), key=lambda kv: (TYPE_ORDER.index(kv[0][1]), parse_nps(kv[0][0]))):
-        rs = sorted(rs, key=lambda r: r["cls"])
-        for a, b in zip(rs, rs[1:]):
-            if b["massKg"] < a["massKg"]:
-                flags.append(f"NPS {nps} {typ}: Class {b['cls']} ({b['massKg']} kg) lighter than Class {a['cls']} ({a['massKg']} kg)")
-    idx = {(r["nps"], r["cls"], r["type"]): r for r in rows}
-    same: dict[tuple, list[str]] = {}
-    for (nps, cls, typ), r in sorted(idx.items(), key=lambda kv: (kv[0][1], kv[0][2], parse_nps(kv[0][0]))):
-        if typ in ("WN-B", "BL-B"):
-            a = idx.get((nps, cls, typ[:2]))
-            if a and a["massKg"] == r["massKg"]:
-                same.setdefault((cls, typ), []).append(nps)
-    for (cls, typ), sizes in same.items():
-        flags.append(f"Class {cls} {typ}: same weight as Series A at NPS {', '.join(sizes)}")
-    return flags
-
-
-def _dump_rows(rows: list[list]) -> str:
-    return ",\n".join("    " + json.dumps(r, ensure_ascii=False) for r in rows)
+    return flange_sanity_flags(rows, TYPE_ORDER)
 
 
 def write_dataset(res: Result, path: pathlib.Path):
-    head = json.dumps({**DATASET_META, "columns": COLUMNS}, indent=2, ensure_ascii=False)[:-2]
-    rows = [[r[c] for c in COLUMNS] for r in res.rows]
-    path.write_text(head + ',\n  "rows": [\n' + _dump_rows(rows) + "\n  ]\n}\n", encoding="utf-8")
+    write_table_json({**DATASET_META, "columns": COLUMNS}, [[r[c] for c in COLUMNS] for r in res.rows], path)
 
 
 def write_verification(res: Result, path: pathlib.Path):
@@ -188,8 +155,7 @@ def write_verification(res: Result, path: pathlib.Path):
                     "(B16.47, LWN; pounds) or wermac.org's B16.5 weight chart (kilograms). Both reproduce "
                     "the Texas Flange catalogue, so they verify the transcription, not other vendors.",
             "retrieved": RETRIEVED, "columns": ["nps", "cls", "type", "value", "unit", "source"]}
-    head = json.dumps(meta, indent=2, ensure_ascii=False)[:-2]
-    path.write_text(head + ',\n  "rows": [\n' + _dump_rows(res.verification) + "\n  ]\n}\n", encoding="utf-8")
+    write_table_json(meta, res.verification, path)
 
 
 def write_review(res: Result, path: pathlib.Path):
