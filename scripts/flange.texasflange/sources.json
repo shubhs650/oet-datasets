@@ -1,0 +1,167 @@
+{
+  "dataset": "flange.texasflange",
+  "retrieved": "2026-12-01",
+  "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. The website pages and wermac reproduce the Texas Flange catalogue data, so agreement checks the transcription, not vendor-to-vendor variation (a second catalogue is ROADMAP M2 item 8).",
+  "sources": [
+    {
+      "id": "tf-catalogue",
+      "file": "tf-catalog-v5.1.pdf",
+      "title": "Texas Flange & Fitting Supply, Product Catalog ver 5.1 (80 pages; PDF modified 2026-06-03). Same bytes as the older URL .../2019/06/catalog-c-v5.pdf",
+      "url": "https://media.texasflange.com/wp-content/uploads/2026/06/catalog-v5.1.pdf?v=20260609",
+      "use": "primary: B16.5 approximate weight list pp. 10-12, B16.47 Series A/B weld neck & blind pp. 17-27 (scanned pages; embedded text layer), long weld neck pp. 56-62",
+      "sha256": "b928ea9a5337765fd11b513ff97664c2f7bbae86c3497a5419b56beb10db62e3"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-150-ser-a.html",
+      "title": "Texas Flange website, ANSI B16.47 Series A Class 150 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-a-flanges/class-150-ser-a/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "df04156a58b273e35b7f591a231f67d6ab319a86ddd2f374600cbb59666f3761"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-300-ser-a.html",
+      "title": "Texas Flange website, ANSI B16.47 Series A Class 300 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-a-flanges/class-300-ser-a/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "f279ca5f883e54cc79b8c1e6b89af357074a5141f853cc18f8817cbf83c8fded"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-400-ser-a.html",
+      "title": "Texas Flange website, ANSI B16.47 Series A Class 400 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-a-flanges/class-400-ser-a/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "c11de710cf8c743374a30f449374dfc451aafeb7b2505982c6a921d9055996c3"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-600-ser-a.html",
+      "title": "Texas Flange website, ANSI B16.47 Series A Class 600 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-a-flanges/class-600-ser-a/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "f14688ba0861008136e9a98586fe8a7e15dbc643b0b5edfd4c6fe9f3bf7aafcf"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-900-ser-a.html",
+      "title": "Texas Flange website, ANSI B16.47 Series A Class 900 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-a-flanges/class-900-ser-a/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "9375b061b22ff41e19179e3d861288efef7c399e57b0494bca13bd5179cf4018"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-75-ser-b.html",
+      "title": "Texas Flange website, ANSI B16.47 Series B Class 75 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-b-flanges/class-75-ser-b/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "dc549810492b756476adb91fd717969a503fc7251619384eb7c660dbe3801061"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-150-ser-b.html",
+      "title": "Texas Flange website, ANSI B16.47 Series B Class 150 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-b-flanges/class-150-ser-b/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "a4343d20c4402eec84cdcb9b297e3bad79bbf52ae738f9a8c0dfe1b056a40dcd"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-300-ser-b.html",
+      "title": "Texas Flange website, ANSI B16.47 Series B Class 300 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-b-flanges/class-300-ser-b/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "53bba984529baf07348fc6191a048b0067b3e809f48a21d2bb5a39573a48d9d0"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-400-ser-b.html",
+      "title": "Texas Flange website, ANSI B16.47 Series B Class 400 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-b-flanges/class-400-ser-b/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "f86cd5d4fc8ec3722132e7c6a051d80a6976e0abf5b6bec7cfa3cf4b63fbfe58"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-600-ser-b.html",
+      "title": "Texas Flange website, ANSI B16.47 Series B Class 600 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-b-flanges/class-600-ser-b/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "2e90f3b9eabd68cf23abf54fd632c707ffcecb729069181424dfe07ffa689b80"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-900-ser-b.html",
+      "title": "Texas Flange website, ANSI B16.47 Series B Class 900 (HTML table of the same catalogue data)",
+      "url": "https://texasflange.com/products/flange-dims-weights/ansi-b16-47-series-b-flanges/class-900-ser-b/",
+      "use": "second reading of B16.47 weights",
+      "sha256": "8181fbff37393a841e5220721fca4f591776cad2cf5b4675fbc5bc6cf247a8ee"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-150-lwn.html",
+      "title": "Texas Flange website, Class 150 Standard Connection (long weld neck) specifications",
+      "url": "https://texasflange.com/products/flange-dims-weights/long-weld-neck-standard-connection-flanges/class-150-lwn/",
+      "use": "second reading of long weld neck weights",
+      "sha256": "f5dcd66987ae4267346ab47287a7086e225eb4afc0e5a2a38e2ed36841680ec3"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-300-lwn.html",
+      "title": "Texas Flange website, Class 300 Standard Connection (long weld neck) specifications",
+      "url": "https://texasflange.com/products/flange-dims-weights/long-weld-neck-standard-connection-flanges/class-300-lwn/",
+      "use": "second reading of long weld neck weights",
+      "sha256": "ed1b28f5462d103420d35b96f31e1424b2992bc78e1529d8db388a54219035af"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-400-lwn.html",
+      "title": "Texas Flange website, Class 400 Standard Connection (long weld neck) specifications",
+      "url": "https://texasflange.com/products/flange-dims-weights/long-weld-neck-standard-connection-flanges/class-400-lwn/",
+      "use": "second reading of long weld neck weights",
+      "sha256": "752d2801db37ab8a44f29f9803f943264ed9b674075b6f7d903a360cf4727453"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-600-lwn.html",
+      "title": "Texas Flange website, Class 600 Standard Connection (long weld neck) specifications",
+      "url": "https://texasflange.com/products/flange-dims-weights/long-weld-neck-standard-connection-flanges/class-600-lwn/",
+      "use": "second reading of long weld neck weights",
+      "sha256": "0043b854b35802f3bc8eef04b71139ced351b09ba1d4990d79e11a3c66dd043f"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-900-lwn.html",
+      "title": "Texas Flange website, Class 900 Standard Connection (long weld neck) specifications",
+      "url": "https://texasflange.com/products/flange-dims-weights/long-weld-neck-standard-connection-flanges/class-900-lwn/",
+      "use": "second reading of long weld neck weights",
+      "sha256": "49575354cfd1c5f50726049fd56a5568786fae6a5ad0053d1c2a0cc96c735aa4"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-1500-lwn.html",
+      "title": "Texas Flange website, Class 1500 Standard Connection (long weld neck) specifications",
+      "url": "https://texasflange.com/products/flange-dims-weights/long-weld-neck-standard-connection-flanges/class-1500-lwn/",
+      "use": "second reading of long weld neck weights",
+      "sha256": "198d30e0ccc6270c232e1b31c9de918f4b42a99e396ee00c7c5b4c3c3bb5f655"
+    },
+    {
+      "id": "tf-website",
+      "file": "tf-web-class-2500-lwn.html",
+      "title": "Texas Flange website, Class 2500 Standard Connection (long weld neck) specifications",
+      "url": "https://texasflange.com/products/flange-dims-weights/long-weld-neck-standard-connection-flanges/class-2500-lwn/",
+      "use": "second reading of long weld neck weights",
+      "sha256": "8a305a964987523e7ebb4503f422dc5f7950f63d1c5f32e1eb604c60efd819a2"
+    },
+    {
+      "id": "wermac",
+      "file": "wermac-weightchart-b16.5.html",
+      "title": "Werner Soelken, wermac.org 'ASME B16.5 Forged Flanges Weight Chart' (kg; the page credits Texas Flange as its source)",
+      "url": "https://www.wermac.org/flanges/weightchart_asme_b16-5.html",
+      "use": "second reading of B16.5 weights (kg)",
+      "sha256": "3ba79b5faf5e879722b31c16d7133c5d38507ed13374b0dd21232ad9a25a11d3"
+    }
+  ]
+}
