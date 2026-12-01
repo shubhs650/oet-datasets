@@ -1,0 +1,26 @@
+{
+  "id": "builtin.trunnion",
+  "name": "Lifting trunnions",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "welded-external",
+  "tags": ["attachment", "lifting"],
+  "note": "Lifting trunnions: per trunnion a pipe stub (NPS_tr, Sch XS, length L_tr), an end cap plate and a square reinforcing pad of shell thickness, × n_tr. Pipe from the project's pipe dataset. Not sized for the load; approximate defaults with no published source.",
+  "inputs": [
+    { "name": "t_shell", "unit": "mm", "default": 10, "binding": "shell.t", "$source": "shell t (binding); pad thickness" },
+    { "name": "n_tr", "unit": "count", "default": 2, "$source": "Tonnage default, no public source (review)" },
+    { "name": "NPS_tr", "unit": "none", "default": 12, "$source": "Tonnage default, no public source (review)" },
+    { "name": "L_tr", "unit": "mm", "default": 300, "$source": "Tonnage default, no public source (review)" },
+    { "name": "d_cap", "unit": "mm", "default": 400, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_cap", "unit": "mm", "default": 20, "$source": "Tonnage default, no public source (review)" },
+    { "name": "a_pad", "unit": "mm", "default": 600, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "stub", "kind": "pipe", "form": "pipe", "qty": "n_tr",
+      "note": "trunnion pipe", "params": { "nps": "NPS_tr", "schedule": "XS", "L": "L_tr" } },
+    { "id": "cap", "kind": "plate-circle", "form": "plate", "qty": "n_tr",
+      "note": "end cap plate", "params": { "d": "d_cap", "t": "t_cap" } },
+    { "id": "pad", "kind": "plate-rect", "form": "plate", "qty": "n_tr",
+      "note": "reinforcing pad, shell thickness", "params": { "w": "a_pad", "h": "a_pad", "t": "t_shell" } }
+  ]
+}

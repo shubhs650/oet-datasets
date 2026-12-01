@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Validate every datasets/*.json against schemas/dataset.schema.json plus uniqueness/provenance checks.
+"""Validate every datasets/*.json against schemas/dataset.schema.json plus uniqueness/provenance checks,
+and every parts/*.json (built-in parametric parts) against schemas/part.schema.json.
 Run with: python -I scripts/validate.py   (requires: pip install jsonschema)"""
 import json, sys, pathlib
 from jsonschema import validate
@@ -22,4 +23,13 @@ for f in sorted((root / "datasets").glob("*.json")):
         if d["kind"] == "transcribed" and not r[cols.index("verifiedBy")]:
             print(f"{f.name}: row {i} lacks verifiedBy"); bad += 1
     print(f"{f.name}: {len(d['rows'])} rows OK" if not bad else f"{f.name}: problems")
+part_schema = json.loads((root / "schemas/part.schema.json").read_text())
+ids = set()
+for f in sorted((root / "parts").glob("*.json")):
+    p = json.loads(f.read_text())
+    validate(p, part_schema)
+    if (p["id"], p["version"]) in ids:
+        print(f"{f.name}: duplicate part {p['id']} {p['version']}"); bad += 1
+    ids.add((p["id"], p["version"]))
+    print(f"{f.name}: part {p['id']} {p['version']} OK")
 sys.exit(1 if bad else 0)

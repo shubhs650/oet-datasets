@@ -1,0 +1,29 @@
+{
+  "id": "builtin.support-lugs",
+  "name": "Support lugs (brackets)",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "support",
+  "tags": ["support", "lugs"],
+  "note": "Bracket (lug) supports per Tonnage KERNEL §4: per lug two gussets, a base (bearing) plate and a top plate, × n_lugs. Approximate defaults with no published source; enter your standard's sizes or install a pack.",
+  "inputs": [
+    { "name": "n_lugs", "unit": "count", "default": 4, "$source": "Tonnage default, no public source (review)" },
+    { "name": "h_g", "unit": "mm", "default": 300, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w_g", "unit": "mm", "default": 200, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_g", "unit": "mm", "default": 16, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w_base", "unit": "mm", "default": 250, "$source": "Tonnage default, no public source (review)" },
+    { "name": "l_base", "unit": "mm", "default": 200, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_base", "unit": "mm", "default": 20, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w_top", "unit": "mm", "default": 250, "$source": "Tonnage default, no public source (review)" },
+    { "name": "l_top", "unit": "mm", "default": 150, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_top", "unit": "mm", "default": 16, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "gusset", "kind": "plate-rect", "form": "plate", "qty": "2*n_lugs",
+      "note": "gussets, two per lug", "params": { "w": "w_g", "h": "h_g", "t": "t_g" } },
+    { "id": "base", "kind": "plate-rect", "form": "plate", "qty": "n_lugs",
+      "note": "base (bearing) plate", "params": { "w": "w_base", "h": "l_base", "t": "t_base" } },
+    { "id": "top", "kind": "plate-rect", "form": "plate", "qty": "n_lugs",
+      "note": "top plate", "params": { "w": "w_top", "h": "l_top", "t": "t_top" } }
+  ]
+}

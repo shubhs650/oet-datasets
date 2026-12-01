@@ -1,0 +1,19 @@
+{
+  "id": "builtin.insulation-support-ring",
+  "name": "Insulation support ring",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "welded-external",
+  "tags": ["attachment", "insulation"],
+  "note": "A flat ring welded on the shell OD to carry insulation, radial width w (normally a little less than the insulation thickness), × n rings. Gaps between segments are ignored. Approximate defaults with no published source.",
+  "inputs": [
+    { "name": "D", "unit": "mm", "default": 2000, "binding": "shell.OD", "$source": "shell OD (binding); default used only without a shell" },
+    { "name": "n", "unit": "count", "default": 1, "$source": "one ring per instance unless entered" },
+    { "name": "w", "unit": "mm", "default": 50, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t", "unit": "mm", "default": 6, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "ring", "kind": "annulus", "form": "plate", "qty": "n",
+      "note": "ring on the shell OD", "params": { "od": "D + 2*w", "id": "D", "t": "t" } }
+  ]
+}

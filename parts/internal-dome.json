@@ -1,0 +1,49 @@
+{
+  "id": "builtin.internal-dome",
+  "name": "Internal dome with hole",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "inputs": [
+    {
+      "name": "D",
+      "unit": "mm",
+      "default": 2000,
+      "binding": "shell.ID"
+    },
+    {
+      "name": "k_R",
+      "unit": "none",
+      "default": 1
+    },
+    {
+      "name": "d_hole",
+      "unit": "mm",
+      "default": 300
+    },
+    {
+      "name": "t",
+      "unit": "mm",
+      "default": 10
+    }
+  ],
+  "primitives": [
+    {
+      "id": "dome",
+      "kind": "sphere-zone",
+      "form": "plate",
+      "qty": 1,
+      "note": "dome, mean radius k_R·ID + t/2",
+      "params": {
+        "R": "k_R*D + t/2",
+        "d_top": "d_hole",
+        "d_bot": "D",
+        "t": "t"
+      }
+    }
+  ],
+  "category": "welded-internal",
+  "tags": [
+    "internal"
+  ],
+  "note": "A spherical dish spanning the shell ID with a central hole: a sphere zone of inside crown radius k_R × ID, from the hole diameter to the shell ID. Approximate defaults with no published source."
+}

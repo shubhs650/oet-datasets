@@ -1,0 +1,26 @@
+{
+  "id": "builtin.leg-set",
+  "name": "Leg set",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "support",
+  "tags": ["support", "legs"],
+  "note": "Pipe legs per Tonnage KERNEL §4: n_legs pipe legs of NPS_leg Sch 40 and length L_leg, a square base plate on each, and an optional total bracing length L_brace of NPS_brace Sch 40 pipe. Pipe from the project's pipe dataset. Approximate defaults; for section legs copy the part and use a section primitive.",
+  "inputs": [
+    { "name": "n_legs", "unit": "count", "default": 4, "$source": "Tonnage default, no public source (review)" },
+    { "name": "L_leg", "unit": "mm", "default": 1500, "$source": "Tonnage default, no public source (review)" },
+    { "name": "NPS_leg", "unit": "none", "default": 6, "$source": "Tonnage default, no public source (review)" },
+    { "name": "a_base", "unit": "mm", "default": 250, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_base", "unit": "mm", "default": 20, "$source": "Tonnage default, no public source (review)" },
+    { "name": "L_brace", "unit": "mm", "default": 0, "$source": "no bracing unless entered" },
+    { "name": "NPS_brace", "unit": "none", "default": 2, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "leg", "kind": "pipe", "form": "pipe", "qty": "n_legs",
+      "note": "legs", "params": { "nps": "NPS_leg", "schedule": "40", "L": "L_leg" } },
+    { "id": "base", "kind": "plate-rect", "form": "plate", "qty": "n_legs",
+      "note": "base plate under each leg", "params": { "w": "a_base", "h": "a_base", "t": "t_base" } },
+    { "id": "brace", "kind": "pipe", "form": "pipe", "qty": "if(L_brace > 0, 1, 0)",
+      "note": "bracing, total length", "params": { "nps": "NPS_brace", "schedule": "40", "L": "max(L_brace, 1)" } }
+  ]
+}
