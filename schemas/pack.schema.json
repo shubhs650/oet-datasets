@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OET standard pack",
+  "type": "object",
+  "required": ["id", "name", "version", "attribution", "license", "tables", "parts"],
+  "properties": {
+    "id": { "type": "string" }, "name": { "type": "string" }, "version": { "type": "string" },
+    "attribution": { "type": "string" }, "license": { "type": "string" },
+    "tables": { "type": "array", "items": { "type": "object", "required": ["name", "keyInput", "mode", "csv"] } },
+    "parts": { "type": "array", "items": { "type": "object", "required": ["id", "name", "version", "inputs", "primitives", "category"] } },
+    "projectionTable": { "type": "array" }, "padRule": { "type": "object" }
+  }
+}

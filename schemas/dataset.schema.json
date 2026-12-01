@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OET dataset",
+  "type": "object",
+  "required": ["name", "version", "kind", "source", "columns", "rows", "units"],
+  "properties": {
+    "name": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)*$" },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "kind": { "enum": ["computed", "transcribed", "preset"] },
+    "source": { "type": "string" },
+    "sourceUrl": { "type": "string" },
+    "sourceRevision": { "type": "string" },
+    "license": { "type": "string" },
+    "unitsIn": { "type": "string" },
+    "units": { "type": "object" },
+    "note": { "type": "string" },
+    "columns": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "rows": { "type": "array", "items": { "type": "array" } }
+  },
+  "allOf": [
+    { "if": { "properties": { "kind": { "const": "transcribed" } } },
+      "then": { "properties": { "columns": { "contains": { "const": "verifiedBy" } } } } }
+  ]
+}
