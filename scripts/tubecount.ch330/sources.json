@@ -1,0 +1,59 @@
+{
+  "dataset": "tubecount.ch330",
+  "retrieved": "2026-12-01",
+  "note": "The PDF is not redistributed here. Download the URL to <sources-dir>/ch330-tube-counts.pdf; ocr.py writes the source sha256 into each reading's header line. The readings and layout.csv are committed; generate.py refuses an input whose sha256 differs.",
+  "sources": [
+    {
+      "id": "ch330",
+      "title": "'Tube Counts for Shell-and-Tube Heat Exchangers', R. Shankar Subramanian, Clarkson University CH330 course notes (PDF, 2 scanned pages, created 2014-07-03): a two-part published tube-count table reproduced for a design project",
+      "license": "Course notes reproducing a published handbook table; tube counts extracted as factual data with attribution, the PDF is not redistributed",
+      "files": [
+        {
+          "file": "ch330-tube-counts.pdf",
+          "url": "https://web2.clarkson.edu/projects/subramanian/ch330/notes/Shell%20and%20Tube%20Heat%20Exchanger%20Tube%20Counts.pdf",
+          "sha256": "6c666c75f8cbf6f534e8159c58f48c4c27468746537201a2b7494192cbb58b47"
+        }
+      ]
+    },
+    {
+      "id": "ppocr-v3-cell",
+      "title": "ch330 scan, reading by PaddleOCR PP-OCRv3 (rapidocr_onnxruntime 1.2.3), each cell cropped; scripts/tubecount.ch330/ocr.py",
+      "derivedFrom": "ch330",
+      "files": [],
+      "input": "input/ppocr-v3-cell.csv",
+      "inputSha256": "66824c3f5563b178b520e8b2c12378b141907d96f43912efcb908283f537be7a"
+    },
+    {
+      "id": "ppocr-v3-strip",
+      "title": "ch330 scan, reading by PaddleOCR PP-OCRv3 (rapidocr_onnxruntime 1.2.3), each column read as one strip; scripts/tubecount.ch330/ocr.py",
+      "derivedFrom": "ch330",
+      "files": [],
+      "input": "input/ppocr-v3-strip.csv",
+      "inputSha256": "03952e1ee78c95146a1ee7db157ff2701228d9feae49f9882791ceaf1d4e9514"
+    },
+    {
+      "id": "ppocr-v6-cell",
+      "title": "ch330 scan, reading by PaddleOCR PP-OCRv6 small (rapidocr 3.10.0), each cell cropped; scripts/tubecount.ch330/ocr.py",
+      "derivedFrom": "ch330",
+      "files": [],
+      "input": "input/ppocr-v6-cell.csv",
+      "inputSha256": "1a41e0b9c5a56af8e4fae7900cae7a7c01c083dd4a070bcd31546f03d9613fd5"
+    },
+    {
+      "id": "ppocr-v6-strip",
+      "title": "ch330 scan, reading by PaddleOCR PP-OCRv6 small (rapidocr 3.10.0), each column read as one strip; scripts/tubecount.ch330/ocr.py",
+      "derivedFrom": "ch330",
+      "files": [],
+      "input": "input/ppocr-v6-strip.csv",
+      "inputSha256": "97cf834efd57e263c1d51e2e325e8239e1825edd4c4a9c21cee12d19bb113d9f"
+    },
+    {
+      "id": "layout",
+      "title": "Row labels of the table (shell ID, OTL, tube OD, pitch, square/triangle) read by eye from the ch330 scan; checked by generate.py against the readings",
+      "derivedFrom": "ch330",
+      "files": [],
+      "input": "input/layout.csv",
+      "inputSha256": "189927d2ec5e8246c8f3702732e2ebe0d4379c55055020f6a85440e2d60a29e3"
+    }
+  ]
+}
