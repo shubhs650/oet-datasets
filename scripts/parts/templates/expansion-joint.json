@@ -1,0 +1,21 @@
+{
+  "id": "builtin.expansion-joint",
+  "name": "Expansion joint (bellows)",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "pressure",
+  "tags": ["exchanger", "expansion-joint"],
+  "note": "Shell bellows with n_conv U-shaped convolutions of height h and pitch p on the shell OD. Each convolution is developed as two flanks of height h plus two half-round crowns of diameter p/2 (length 2h + π·p/2), rolled at the convolution mean diameter OD + h. End collars and reinforcing rings are not included. Approximate defaults with no published source.",
+  "inputs": [
+    { "name": "D", "unit": "mm", "default": 1000, "binding": "shell.OD", "$source": "shell OD (binding); default used only without a shell" },
+    { "name": "n_conv", "unit": "count", "default": 2, "$source": "Tonnage default, no public source (review)" },
+    { "name": "h", "unit": "mm", "default": 75, "$source": "Tonnage default, no public source (review)" },
+    { "name": "p", "unit": "mm", "default": 60, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t", "unit": "mm", "default": 4, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "bellows", "kind": "cylinder", "form": "plate", "qty": 1,
+      "note": "convolutions developed at mean diameter OD + h",
+      "params": { "d": "D + h - t", "basis": "ID", "L": "n_conv*(2*h + PI*p/2)", "t": "t" } }
+  ]
+}

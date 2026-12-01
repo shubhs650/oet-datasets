@@ -1,0 +1,23 @@
+{
+  "id": "builtin.davit",
+  "name": "Davit",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "nozzle",
+  "tags": ["nozzle", "davit"],
+  "note": "Davit for a manway or blind cover: a pipe mast and arm (NPS_d, Sch XS) and two guide brackets. Not sized for the cover weight: check it and enter the sizes. Approximate defaults with no published source.",
+  "inputs": [
+    { "name": "NPS_d", "unit": "none", "default": 2, "$source": "Tonnage default, no public source (review)" },
+    { "name": "L_mast", "unit": "mm", "default": 1200, "$source": "Tonnage default, no public source (review)" },
+    { "name": "L_arm", "unit": "mm", "default": 700, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w_br", "unit": "mm", "default": 150, "$source": "Tonnage default, no public source (review)" },
+    { "name": "h_br", "unit": "mm", "default": 100, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_br", "unit": "mm", "default": 12, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "pipe", "kind": "pipe", "form": "pipe", "qty": 1,
+      "note": "mast and arm", "params": { "nps": "NPS_d", "schedule": "XS", "L": "L_mast + L_arm" } },
+    { "id": "bracket", "kind": "plate-rect", "form": "plate", "qty": 2,
+      "note": "guide brackets", "params": { "w": "w_br", "h": "h_br", "t": "t_br" } }
+  ]
+}

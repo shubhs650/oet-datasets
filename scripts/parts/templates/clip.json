@@ -1,0 +1,19 @@
+{
+  "id": "builtin.clip",
+  "name": "Pipe / platform clip",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "welded-external",
+  "tags": ["attachment", "clip"],
+  "note": "A welded clip plate for pipe supports or platform brackets, × n. Approximate defaults with no published source.",
+  "inputs": [
+    { "name": "n", "unit": "count", "default": 1, "$source": "one clip per instance unless entered" },
+    { "name": "w", "unit": "mm", "default": 100, "$source": "Tonnage default, no public source (review)" },
+    { "name": "h", "unit": "mm", "default": 150, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t", "unit": "mm", "default": 10, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "clip", "kind": "plate-rect", "form": "plate", "qty": "n",
+      "note": "clip plate", "params": { "w": "w", "h": "h", "t": "t" } }
+  ]
+}

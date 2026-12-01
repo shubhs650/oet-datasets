@@ -1,0 +1,23 @@
+{
+  "dataset": "flange.weldbend",
+  "retrieved": "2026-12-01",
+  "note": "Download each URL once into one folder under 'file'; extract.py refuses a file whose sha256 differs. Not committed (publisher's copyright); retrieved 2026-12-01.",
+  "sources": [
+    {
+      "id": "wb-catalogue",
+      "file": "weldbend-catalog-63.pdf",
+      "title": "Weldbend Corporation, Catalog, Sixty-Third Edition (imperial; 186 pages; PDF modified 2024-12-04)",
+      "url": "https://www.weldbend.com/catalog.pdf",
+      "use": "flange weights (lb), 'calculated flange weights' pp. 99-104",
+      "sha256": "c92aba906c9a2693417a339ab9c3f0de854c907d310556477c0ddd68f58a7c6d"
+    },
+    {
+      "id": "wb-metric",
+      "file": "weldbend-catalog-63-metric.pdf",
+      "title": "Weldbend Corporation, Catalog, Sixty-Third Edition, English metric version (186 pages; PDF modified 2022-03-02)",
+      "url": "https://www.weldbend.com/Catalog_63_English_Metric.pdf",
+      "use": "second reading of the same weights, printed in kg, pp. 99-104",
+      "sha256": "51960079f8495927fdc19209bbdc4e79dcec3a6fd0461d7d1f425cfd4c4a618a"
+    }
+  ]
+}

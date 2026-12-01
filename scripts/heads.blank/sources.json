@@ -1,0 +1,31 @@
+{
+  "dataset": "heads.blank",
+  "retrieved": "2026-12-01",
+  "note": "Both files are from oet-tonnage (MIT) at commit 0edcd63. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs.",
+  "sources": [
+    {
+      "id": "kernel-md",
+      "title": "Open Engineering Tools, Tonnage docs/KERNEL.md §2 'Heads' and §2.1 'Blank and ordered thickness' (ADR-0020)",
+      "license": "MIT (oet-tonnage)",
+      "files": [
+        {
+          "file": "oet-tonnage-KERNEL-0edcd63.md",
+          "url": "https://raw.githubusercontent.com/shubhs650/oet-tonnage/0edcd63d9aeb361a618182f26180f0ff4237a15a/docs/KERNEL.md",
+          "sha256": "8f1e706520977bb0dd543cd254e686b9d382961c3b0c5d51823f8b6f29d7a46c"
+        }
+      ]
+    },
+    {
+      "id": "kernel-code",
+      "title": "Open Engineering Tools, Tonnage packages/core/src/geometry/heads.ts DEFAULT_HEAD_BLANK (the values the kernel uses today)",
+      "license": "MIT (oet-tonnage)",
+      "files": [
+        {
+          "file": "oet-tonnage-heads-0edcd63.ts",
+          "url": "https://raw.githubusercontent.com/shubhs650/oet-tonnage/0edcd63d9aeb361a618182f26180f0ff4237a15a/packages/core/src/geometry/heads.ts",
+          "sha256": "e69d936d75e950fe0f0ff6116ce3d7b234721f96b719923da39edbc809af3e15"
+        }
+      ]
+    }
+  ]
+}

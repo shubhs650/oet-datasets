@@ -1,0 +1,49 @@
+{
+  "id": "builtin.tray-support-ring",
+  "name": "Tray support ring",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "inputs": [
+    {
+      "name": "D",
+      "unit": "mm",
+      "default": 2000,
+      "binding": "shell.ID"
+    },
+    {
+      "name": "n",
+      "unit": "count",
+      "default": 1
+    },
+    {
+      "name": "w",
+      "unit": "mm",
+      "default": 60
+    },
+    {
+      "name": "t",
+      "unit": "mm",
+      "default": 10
+    }
+  ],
+  "primitives": [
+    {
+      "id": "ring",
+      "kind": "annulus",
+      "form": "plate",
+      "qty": "n",
+      "note": "ring inside the shell ID",
+      "params": {
+        "od": "D",
+        "id": "D - 2*w",
+        "t": "t"
+      }
+    }
+  ],
+  "category": "welded-internal",
+  "tags": [
+    "internal",
+    "tray"
+  ],
+  "note": "A flat ring welded inside the shell to carry a tray, radial width w and thickness t (Tonnage KERNEL §5 defaults 60 mm and 10 mm), × n rings. Bolting bar and clamps are not included."
+}
