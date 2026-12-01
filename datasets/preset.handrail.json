@@ -1,0 +1,29 @@
+{
+  "name": "preset.handrail",
+  "version": "1.0.0",
+  "kind": "preset",
+  "source": "Pipe handrail mass per metre. Sources: [cfr-1910-23-2015] 29 CFR 1910.23 (2015 edition, govinfo): standard railing and pipe railing minimum sizes (US federal regulation, public domain)",
+  "sourceRevision": "retrieved 2026-12-01; sha256 per file in scripts/presets/sources.json",
+  "license": "US government work, public domain",
+  "units": {
+    "mass": "kg",
+    "length": "mm"
+  },
+  "note": "kg/m of railing edge: top and intermediate rail plus posts at the maximum spacing, minimum pipe size of 29 CFR 1910.23(e)(3)(ii) (2015); toeboard not included. Approximate engineering default for estimating; every value is editable per project. Not a design value: check the vendor data for the product actually supplied.",
+  "columns": [
+    "key",
+    "kgPerM",
+    "pipeNps",
+    "pipeSchedule",
+    "pipeKgPerM",
+    "railHeightMm",
+    "postSpacingMm",
+    "basis",
+    "sources",
+    "srcValue"
+  ],
+  "sourceUrl": "https://www.govinfo.gov/content/pkg/CFR-2015-title29-vol5/xml/CFR-2015-title29-vol5-sec1910-23.xml",
+  "rows": [
+    ["PIPE RAILING 1-1/2 SCH 40", 9.859, "1-1/2", "40", 4.0448, 1066.8, 2438.4, "4.0448 kg/m x (2 rails + 1066.8 mm post / 2438.4 mm spacing); pipe NPS 1-1/2 sch 40 = median published plain-end mass", "cfr-1910-23-2015+pipe.b36", "[cfr-1910-23-2015] For pipe railings, posts and top and intermediate railings shall be at least 1 1/2 inches nominal diameter with posts spaced not more than 8 feet on centers; [cfr-1910-23-2015] A standard railing shall consist of top rail, intermediate rail, and posts, and shall have a vertical height of 42 inches nominal; [pipe.b36:engineeringtoolbox-metric] 4.038 kg/m; [pipe.b36:tubingchina] 2.718 lb/ft; [pipe.b36:wermac] 4.05 kg/m"]
+  ]
+}

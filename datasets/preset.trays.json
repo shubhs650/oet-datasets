@@ -1,0 +1,27 @@
+{
+  "name": "preset.trays",
+  "version": "1.0.0",
+  "kind": "preset",
+  "source": "Tray deck weight per tray area. Sources: [nptel-103103027] NPTEL Chemical Engineering Design II (IIT, course 103103027), module 6 'Design of tall vessels', worked-example data",
+  "sourceRevision": "retrieved 2026-12-01; sha256 per file in scripts/presets/sources.json",
+  "license": "NPTEL course material, CC BY-SA; value extracted with attribution",
+  "units": {
+    "mass": "kg",
+    "length": "mm"
+  },
+  "note": "Tray weight excluding liquid, kg/m2 of tray (column cross-section) area. One generic value: no free source gives weights by tray type. Approximate engineering default for estimating; every value is editable per project. Not a design value: check the vendor data for the product actually supplied.",
+  "columns": [
+    "key",
+    "kgPerM2",
+    "kgPerM2Lo",
+    "kgPerM2Hi",
+    "nSources",
+    "basis",
+    "sources",
+    "srcValue"
+  ],
+  "sourceUrl": "https://archive.nptel.ac.in/content/storage2/courses/103103027/pdf/mod6.pdf",
+  "rows": [
+    ["GENERIC", 102, 102, 102, 1, "published nominal", "nptel-103103027", "[nptel-103103027] Tray loading (excluding liquid) = 1.0 KN/m2 of tray area"]
+  ]
+}
