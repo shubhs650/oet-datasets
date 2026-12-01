@@ -9,3 +9,4 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install jsonschema
       - run: python -I scripts/validate.py
+      - run: python -I scripts/run_tests.py
