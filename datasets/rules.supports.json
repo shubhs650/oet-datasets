@@ -1,0 +1,36 @@
+{
+  "name": "rules.supports",
+  "version": "1.0.0",
+  "kind": "preset",
+  "source": "Generic support rules (Tonnage KERNEL §4 defaults). Sources: [tonnage-kernel] Tonnage docs/KERNEL.md @ 7e1286d (maintainer-authored generic defaults: §4 supports, §6 OTL)",
+  "sourceRevision": "retrieved 2026-12-01; sha256 per file in scripts/presets/sources.json",
+  "license": "MIT (Open Engineering Tools)",
+  "units": {
+    "mass": "kg",
+    "length": "mm"
+  },
+  "note": "Scalar rules and the OD-stepped anchor-chair count for the built-in skirt and saddle parts. odMaxMm = upper OD bound of a step (empty = above the last bound). Approximate engineering default for estimating; every value is editable per project. Not a design value: check the vendor data for the product actually supplied.",
+  "columns": [
+    "key",
+    "odMaxMm",
+    "value",
+    "unit",
+    "basis",
+    "sources",
+    "srcValue"
+  ],
+  "sourceUrl": "https://github.com/shubhs650/oet-tonnage/blob/7e1286d3ac1be71693b51423b12e90e9e1483f16/docs/KERNEL.md",
+  "rows": [
+    ["SADDLE COUNT", null, 2, "count", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] **Saddles** (×2 default): web plate (width 0.3·OD"],
+    ["SADDLE MIN PLATE THICKNESS", null, 8, "mm", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] wear plate (arc 120°, width 0.3·OD... table), all thickness defaults ≈ shell t floored at 8 mm"],
+    ["SADDLE WEAR PLATE ARC", null, 120, "deg", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] wear plate (arc 120°, width 0.3·OD... table), all thickness defaults ≈ shell t floored at 8 mm"],
+    ["SADDLE WEAR PLATE WIDTH PER OD", null, 0.3, "ratio", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] wear plate (arc 120°, width 0.3·OD... table), all thickness defaults ≈ shell t floored at 8 mm"],
+    ["SADDLE WEB WIDTH PER OD", null, 0.3, "ratio", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] **Saddles** (×2 default): web plate (width 0.3·OD"],
+    ["SKIRT ANCHOR CHAIRS 1", 1000, 4, "count", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)"],
+    ["SKIRT ANCHOR CHAIRS 2", 2000, 8, "count", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)"],
+    ["SKIRT ANCHOR CHAIRS 3", 3000, 12, "count", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)"],
+    ["SKIRT ANCHOR CHAIRS 4", null, 16, "count", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] anchor chairs count = bolt count (default by OD class: ≤1000 → 4, ≤2000 → 8, ≤3000 → 12, else 16)"],
+    ["SKIRT BASE RING THICKNESS PER SKIRT T", null, 1.5, "ratio", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] base ring annulus (width default 0.08·OD, t default 1.5·t_skirt)"],
+    ["SKIRT BASE RING WIDTH PER OD", null, 0.08, "ratio", "Tonnage KERNEL §4 default", "tonnage-kernel", "[tonnage-kernel] base ring annulus (width default 0.08·OD, t default 1.5·t_skirt)"]
+  ]
+}

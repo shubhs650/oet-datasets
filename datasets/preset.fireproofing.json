@@ -1,0 +1,27 @@
+{
+  "name": "preset.fireproofing",
+  "version": "1.0.0",
+  "kind": "preset",
+  "source": "Fireproofing densities from manufacturers' data sheets. Sources: [carboline-pyrocrete-241] Carboline Pyrocrete 241 product page (cementitious fireproofing); [promat-fendolite-mii] Promat Cafco FENDOLITE MII technical data sheet (cementitious fireproofing); [akzonobel-chartek] International (AkzoNobel) Chartek 7 and Chartek 8E epoxy intumescent, product data sheets",
+  "sourceRevision": "retrieved 2026-12-01; sha256 per file in scripts/presets/sources.json",
+  "license": "Public product data sheet; factual values extracted with attribution",
+  "units": {
+    "mass": "kg",
+    "length": "mm"
+  },
+  "note": "Applied density, kg/m3; mass = area x thickness x density (operating only). Approximate engineering default for estimating; every value is editable per project. Not a design value: check the vendor data for the product actually supplied.",
+  "columns": [
+    "key",
+    "kgPerM3",
+    "kgPerM3Lo",
+    "kgPerM3Hi",
+    "nSources",
+    "basis",
+    "sources",
+    "srcValue"
+  ],
+  "rows": [
+    ["CEMENTITIOUS", 828, 775, 881, 2, "median of 2 published nominal values", "carboline-pyrocrete-241+promat-fendolite-mii", "[carboline-pyrocrete-241] A 55 lb./ft³ (881 kg/m³) density, Portland cement based, cementitious fireproofing; [promat-fendolite-mii] Density ASTM E605 775 kg/m3 (48.4pcf)"],
+    ["EPOXY INTUMESCENT", 1000, 1000, 1000, 1, "median of 2 published nominal values", "akzonobel-chartek", "[akzonobel-chartek] Density 1000 kg/m³ (62.427 lb/ft³); [akzonobel-chartek] Density 62.427 lb/ft³ (1000 kg/m³)"]
+  ]
+}

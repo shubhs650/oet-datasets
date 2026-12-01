@@ -1,0 +1,109 @@
+{
+  "dataset": "bolting.b165",
+  "retrieved": "2026-12-01",
+  "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. Precedence decides which source's printed text is cited first. A source votes once per cell; its files are pooled ('votes' limits which fields a file contributes).",
+  "sources": [
+    {
+      "id": "texasflange",
+      "precedence": 1,
+      "title": "Texas Flange, 'Bolt and Stud Dimensions for ASME B16.5 Flanges' (count, diameter, stud length RF and RTJ, classes 150-2500)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "files": [
+        {
+          "file": "texasflange-bolt.html",
+          "url": "https://texasflange.com/products/flange-dims-weights/bolt-and-stud-dimensions-asme-b16-5-flanges/",
+          "sha256": "97a3bb4b248c9b51247f86d3133d879215791ff6cb8fcb8d3ffd34275317bba7"
+        }
+      ]
+    },
+    {
+      "id": "engineeringtoolbox",
+      "precedence": 2,
+      "title": "The Engineering ToolBox, 'ASME/ANSI B16.5 Flanges and Bolt Dimensions - Class 150 to 2500' (d_464) and 'Forged Steel Flanges - Stud Charts' (d_1015, classes 150-1500)",
+      "license": "Public web pages; dimensional facts extracted with attribution",
+      "files": [
+        {
+          "file": "etb-d464.html",
+          "url": "https://www.engineeringtoolbox.com/flanges-bolts-dimensions-d_464.html",
+          "sha256": "93aa1d97aa0f7f58bdf05771ac53fee0a441cb1b9270cbb6776f0dd9b6f9fbab",
+          "votes": [
+            "count",
+            "dia"
+          ]
+        },
+        {
+          "file": "etb-d1015.html",
+          "url": "https://www.engineeringtoolbox.com/forged-flanges-studs-d_1015.html",
+          "sha256": "10f6043facd16cc766a55d5224d7e58e4e854a4600650bf4af5ec04ce037b99b"
+        }
+      ]
+    },
+    {
+      "id": "projectmaterials",
+      "precedence": 3,
+      "title": "Project Materials (blog.projectmaterials.com): 'Flange Bolt Chart' (classes 150-600 count, diameter, RF stud length; 900-2500 count x diameter for selected sizes), 'Stud Bolt Lengths for ASME B16.5 Flanges' (classes 150-600 RF, spiral wound gasket) and 'Stud Bolt Length Chart (B16.5)' (classes 150-2500)",
+      "license": "Public web pages; dimensional facts extracted with attribution",
+      "files": [
+        {
+          "file": "pm-boltchart.html",
+          "url": "https://blog.projectmaterials.com/quick-answers/gaskets-bolts/flange-bolt-chart/",
+          "sha256": "b8cac5db34ad89b1d8be20d2903f6b4751908f9302d0046c71b31029f510166b"
+        },
+        {
+          "file": "pm-studlen.html",
+          "url": "https://blog.projectmaterials.com/quick-answers/flanges/stud-bolt-lengths-asme-b16-5/",
+          "sha256": "d52482ad563c518143f8ede5dc307901ed59e6ecb2adc5e974e2a6ac71f818bf"
+        },
+        {
+          "file": "pm-studlenchart.html",
+          "url": "https://blog.projectmaterials.com/charts/stud-bolt-length-chart/",
+          "sha256": "2b3c0001b8ce10b7642207cb14d6e8e74c50f4f82499793f2fa63eff8539ecef",
+          "votes": [
+            "count",
+            "dia"
+          ],
+          "note": "Stud lengths on this page run about 1 in longer than every other source (different, unstated basis); they are extracted but do not vote."
+        }
+      ]
+    },
+    {
+      "id": "wermac",
+      "precedence": 4,
+      "title": "Werner Sölken, wermac.org 'Dimensions of Heavy Hex Nuts ASME B18.2.2 used with Stud Bolts ASME B16.5'",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "files": [
+        {
+          "file": "wermac-nuts.html",
+          "url": "https://wermac.org/bolts/dimensions_heavy-hex-nuts_asme-B18-2-2_used-with-stud-bolts-asme-B16-5.html",
+          "sha256": "1631717e96654b429390a71a0df2d958ef4bd8596de9d157aded2f2c6d0259b9"
+        }
+      ]
+    },
+    {
+      "id": "engineersedge",
+      "precedence": 5,
+      "title": "Engineers Edge, 'Heavy Hex Nut Size Table Chart per ASME B18.2.2' (with approximate weight per nut)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "files": [
+        {
+          "file": "ee-heavynut.html",
+          "url": "https://www.engineersedge.com/heavy_nut.htm",
+          "sha256": "a5aec1a5593aee2c9f980166895a0b3f103f1e416d2fb6a5ec5949c8d67efcd5"
+        }
+      ]
+    },
+    {
+      "id": "amesweb",
+      "precedence": 6,
+      "title": "AMES Web, 'Heavy Hex Nut Dimensions Table' (ASME B18.2.2)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "files": [
+        {
+          "file": "ames-heavynut.html",
+          "url": "https://amesweb.info/Fasteners/Nut/Heavy-Hex-Nut-Sizes-Dimensions-Table.aspx",
+          "sha256": "97e1e59f6580f5ad5876df59eabdff0953fb9d416d42bb71a7983cd38b4addf7"
+        }
+      ]
+    }
+  ]
+}
