@@ -16,11 +16,11 @@ verification/<name>.json    second-source spot-check rows used by tests
 
 ## Datasets (see Tonnage docs/DATASETS.md)
 
-Available: `pipe.b36` 1.0.0, `tube.tema` 1.0.0 and `bolting.b165` 1.0.0 (computed, dimensions only), `flange.texasflange` 1.0.0 and `fitting.b169` 1.0.0 (transcribed), `materials` 1.0.0 (transcribed, every row script-cross-checked), `heads.blank` 1.0.0 (preset). Provenance in `scripts/<name>/SOURCE.md`, open items in `scripts/<name>/REVIEW.md`. Presets 1.0.0 — `preset.insulation`, `preset.cladding`, `preset.fireproofing`, `preset.packing`, `preset.demister`, `preset.platform`, `preset.handrail`, `preset.trays`, `preset.otl-clearance` — and `rules.supports` 1.0.0 (approximate defaults; provenance in `scripts/presets/SOURCE.md`, gaps in `scripts/presets/REVIEW.md`).
+Available: `pipe.b36` 1.0.0, `tube.tema` 1.0.0 and `bolting.b165` 1.0.0 (computed, dimensions only), `flange.texasflange` 1.0.0, `flange.weldbend` 1.0.0 and `fitting.b169` 1.0.0 (transcribed; flange cross-check in `scripts/flange.weldbend/CROSSCHECK.md`), `materials` 1.0.0 (transcribed, every row script-cross-checked), `heads.blank` 1.0.0 (preset). Provenance in `scripts/<name>/SOURCE.md`, open items in `scripts/<name>/REVIEW.md`. Presets 1.0.0 — `preset.insulation`, `preset.cladding`, `preset.fireproofing`, `preset.packing`, `preset.demister`, `preset.platform`, `preset.handrail`, `preset.trays`, `preset.otl-clearance` — and `rules.supports` 1.0.0 (approximate defaults; provenance in `scripts/presets/SOURCE.md`, gaps in `scripts/presets/REVIEW.md`).
 
 Planned:
 
-`flange.<second>` · `section.is` · `section.eu` · `section.us` · `preset.davit` · `preset.ladder` · `preset.dimple` · `stress.sec2d-small`
+`section.is` · `section.eu` · `section.us` · `preset.davit` · `preset.ladder` · `preset.dimple` · `stress.sec2d-small`
 
 ## Rules
 
