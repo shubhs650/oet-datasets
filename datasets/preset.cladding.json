@@ -1,0 +1,28 @@
+{
+  "name": "preset.cladding",
+  "version": "1.0.0",
+  "kind": "preset",
+  "source": "Aluminium jacketing mass per area. Sources: [jm-metal-jacketing] Johns Manville Metal Jacketing brochure (common aluminium jacketing thicknesses); [wikipedia-aluminium] Wikipedia, 'Aluminium', revision 1388815225 (density of aluminium)",
+  "sourceRevision": "retrieved 2026-12-01; sha256 per file in scripts/presets/sources.json",
+  "license": "CC BY-SA 4.0 page; physical constant extracted with attribution; Public product data sheet; factual values extracted with attribution",
+  "units": {
+    "mass": "kg",
+    "length": "mm"
+  },
+  "note": "kg/m2 of jacketing = thickness x aluminium density; overlaps and bands not included. Approximate engineering default for estimating; every value is editable per project. Not a design value: check the vendor data for the product actually supplied.",
+  "columns": [
+    "key",
+    "thicknessMm",
+    "kgPerM2",
+    "basis",
+    "sources",
+    "srcValue"
+  ],
+  "rows": [
+    ["ALUMINIUM 0.016 IN", 0.4064, 1.097, "0.4064 mm x 2700 kg/m3", "jm-metal-jacketing+wikipedia-aluminium", "[jm-metal-jacketing] The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.; [wikipedia-aluminium] The density of aluminium is 2.70 g/cm"],
+    ["ALUMINIUM 0.020 IN", 0.508, 1.372, "0.508 mm x 2700 kg/m3", "jm-metal-jacketing+wikipedia-aluminium", "[jm-metal-jacketing] The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.; [wikipedia-aluminium] The density of aluminium is 2.70 g/cm"],
+    ["ALUMINIUM 0.024 IN", 0.6096, 1.646, "0.6096 mm x 2700 kg/m3", "jm-metal-jacketing+wikipedia-aluminium", "[jm-metal-jacketing] The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.; [wikipedia-aluminium] The density of aluminium is 2.70 g/cm"],
+    ["ALUMINIUM 0.032 IN", 0.8128, 2.195, "0.8128 mm x 2700 kg/m3", "jm-metal-jacketing+wikipedia-aluminium", "[jm-metal-jacketing] The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.; [wikipedia-aluminium] The density of aluminium is 2.70 g/cm"],
+    ["ALUMINIUM 0.040 IN", 1.016, 2.743, "1.016 mm x 2700 kg/m3", "jm-metal-jacketing+wikipedia-aluminium", "[jm-metal-jacketing] The most common gauges of aluminum • Ell-JacsTM Plus - Aluminum Elbows • Stainless Steel Wing Seals utilized for smooth, stucco embossed with PFMB • Stainless Steel Tie Wire or corrugated rolled jacketing are 0.016”, • Multi-fit Elbows • Stainless Steel Screws 0.020”, 0.024”, 0.032”, and 0.040”.; [wikipedia-aluminium] The density of aluminium is 2.70 g/cm"]
+  ]
+}

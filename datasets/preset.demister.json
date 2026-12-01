@@ -1,0 +1,32 @@
+{
+  "name": "preset.demister",
+  "version": "1.0.0",
+  "kind": "preset",
+  "source": "Knitted wire mesh pad densities from a vendor table. Sources: [sulzer-knitmesh] Sulzer 'Gas/Liquid Separation Technology' brochure, Table B: standard KnitMesh mist eliminator types (metal designs)",
+  "sourceRevision": "retrieved 2026-12-01; sha256 per file in scripts/presets/sources.json",
+  "license": "Public product data sheet; factual values extracted with attribution",
+  "units": {
+    "mass": "kg",
+    "length": "mm"
+  },
+  "note": "Mesh density, kg/m3, keyed 'METAL MESH <kg/m3>'. Pad mass = area x pad thickness x density; support grids are not included. Approximate engineering default for estimating; every value is editable per project. Not a design value: check the vendor data for the product actually supplied.",
+  "columns": [
+    "key",
+    "kgPerM3",
+    "kgPerM3Lo",
+    "kgPerM3Hi",
+    "nSources",
+    "basis",
+    "sources",
+    "srcValue"
+  ],
+  "sourceUrl": "https://skoge.folk.ntnu.no/prost/proceedings/distillation10/DA2010%20Sponsor%20Information/Sulzer/Gas_Liquid_Separation_Technology_20090819.pdf",
+  "rows": [
+    ["METAL MESH 80", 80, 80, 80, 1, "published nominal", "sulzer-knitmesh", "[sulzer-knitmesh] 4540 99% 5 80"],
+    ["METAL MESH 96", 96, 96, 96, 1, "median of 2 published nominal values", "sulzer-knitmesh", "[sulzer-knitmesh] 4530 98.75% 6 96; [sulzer-knitmesh] 9036 98.75% 6 96"],
+    ["METAL MESH 107", 107, 107, 107, 1, "published nominal", "sulzer-knitmesh", "[sulzer-knitmesh] 9059 98.5% 7 107"],
+    ["METAL MESH 144", 144, 144, 144, 1, "median of 2 published nominal values", "sulzer-knitmesh", "[sulzer-knitmesh] 9030 98% 9 144; [sulzer-knitmesh] 9030-L2 98% 9 144"],
+    ["METAL MESH 170", 170, 170, 170, 1, "published nominal", "sulzer-knitmesh", "[sulzer-knitmesh] 9032 97.75% 10.5 170"],
+    ["METAL MESH 192", 192, 192, 192, 1, "median of 2 published nominal values", "sulzer-knitmesh", "[sulzer-knitmesh] 9033 97.5% 12 192; [sulzer-knitmesh] Metal 9001 97.5% 12 192"]
+  ]
+}
