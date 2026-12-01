@@ -1,0 +1,135 @@
+{
+  "dataset": "pipe.b36",
+  "retrieved": "2026-12-01",
+  "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. Precedence decides which source's printed text is kept when agreeing sources round differently.",
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Wikipedia, 'Nominal Pipe Size', revision 1372991752 (tables citing ASME B36.10M / B36.19M)",
+      "license": "CC BY-SA 4.0 page; dimensional facts extracted with attribution",
+      "precedence": 1,
+      "files": [
+        {
+          "file": "wikipedia-nps.html",
+          "url": "https://en.wikipedia.org/w/index.php?title=Nominal_Pipe_Size&oldid=1372991752",
+          "sha256": "e18db1d34f60cc1f739ff3b919aeea2047b2da1ea661ee9edafafc6a1ddb1644"
+        }
+      ]
+    },
+    {
+      "id": "wermac",
+      "title": "Werner Sölken, wermac.org 'Dimensions of pipes according to ASME B36.10' parts a-k (NPS 1/8-80: identification, schedule, OD, wall, lb/ft and kg/m)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 2,
+      "files": [
+        {
+          "file": "wermac-b36.10-part-a.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-a.html",
+          "sha256": "9e6bd18563062eae4e957c8007a37a18859399746ddc74dea351287ec5f7914a"
+        },
+        {
+          "file": "wermac-b36.10-part-b.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-b.html",
+          "sha256": "63f08b0255e13428120496225a0b6d4d58c44921962b430d1bbb0b35a61481bc"
+        },
+        {
+          "file": "wermac-b36.10-part-c.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-c.html",
+          "sha256": "ecf0fa73878abbb8a5dbfd54aff37df4d23fd0fffdd140b6341ef518f32e0987"
+        },
+        {
+          "file": "wermac-b36.10-part-d.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-d.html",
+          "sha256": "471273147e895d32df52ef6c66a51259de4c96da0b6864fa251d861eda047af1"
+        },
+        {
+          "file": "wermac-b36.10-part-e.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-e.html",
+          "sha256": "70d84f13bf5137c459669cef62fa0d78980ec9f5abceba3df1d9af618870fcf4"
+        },
+        {
+          "file": "wermac-b36.10-part-f.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-f.html",
+          "sha256": "443d74484edb93c6ad0e16bbba5b6af2414b04c7c3a87fd0cde01f05a50b7bf7"
+        },
+        {
+          "file": "wermac-b36.10-part-g.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-g.html",
+          "sha256": "3f54ba62a9c2b871ce999b38d3d09eda881bb88646c5bc7a5771dea548badaa0"
+        },
+        {
+          "file": "wermac-b36.10-part-h.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-h.html",
+          "sha256": "11567a9851105ea138b887e680753a20532a19a7d305ce3889931c168456e70a"
+        },
+        {
+          "file": "wermac-b36.10-part-i.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-i.html",
+          "sha256": "c560dbbf71c8c5d966b7b644dfc15b4d6451ce949587f48a0e21ed564a23271a"
+        },
+        {
+          "file": "wermac-b36.10-part-j.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-j.html",
+          "sha256": "ec17415627e070a0a15f367f3ce60874f860327b88ecf57f870bdad721104d29"
+        },
+        {
+          "file": "wermac-b36.10-part-k.html",
+          "url": "https://www.wermac.org/pipes/dim_b36.10_pipes_part-k.html",
+          "sha256": "992a51217c2e813c4b0f47500b2e105bdc4c21ea30cc71996951327ba146103c"
+        }
+      ]
+    },
+    {
+      "id": "engineersedge",
+      "title": "Engineers Edge, 'Standard Pipe Schedules Pipe Sizes Chart Table Data'",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 3,
+      "files": [
+        {
+          "file": "engineersedge.html",
+          "url": "https://engineersedge.com/pipe_schedules.htm",
+          "sha256": "c7995b1b1684905a761c249a054a5cd1e34c4aef8240079f6231023b35b3c16f"
+        }
+      ]
+    },
+    {
+      "id": "engineeringtoolbox-wall",
+      "title": "The Engineering ToolBox, 'Pipes - Nominal Wall Thickness' (inch, schedules 10-160, STD, XS, XXS)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 4,
+      "files": [
+        {
+          "file": "engineeringtoolbox-d1337.html",
+          "url": "https://www.engineeringtoolbox.com/nominal-wall-thickness-pipe-d_1337.html",
+          "sha256": "dec3d52fd7290b448615a09ae4095b8446c633877d064c79e7627f877d21f9a0"
+        }
+      ]
+    },
+    {
+      "id": "tubingchina",
+      "title": "Zhejiang Guanyu (tubingchina.com), 'ANSI Standard Steel Pipe Chart ASME B36.10 ASME B36.19' (OD, wall, lb/ft)",
+      "license": "Public vendor web page; dimensional facts extracted with attribution",
+      "precedence": 5,
+      "files": [
+        {
+          "file": "tubingchina.html",
+          "url": "https://tubingchina.com/ansi-standard-pipe-chart-schdule.htm",
+          "sha256": "a246bd9c98cba2f382a31e4c9ccfc64a6b92e0cb2ffee015095030de349cb590"
+        }
+      ]
+    },
+    {
+      "id": "engineeringtoolbox-metric",
+      "title": "The Engineering ToolBox, 'ASME/ANSI B36.10/19 - Carbon, Alloy and Stainless Steel Pipes - Dimensions - Metric Units' (mm, kg/m)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 6,
+      "files": [
+        {
+          "file": "engineeringtoolbox-d42.html",
+          "url": "https://www.engineeringtoolbox.com/asme-steel-pipes-sizes-d_42.html",
+          "sha256": "d03a911d0507e5c7a39c3887d50ce93ea6196c57424365c3fe7bf7969a07fd6d"
+        }
+      ]
+    }
+  ]
+}

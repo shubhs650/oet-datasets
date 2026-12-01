@@ -9,13 +9,18 @@ datasets/<name>.json        one dataset per file (format: schemas/dataset.schema
 packs/<id>/pack.json        standard packs (company supports/clips/lugs as lookup tables + parts)
 packs/<id>/*.csv
 schemas/                    JSON schemas for datasets and packs
-scripts/                    extraction/generation scripts (python, run with -I); inputs committed
+scripts/<name>/             extraction/generation scripts (python, run with -I); inputs committed
+scripts/run_tests.py        runs every scripts/<name>/test_*.py
 verification/<name>.json    second-source spot-check rows used by tests
 ```
 
-## Datasets (planned; see Tonnage docs/DATASETS.md)
+## Datasets (see Tonnage docs/DATASETS.md)
 
-`pipe.b36` · `tube.tema` · `flange.texasflange` · `flange.<second>` · `bolting.b165` · `fitting.b169` · `section.is` · `section.eu` · `section.us` · `preset.*` · `rules.supports` · `heads.blank` · `stress.sec2d-small` · `materials`
+Available: `pipe.b36` 1.0.0 and `tube.tema` 1.0.0 (computed; provenance in `scripts/<name>/SOURCE.md`, open items in `scripts/<name>/REVIEW.md`).
+
+Planned:
+
+`flange.texasflange` · `flange.<second>` · `bolting.b165` · `fitting.b169` · `section.is` · `section.eu` · `section.us` · `preset.*` · `rules.supports` · `heads.blank` · `stress.sec2d-small` · `materials`
 
 ## Rules
 

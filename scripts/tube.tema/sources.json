@@ -1,0 +1,98 @@
+{
+  "dataset": "tube.tema",
+  "retrieved": "2026-12-01",
+  "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. Precedence decides which source's printed text is kept when agreeing sources print differently.",
+  "sources": [
+    {
+      "id": "engineeringtoolbox",
+      "title": "The Engineering ToolBox, 'BWG - Birmingham Wire Gauge' (inch, mm)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 1,
+      "files": [
+        {
+          "file": "engineeringtoolbox-d508.html",
+          "url": "https://www.engineeringtoolbox.com/BWG-wire-gage-d_508.html",
+          "sha256": "640a02e6550401fb2dff84829937f1b1adc430c2371eb3877aa610994238b475"
+        }
+      ]
+    },
+    {
+      "id": "neutrium",
+      "title": "Neutrium, 'Birmingham Wire Gauge' (inch, mm)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 2,
+      "files": [
+        {
+          "file": "neutrium-bwg.html",
+          "url": "https://neutrium.net/articles/piping/birmingham-wire-gauge/",
+          "sha256": "e24d989d4a2b35c5d4683a491209a1a746b456ebf711ff3fc3e87341b1395017"
+        }
+      ]
+    },
+    {
+      "id": "wermac-bwg",
+      "title": "wermac.org, 'BWG Gauges' (inch, mm)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 3,
+      "files": [
+        {
+          "file": "wermac-bwg.html",
+          "url": "https://wermac.org/pipes/birmingham_wire_gauge.html",
+          "sha256": "ed277d6955a3001cec832b1bb64e4ec4cf41d4a9d9db86a870828338eddc194c"
+        }
+      ]
+    },
+    {
+      "id": "projectmaterials",
+      "title": "Project Materials, 'BWG to MM Chart (Gauges 0-36)'",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 4,
+      "files": [
+        {
+          "file": "projectmaterials-bwg-mm.html",
+          "url": "https://blog.projectmaterials.com/charts/bwg-to-mm-chart/",
+          "sha256": "a6e3b1c3b5799f4e0d7ca71d8e0b34f2fc706f463c2887fb60cef8c7ef409655"
+        }
+      ]
+    },
+    {
+      "id": "usaindustries",
+      "title": "USA Industries, 'Nominal Tube Dimensions Chart (BWG)' (gauge walls; tube ID by OD x BWG)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 5,
+      "files": [
+        {
+          "file": "usaindustries-bwg-tube.html",
+          "url": "https://usaindustries.com/tube-plugs/bwg-tube-size-chart/",
+          "sha256": "326768ccf3ddcffadb79c3345ceaa82c90797e1c0fe33f7e5faf3359e6a09fff"
+        }
+      ]
+    },
+    {
+      "id": "wermac-tubing",
+      "title": "wermac.org, 'Dimensions and weights of tubing' (tube OD list)",
+      "license": "Public web page; dimensional facts extracted with attribution",
+      "precedence": 6,
+      "files": [
+        {
+          "file": "wermac-tubing.html",
+          "url": "https://www.wermac.org/pipes/tubing_dims_weights.html",
+          "sha256": "38c7b8068a8b5011f60193567dfa4ebc2d73e3003127e67a60292f91448daf2d"
+        }
+      ]
+    },
+    {
+      "id": "tps-technitube",
+      "title": "TPS-Technitube Röhrenwerke, 'Heat Exchanger & Condenser Tubes ex Stock' PDF (stock tube ODs)",
+      "license": "Public manufacturer brochure; tube sizes extracted with attribution",
+      "precedence": 7,
+      "files": [
+        {
+          "file": "tps-technitube-heat-exchanger.pdf",
+          "url": "https://www.tps-technitube.com/download/pdfs/EN_PP_TPS_Heat-Exchanger.pdf",
+          "sha256": "491a00d752cb4751b4607ed8296b109511b5c169a0a626f583bab5b3e573d205"
+        }
+      ]
+    }
+  ]
+}
