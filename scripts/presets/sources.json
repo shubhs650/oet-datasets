@@ -1,0 +1,858 @@
+{
+  "dataset": "presets",
+  "retrieved": "2026-12-01",
+  "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. tonnage-kernel.md is docs/KERNEL.md of the private oet-tonnage repository at the pinned commit.",
+  "sources": [
+    {
+      "id": "rockwool-prorox-wm960",
+      "title": "ROCKWOOL ProRox WM 960 wired mat, product data sheets (EN and ASTM editions)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "rockwool-prorox-wm960-en.pdf",
+          "url": "https://rti.rockwool.com/syssiteassets/tools--documentation/products-industrial/product-data-sheets/english/rw-ti-pds-prorox-wm-960-en-UM.pdf",
+          "sha256": "662ef4ffdae2008b0dce5c239244c64979d1bd7ce5f9db52cc036f7a23088f58"
+        },
+        {
+          "file": "rockwool-prorox-wm960-astm.pdf",
+          "url": "https://www.rti.ROCKWOOL.com/siteassets/tools--documentation/products-industrial/product-data-sheets/astm/rw-ti-pds-prorox-wm-960-astm.pdf",
+          "sha256": "d3bb78b74683a149b4aca395f36cd0c844c3a30d450e5d9758a504e9fd73deda"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "rockwool-prorox-wm960-en.pdf",
+          "type": "value",
+          "pattern": "Nominal density (?P<v>\\d+(?:\\.\\d+)?) kg/m3 EN 1602",
+          "dataset": "preset.insulation",
+          "key": "MINERAL WOOL WIRED MAT",
+          "column": "kgPerM3",
+          "unit": "kg/m3",
+          "bound": "nominal",
+          "page": 1
+        },
+        {
+          "file": "rockwool-prorox-wm960-astm.pdf",
+          "type": "value",
+          "pattern": "Density (?P<v>\\d+(?:\\.\\d+)?) lb/ft3 \\(\\d+ kg/m3\\) ASTM C167",
+          "dataset": "preset.insulation",
+          "key": "MINERAL WOOL WIRED MAT",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "nominal",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "rockwool-prorox-ps960",
+      "title": "ROCKWOOL ProRox PS 960 pipe sections, product data sheets (ASTM and EN editions)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "rockwool-prorox-ps960-astm.pdf",
+          "url": "https://rti.rockwool.com/siteassets/tools--documentation/products-industrial/product-data-sheets/astm/rw-ti-pds-prorox-ps-960-na-astm_en.pdf",
+          "sha256": "9ed7f1497ed076d3574be7e9b589b7bda2515696f03895e65c233e51e278c279"
+        },
+        {
+          "file": "rockwool-prorox-ps960-en.pdf",
+          "url": "https://rti.rockwool.com/siteassets/tools--documentation/documentation/marine--offshore-global/datasheets/rw-ti-prorox-ps-960_wr-tech_en.pdf",
+          "sha256": "a4e96c88131fec1baa3235b7335ddefdfa5e64c1a2fb3a4c4186ccb21b0b940e"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "rockwool-prorox-ps960-astm.pdf",
+          "type": "value",
+          "pattern": "Nominal density (?P<v>\\d+(?:\\.\\d+)?) lb/ft³ \\(\\d+ kg/m3\\)",
+          "dataset": "preset.insulation",
+          "key": "MINERAL WOOL PIPE SECTION",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "nominal",
+          "page": 1
+        },
+        {
+          "file": "rockwool-prorox-ps960-astm.pdf",
+          "type": "value",
+          "pattern": "Actual density > (?P<v>\\d+(?:\\.\\d+)?) lb/ft³",
+          "dataset": "preset.insulation",
+          "key": "MINERAL WOOL PIPE SECTION",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "min",
+          "page": 1
+        },
+        {
+          "file": "rockwool-prorox-ps960-en.pdf",
+          "type": "value",
+          "pattern": "Nominal density \\(\\*\\) ≥ (?P<v>\\d+(?:\\.\\d+)?) kg/m3",
+          "dataset": "preset.insulation",
+          "key": "MINERAL WOOL PIPE SECTION",
+          "column": "kgPerM3",
+          "unit": "kg/m3",
+          "bound": "min",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "jm-thermo-1200",
+      "title": "Johns Manville Thermo-1200 calcium silicate (ASTM C533 Type I), data sheet",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "jm-thermo1200-ds.pdf",
+          "url": "https://JM.com/content/dam/jm/global/en/industrial-insulation/calcium-silicate/thermo-1200/JM_IND_Thermo-1200_DS.pdf",
+          "sha256": "07ab9f0ce012dbe24b6aa30e68ba4f3a6ea40bc88c80b9ee4b8ad1cd3ab65fe5"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "jm-thermo1200-ds.pdf",
+          "type": "value",
+          "pattern": "Density \\(Dry\\) Average <(?P<v>\\d+(?:\\.\\d+)?)pcf",
+          "dataset": "preset.insulation",
+          "key": "CALCIUM SILICATE",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "max",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "jm-super-caltemp-1700",
+      "title": "Johns Manville Super Caltemp Gold 1700 calcium silicate (ASTM C533 Type II), technical data sheet (General Insulation copy)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "jm-super-caltemp-gold-1700.pdf",
+          "url": "https://www.generalinsulation.com/wp-content/uploads/2014/08/Super-Caltemp-Gold-1700-TDS.pdf",
+          "sha256": "5da8b2c7b757d749fd032c619c5523f298e826647793db913db763a12b27081b"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "jm-super-caltemp-gold-1700.pdf",
+          "type": "value",
+          "pattern": "ASTM C533 Type II Density \\(Average\\) (?P<v>\\d+(?:\\.\\d+)?) pcf",
+          "dataset": "preset.insulation",
+          "key": "CALCIUM SILICATE TYPE II",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "nominal",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "perlite-institute",
+      "title": "Perlite Institute, 'Perlite Molded Insulation' data sheet (ASTM C610 properties)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "perlite-institute-molded.pdf",
+          "url": "https://www.perlite.org/wp-content/uploads/2023/12/Perlite-Molded-Insulation.pdf",
+          "sha256": "3ffdf52f1d3ee2d28d8c88db88f61500dfcccf8ac98cc4f43d03a2be9b334544"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "perlite-institute-molded.pdf",
+          "type": "value",
+          "pattern": "Density lb/ft3 \\(kg/m3\\) < (?P<v>\\d+(?:\\.\\d+)?) \\(\\d+\\)",
+          "dataset": "preset.insulation",
+          "key": "EXPANDED PERLITE",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "max",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "foamglas-one",
+      "title": "Owens Corning FOAMGLAS ONE cellular glass, product data sheet 10024264",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "foamglas-one-pds.pdf",
+          "url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/EIS/10024264/10024264-FOAMGLAS-ONE-PDS.pdf",
+          "sha256": "f3c98d55acca77d404faf68539c1ff6779b9c59158f3587981f1a091adeffef6"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "foamglas-one-pds.pdf",
+          "type": "value",
+          "pattern": "Density \\(±12%\\) C303 (?P<v>\\d+(?:\\.\\d+)?) kg/m3",
+          "dataset": "preset.insulation",
+          "key": "CELLULAR GLASS",
+          "column": "kgPerM3",
+          "unit": "kg/m3",
+          "bound": "nominal",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "jm-trymer",
+      "title": "Johns Manville Trymer PIR 2000XP and 2500 polyisocyanurate, data sheets",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "jm-trymer-2000xp.pdf",
+          "url": "https://www.jm.com/content/dam/jm/global/en/industrial-insulation/polyisocynurate/trymer-pir/JM_IND_TrymerPIR_2000XP_DS.pdf",
+          "sha256": "98c90d50c3d7f78893e4af98f1fa5684ddcd69f848e320a9dcf60d5544d29dbc"
+        },
+        {
+          "file": "jm-trymer-2500.pdf",
+          "url": "https://www.jm.com/content/dam/jm/global/en/industrial-insulation/polyisocynurate/trymer-pir/JM_IND_TrymerPIR_2500_DS.pdf",
+          "sha256": "ae64ca25841bc63221260420b14124b2413f1411dfdc51d256c0218cc5ea298a"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "jm-trymer-2000xp.pdf",
+          "type": "value",
+          "pattern": "Density, ASTM D1622 (?P<v>\\d+(?:\\.\\d+)?) lb/ft3",
+          "dataset": "preset.insulation",
+          "key": "POLYISOCYANURATE",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "nominal",
+          "page": 2
+        },
+        {
+          "file": "jm-trymer-2500.pdf",
+          "type": "value",
+          "pattern": "Density, ASTM D1622\\(3\\) (?P<v>\\d+(?:\\.\\d+)?) lb/ft3",
+          "dataset": "preset.insulation",
+          "key": "POLYISOCYANURATE",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "nominal",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "jm-metal-jacketing",
+      "title": "Johns Manville Metal Jacketing brochure (common aluminium jacketing thicknesses)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "jm-metal-jacketing.pdf",
+          "url": "https://www.jm.com/content/dam/jm/global/en/industrial-insulation/metal-jacketing/JM_IND_Metal_Jacketing_Brochure.pdf",
+          "sha256": "a94dc1afaad06dcca2c3ab590ecb7d93e316cfc6c70ebbcccff67f9cf25ff491"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "jm-metal-jacketing.pdf",
+          "page": 2,
+          "type": "value",
+          "pattern": "The most common gauges of aluminum .*? jacketing are (?P<a>0\\.\\d+)”, .*? (?P<b>0\\.\\d+)”, (?P<c>0\\.\\d+)”, (?P<d>0\\.\\d+)”, and (?P<e>0\\.\\d+)”\\.",
+          "dataset": "input.cladding",
+          "column": "thicknessMm",
+          "unit": "in",
+          "emit": [
+            {
+              "group": "a",
+              "key": "ALUMINIUM {a}"
+            },
+            {
+              "group": "b",
+              "key": "ALUMINIUM {b}"
+            },
+            {
+              "group": "c",
+              "key": "ALUMINIUM {c}"
+            },
+            {
+              "group": "d",
+              "key": "ALUMINIUM {d}"
+            },
+            {
+              "group": "e",
+              "key": "ALUMINIUM {e}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-aluminium",
+      "title": "Wikipedia, 'Aluminium', revision 1388815225 (density of aluminium)",
+      "license": "CC BY-SA 4.0 page; physical constant extracted with attribution",
+      "files": [
+        {
+          "file": "wikipedia-aluminium.wikitext",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1388815225&action=raw",
+          "sha256": "7e980e7d0b384ef214344f40e88c6f489fa83c76482e2fe594da31662a6b7e47"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "wikipedia-aluminium.wikitext",
+          "type": "value",
+          "pattern": "The density of aluminium is (?P<v>\\d+(?:\\.\\d+)?) g/cm",
+          "dataset": "input.cladding",
+          "key": "ALUMINIUM",
+          "column": "kgPerM3",
+          "unit": "g/cm3",
+          "bound": "nominal"
+        }
+      ]
+    },
+    {
+      "id": "carboline-pyrocrete-241",
+      "title": "Carboline Pyrocrete 241 product page (cementitious fireproofing)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "carboline-pyrocrete-241.html",
+          "url": "https://www.carboline.com/products/product-details/Pyrocrete-241",
+          "sha256": "1d6aee0d6a389768126c85851f808d8a07af8c6b28f1caef99e63e1d17cbeb41"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "carboline-pyrocrete-241.html",
+          "type": "value",
+          "pattern": "A (?P<v>\\d+(?:\\.\\d+)?) lb\\./ft³ \\(\\d+ kg/m³\\) density, Portland cement based, cementitious fireproofing",
+          "dataset": "preset.fireproofing",
+          "key": "CEMENTITIOUS",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "nominal"
+        }
+      ]
+    },
+    {
+      "id": "promat-fendolite-mii",
+      "title": "Promat Cafco FENDOLITE MII technical data sheet (cementitious fireproofing)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "promat-fendolite-mii-tds.pdf",
+          "url": "https://media.promat.com/pd36219/original/560497577/promat_fendolite_mii_tds_en.pdf",
+          "sha256": "d3254c0cf009c0d5731e1ddde82791eb323da7f8780fd0c117bbe8ff150fe420"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "promat-fendolite-mii-tds.pdf",
+          "type": "value",
+          "pattern": "Density ASTM E605 (?P<v>\\d+(?:\\.\\d+)?) kg/m3 \\([\\d.]+pcf\\)",
+          "dataset": "preset.fireproofing",
+          "key": "CEMENTITIOUS",
+          "column": "kgPerM3",
+          "unit": "kg/m3",
+          "bound": "nominal",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "akzonobel-chartek",
+      "title": "International (AkzoNobel) Chartek 7 and Chartek 8E epoxy intumescent, product data sheets",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "akzonobel-chartek-7.pdf",
+          "url": "https://international.brand.akzonobel.com/m/7c62ecdaa10cdf6b/original/Chartek_7_eng_usa",
+          "sha256": "31937567c59122b68facbea32663f278017df80c3994e33a51b1096b1033fb2d"
+        },
+        {
+          "file": "akzonobel-chartek-8e.pdf",
+          "url": "https://international.brand.akzonobel.com/m/5f414cba52d0399/original/Chartek_8E_eng_A4_20230505.pdf",
+          "sha256": "1aba1ab9ca2839b6cb54157945b3051ab23cffb13cf8769e35b5321b0265c1b0"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "akzonobel-chartek-7.pdf",
+          "type": "value",
+          "pattern": "Density (?P<v>\\d+(?:\\.\\d+)?) lb/ft³ \\(\\d+ kg/m³\\)",
+          "dataset": "preset.fireproofing",
+          "key": "EPOXY INTUMESCENT",
+          "column": "kgPerM3",
+          "unit": "lb/ft3",
+          "bound": "nominal",
+          "page": 1
+        },
+        {
+          "file": "akzonobel-chartek-8e.pdf",
+          "type": "value",
+          "pattern": "Density (?P<v>\\d+(?:\\.\\d+)?) kg/m³ \\([\\d.]+ lb/ft³\\)",
+          "dataset": "preset.fireproofing",
+          "key": "EPOXY INTUMESCENT",
+          "column": "kgPerM3",
+          "unit": "kg/m3",
+          "bound": "nominal",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "koch-glitsch-random-packing",
+      "title": "Koch-Glitsch Metal and Plastic Random Packing brochures (FLEXIRING Pall-type rings), Distillation & Absorption 2010 sponsor copies",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "kg-metal-random-packing.pdf",
+          "url": "https://skoge.folk.ntnu.no/prost/proceedings/distillation10/DA2010%20Sponsor%20Information/Koch%20Glitsch/Packed_Tower/Random_Packing/Metal_RP.pdf",
+          "sha256": "41c33695e66ff4b01829e31f8bb6f1e0e7c35f4f491b71ce93b08ec531043f87"
+        },
+        {
+          "file": "kg-plastic-random-packing.pdf",
+          "url": "https://skoge.folk.ntnu.no/prost/proceedings/distillation10/DA2010%20Sponsor%20Information/Koch%20Glitsch/Packed_Tower/Random_Packing/Plastic_RP.pdf",
+          "sha256": "4a8f52b9acbcc5b62a34eaec1e684de42a21960d3a97c3f4211fd3afceae1514"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "kg-metal-random-packing.pdf",
+          "page": 6,
+          "type": "zip",
+          "after": "FLEXIRING® Random Packing",
+          "before": "HY-PAK",
+          "labels": "^mm (?P<row>[\\d ]+)$",
+          "values": "^Bulk weight\\*\\* kg/m3 (?P<row>[\\d ]+)$",
+          "take": 5,
+          "dataset": "preset.packing",
+          "key": "PALL RING {label} METAL",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        },
+        {
+          "file": "kg-plastic-random-packing.pdf",
+          "page": 5,
+          "type": "zip",
+          "after": "FLEXIRING® Random Packing",
+          "before": "INTALOX",
+          "labels": "^mm (?P<row>[\\d ]+)$",
+          "values": "^Bulk Weight\\* kg/m3 (?P<row>[\\d ]+)$",
+          "take": 5,
+          "dataset": "preset.packing",
+          "key": "PALL RING {label} PLASTIC",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        }
+      ]
+    },
+    {
+      "id": "raschig-mass-transfer",
+      "title": "RASCHIG / Raschig-Jaeger 'Mass Transfer Products' catalogue (process data: weight kg/m3), Distillation & Absorption 2010 sponsor copy",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "raschig-mass-transfer-products.pdf",
+          "url": "https://skoge.folk.ntnu.no/prost/proceedings/distillation10/DA2010%20Sponsor%20Information/RaschigJaeger/Info%20RASCHIG%20Mass%20Transfer%20Products-101.pdf",
+          "sha256": "e4301e68f9ba428dfed57067cb4d94112f037872499c2ac017fbaf8e79c1aace"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "raschig-mass-transfer-products.pdf",
+          "page": 3,
+          "type": "findall",
+          "lines": true,
+          "dedouble": true,
+          "numfmt": "de",
+          "after": "Pall-Ring \\(FRI-tested\\)",
+          "pattern": "^(?P<label>\\d+)x(?P<t>\\d+,\\d+) (?P<v>[\\d.]+) ",
+          "dataset": "preset.packing",
+          "key": "PALL RING {label} METAL",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        },
+        {
+          "file": "raschig-mass-transfer-products.pdf",
+          "page": 4,
+          "type": "findall",
+          "lines": true,
+          "dedouble": true,
+          "numfmt": "de",
+          "after": "Raschig-Ring",
+          "pattern": "^(?P<label>\\d+)x\\d+x(?P<t>\\d+,\\d+) (?P<v>[\\d.]+) ",
+          "dataset": "preset.packing",
+          "key": "RASCHIG RING {label} METAL",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        },
+        {
+          "file": "raschig-mass-transfer-products.pdf",
+          "page": 7,
+          "type": "findall",
+          "lines": true,
+          "dedouble": true,
+          "numfmt": "de",
+          "after": "^Pall-Ring$",
+          "before": "Super-Torus-Saddle",
+          "pattern": "^(?P<label>\\d+) (?P<v>[\\d.]+) ",
+          "dataset": "preset.packing",
+          "key": "PALL RING {label} PLASTIC",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        },
+        {
+          "file": "raschig-mass-transfer-products.pdf",
+          "page": 9,
+          "type": "findall",
+          "lines": true,
+          "dedouble": true,
+          "numfmt": "de",
+          "after": "^Torus-Saddle$",
+          "before": "^Balls$",
+          "pattern": "^(?P<label>\\d+) (?P<v>[\\d.]+) ",
+          "dataset": "preset.packing",
+          "key": "SADDLE {label} CERAMIC",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        },
+        {
+          "file": "raschig-mass-transfer-products.pdf",
+          "page": 10,
+          "type": "findall",
+          "lines": true,
+          "dedouble": true,
+          "numfmt": "de",
+          "after": "^Pall-Ring$",
+          "before": "^Raschig-Ring$",
+          "pattern": "^(?P<label>\\d+) (?P<v>[\\d.]+) ",
+          "dataset": "preset.packing",
+          "key": "PALL RING {label} CERAMIC",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        },
+        {
+          "file": "raschig-mass-transfer-products.pdf",
+          "page": 10,
+          "type": "findall",
+          "lines": true,
+          "dedouble": true,
+          "numfmt": "de",
+          "after": "^Raschig-Ring$",
+          "pattern": "^(?P<label>\\d+) (?P<v>[\\d.]+) ",
+          "dataset": "preset.packing",
+          "key": "RASCHIG RING {label} CERAMIC",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        }
+      ]
+    },
+    {
+      "id": "sulzer-knitmesh",
+      "title": "Sulzer 'Gas/Liquid Separation Technology' brochure, Table B: standard KnitMesh mist eliminator types (metal designs)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "sulzer-gas-liquid-separation.pdf",
+          "url": "https://skoge.folk.ntnu.no/prost/proceedings/distillation10/DA2010%20Sponsor%20Information/Sulzer/Gas_Liquid_Separation_Technology_20090819.pdf",
+          "sha256": "283b41f5c563640e707ade31a02bca873611555364308dc193e2225dfbb5e81f"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "sulzer-gas-liquid-separation.pdf",
+          "page": 11,
+          "type": "findall",
+          "lines": true,
+          "after": "^Metal Designs$",
+          "before": "^Plastic and Other Materials$",
+          "pattern": "^(?:Metal )?(?P<style>\\d{4}(?:-L2)?) [\\d.]+% (?P<lb>[\\d.]+) (?P<v>\\d+) ",
+          "dataset": "preset.demister",
+          "key": "METAL MESH {v}",
+          "column": "kgPerM3",
+          "unit": "kg/m3"
+        }
+      ]
+    },
+    {
+      "id": "mcnichols-gw",
+      "title": "McNichols bar grating load table LT-SDW-GW-GW2-CS-GV (GW/GW-2 standard-duty welded, 19-W-4 and 19-W-2, carbon steel)",
+      "license": "Public product data sheet; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "mcnichols-gw-load-table.pdf",
+          "url": "https://assets.mcnichols.com/content/dam/mcnichols/resources/PDF/LT-SDW-GW-GW2-CS-GV.pdf",
+          "sha256": "80ba7f37bf8eb833fad743ef3a9f576d47b1679f2b45010032456a7d710a5d26"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "mcnichols-gw-load-table.pdf",
+          "page": 1,
+          "type": "findall",
+          "lines": true,
+          "pattern": "^(?P<h>[\\d/-]+)\\\" (?P<t>[\\d/]+)\\\" \\d+\\\" (?P<v>[\\d.]+) (?P<v2>[\\d.]+)$",
+          "dataset": "preset.platform",
+          "column": "kgPerM2",
+          "unit": "lb/ft2",
+          "emit": [
+            {
+              "group": "v",
+              "key": "BAR GRATING {h} X {t} IN 19-W-4"
+            },
+            {
+              "group": "v2",
+              "key": "BAR GRATING {h} X {t} IN 19-W-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preet-grating",
+      "title": "Preet Grating, 'Steel Grating Theoretical Weight Chart' (metric welded bar grating, before galvanizing)",
+      "license": "Public web page; factual values extracted with attribution",
+      "files": [
+        {
+          "file": "preetgrating-weight-chart.html",
+          "url": "https://www.preetgrating.com/info/steel-grating-theoretical-weight-chart-intern-103412926.html",
+          "sha256": "5fae6436be59e33f3243ea58edfbd18c65b12d2c6fb64dd43bd01a833a9636c6"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "preetgrating-weight-chart.html",
+          "type": "findall",
+          "after": "Theoretical Weight \\(kg/m²\\) \\|",
+          "before": "These values are theoretical",
+          "pattern": "(?P<a>\\d+) × (?P<b>\\d+) \\| (?P<s>\\d+) \\| (?P<c>\\d+) \\| (?P<v>[\\d.]+) \\|",
+          "dataset": "preset.platform",
+          "key": "BAR GRATING {a}X{b} MM {s}X{c}",
+          "column": "kgPerM2",
+          "unit": "kg/m2"
+        }
+      ]
+    },
+    {
+      "id": "cfr-1910-23-2015",
+      "title": "29 CFR 1910.23 (2015 edition, govinfo): standard railing and pipe railing minimum sizes (US federal regulation, public domain)",
+      "license": "US government work, public domain",
+      "files": [
+        {
+          "file": "cfr-2015-29-1910-23.xml",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2015-title29-vol5/xml/CFR-2015-title29-vol5-sec1910-23.xml",
+          "sha256": "5357084ef289e5544399c83ee364855ebc04527ace957fab509e73cee48b7bba"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "cfr-2015-29-1910-23.xml",
+          "type": "value",
+          "dataset": "input.handrail",
+          "column": "value",
+          "pattern": "For pipe railings, posts and top and intermediate railings shall be at least (?P<nps>\\d+ \\d+/\\d+) inches nominal diameter with posts spaced not more than (?P<sp>\\d+) feet on centers",
+          "emit": [
+            {
+              "group": "nps",
+              "key": "PIPE NPS",
+              "unit": "text"
+            },
+            {
+              "group": "sp",
+              "key": "POST SPACING",
+              "unit": "ft",
+              "bound": "max"
+            }
+          ]
+        },
+        {
+          "file": "cfr-2015-29-1910-23.xml",
+          "type": "value",
+          "pattern": "A standard railing shall consist of top rail, intermediate rail, and posts, and shall have a vertical height of (?P<v>\\d+(?:\\.\\d+)?) inches nominal",
+          "dataset": "input.handrail",
+          "key": "RAIL HEIGHT",
+          "column": "value",
+          "unit": "in",
+          "bound": "nominal"
+        }
+      ]
+    },
+    {
+      "id": "nptel-103103027",
+      "title": "NPTEL Chemical Engineering Design II (IIT, course 103103027), module 6 'Design of tall vessels', worked-example data",
+      "license": "NPTEL course material, CC BY-SA; value extracted with attribution",
+      "files": [
+        {
+          "file": "nptel-103103027-mod6.pdf",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/103103027/pdf/mod6.pdf",
+          "sha256": "e1f7f08e18bd756cffae308bcc0af0093511f0542848e6703f340f34a6600747"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "nptel-103103027-mod6.pdf",
+          "type": "value",
+          "pattern": "Tray loading \\(excluding liquid\\) = (?P<v>\\d+(?:\\.\\d+)?) KN/m2 of tray area",
+          "dataset": "preset.trays",
+          "key": "GENERIC",
+          "column": "kgPerM2",
+          "unit": "kN/m2",
+          "bound": "nominal",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "tonnage-kernel",
+      "title": "Tonnage docs/KERNEL.md @ 7e1286d (maintainer-authored generic defaults: §4 supports, §6 OTL)",
+      "license": "MIT (Open Engineering Tools)",
+      "files": [
+        {
+          "file": "tonnage-kernel.md",
+          "url": "https://github.com/shubhs650/oet-tonnage/blob/7e1286d3ac1be71693b51423b12e90e9e1483f16/docs/KERNEL.md",
+          "sha256": "8f1e706520977bb0dd543cd254e686b9d382961c3b0c5d51823f8b6f29d7a46c"
+        }
+      ],
+      "extracts": [
+        {
+          "file": "tonnage-kernel.md",
+          "type": "value",
+          "dataset": "rules.supports",
+          "column": "value",
+          "pattern": "base ring annulus \\(width default (?P<w>[\\d.]+)·OD, t default (?P<t>[\\d.]+)·t_skirt\\)",
+          "emit": [
+            {
+              "group": "w",
+              "key": "SKIRT BASE RING WIDTH PER OD",
+              "unit": "ratio"
+            },
+            {
+              "group": "t",
+              "key": "SKIRT BASE RING THICKNESS PER SKIRT T",
+              "unit": "ratio"
+            }
+          ]
+        },
+        {
+          "file": "tonnage-kernel.md",
+          "type": "value",
+          "dataset": "rules.supports",
+          "pattern": "anchor chairs count = bolt count \\(default by OD class: ≤(?P<o1>\\d+) → (?P<n1>\\d+), ≤(?P<o2>\\d+) → (?P<n2>\\d+), ≤(?P<o3>\\d+) → (?P<n3>\\d+), else (?P<n4>\\d+)\\)",
+          "emit": [
+            {
+              "group": "o1",
+              "key": "SKIRT ANCHOR CHAIRS 1",
+              "column": "odMaxMm",
+              "unit": "mm"
+            },
+            {
+              "group": "n1",
+              "key": "SKIRT ANCHOR CHAIRS 1",
+              "column": "value",
+              "unit": "count"
+            },
+            {
+              "group": "o2",
+              "key": "SKIRT ANCHOR CHAIRS 2",
+              "column": "odMaxMm",
+              "unit": "mm"
+            },
+            {
+              "group": "n2",
+              "key": "SKIRT ANCHOR CHAIRS 2",
+              "column": "value",
+              "unit": "count"
+            },
+            {
+              "group": "o3",
+              "key": "SKIRT ANCHOR CHAIRS 3",
+              "column": "odMaxMm",
+              "unit": "mm"
+            },
+            {
+              "group": "n3",
+              "key": "SKIRT ANCHOR CHAIRS 3",
+              "column": "value",
+              "unit": "count"
+            },
+            {
+              "group": "n4",
+              "key": "SKIRT ANCHOR CHAIRS 4",
+              "column": "value",
+              "unit": "count"
+            }
+          ]
+        },
+        {
+          "file": "tonnage-kernel.md",
+          "type": "value",
+          "dataset": "rules.supports",
+          "column": "value",
+          "pattern": "\\*\\*Saddles\\*\\* \\(×(?P<n>\\d+) default\\): web plate \\(width (?P<w>[\\d.]+)·OD",
+          "emit": [
+            {
+              "group": "n",
+              "key": "SADDLE COUNT",
+              "unit": "count"
+            },
+            {
+              "group": "w",
+              "key": "SADDLE WEB WIDTH PER OD",
+              "unit": "ratio"
+            }
+          ]
+        },
+        {
+          "file": "tonnage-kernel.md",
+          "type": "value",
+          "dataset": "rules.supports",
+          "column": "value",
+          "pattern": "wear plate \\(arc (?P<a>\\d+)°, width (?P<w>[\\d.]+)·OD\\.\\.\\. table\\), all thickness defaults ≈ shell t floored at (?P<t>\\d+) mm",
+          "emit": [
+            {
+              "group": "a",
+              "key": "SADDLE WEAR PLATE ARC",
+              "unit": "deg"
+            },
+            {
+              "group": "w",
+              "key": "SADDLE WEAR PLATE WIDTH PER OD",
+              "unit": "ratio"
+            },
+            {
+              "group": "t",
+              "key": "SADDLE MIN PLATE THICKNESS",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "file": "tonnage-kernel.md",
+          "type": "value",
+          "dataset": "input.otl",
+          "column": "value",
+          "pattern": "OTL = shell ID − clearance\\(type\\): fixed/U → (?P<k>\\d+)·\\(shell ID ≤ (?P<id>\\d+) \\? (?P<a>\\d+) : (?P<b>\\d+)\\) mm",
+          "emit": [
+            {
+              "group": "k",
+              "key": "FACTOR",
+              "unit": "count"
+            },
+            {
+              "group": "id",
+              "key": "ID BREAK",
+              "unit": "mm"
+            },
+            {
+              "group": "a",
+              "key": "SMALL",
+              "unit": "mm"
+            },
+            {
+              "group": "b",
+              "key": "LARGE",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
