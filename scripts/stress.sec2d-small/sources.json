@@ -1,0 +1,80 @@
+{
+  "dataset": "stress.sec2d-small",
+  "retrieved": "2026-12-01",
+  "note": "Single-source vendor tables (the maintainer chose this on 2026-12-01 after no two public sources overlapped). Snapshots are not redistributed; extract.py refuses a file whose sha256 differs. Every row needs a human check against its source table before it may carry verifiedBy.",
+  "sources": [
+    {
+      "id": "outokumpu",
+      "title": "Outokumpu, 'Steel grades, properties and global standards', Table 9 'Max. design stress for pressure equipment, MPa', column ASME VIII-1 (II D), hot-rolled plate",
+      "license": "Public manufacturer brochure; values extracted with attribution",
+      "parser": "outokumpu",
+      "files": [
+        {
+          "file": "outokumpu-steel-grades-properties-global-standards.pdf",
+          "url": "https://www.outokumpu.com/-/media/from-sharepoint/documents/product/outokumpu-steel-grades-properties-global-standards.pdf",
+          "sha256": "d01a1b7d4b92eb29da4d49e22631bafce77aacedcbe50d6c3978842c74043f31",
+          "spec": "SA-240",
+          "form": "plate",
+          "uns": [
+            "S30400",
+            "S30403",
+            "S31600",
+            "S31603",
+            "S32100",
+            "S34700",
+            "S31803",
+            "S32750"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metalspiping",
+      "title": "metalspiping.com (SJZ Metalsin), per-spec 'Maximum Allowable Stress at Elevated Temperatures' tables (ksi, °F), Section VIII-1 table only",
+      "license": "Public vendor web page; values extracted with attribution",
+      "parser": "metalspiping",
+      "files": [
+        {
+          "file": "metalspiping-applicability-allowable-stress-of-astm-a516-gr-55.html",
+          "url": "http://www.metalspiping.com/applicability-allowable-stress-of-astm-a516-gr-55.html",
+          "sha256": "f1f61b33f290da6dd2ad667cd4b0f540df3bf9b888cd85fb5f1146b04ed02bdc",
+          "spec": "SA-516 Gr.55",
+          "form": "plate",
+          "table": 0
+        },
+        {
+          "file": "metalspiping-applicability-allowable-stress-of-astm-a516-gr-60.html",
+          "url": "http://www.metalspiping.com/applicability-allowable-stress-of-astm-a516-gr-60.html",
+          "sha256": "c047033e9075bc6c718d3e131ce55498faa15a5133f1d710e1e6841c34c4bf1d",
+          "spec": "SA-516 Gr.60",
+          "form": "plate",
+          "table": 0
+        },
+        {
+          "file": "metalspiping-applicability-allowable-stress-of-astm-a516-gr-65.html",
+          "url": "http://www.metalspiping.com/applicability-allowable-stress-of-astm-a516-gr-65.html",
+          "sha256": "70619aca0628e0a06e377d04e12d82ceef7efe2ec26b0b83820c8bcf5b98ba3d",
+          "spec": "SA-516 Gr.65",
+          "form": "plate",
+          "table": 0
+        },
+        {
+          "file": "metalspiping-applicability-allowable-stress-of-astm-a516-gr-70.html",
+          "url": "http://www.metalspiping.com/applicability-allowable-stress-of-astm-a516-gr-70.html",
+          "sha256": "10eae201800f962b5cce12e244ff7b6b1360dc837b705bd9ecf358f76725237e",
+          "spec": "SA-516 Gr.70",
+          "form": "plate",
+          "table": 0
+        },
+        {
+          "file": "metalspiping-applicability-allowable-stress-of-titanium-gr-2-plates.html",
+          "url": "http://www.metalspiping.com/applicability-allowable-stress-of-titanium-gr-2-plates.html",
+          "sha256": "c59a4cb957bd4c6cfa0223d64123c1c1c44ff778cac6c1b445f2004e9c3b8b1a",
+          "spec": "SB-265 Gr.2",
+          "form": "plate",
+          "table": 0
+        }
+      ]
+    }
+  ]
+}
