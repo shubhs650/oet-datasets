@@ -1,6 +1,6 @@
 # oet-datasets
 
-Versioned engineering datasets and standard packs for [Tonnage](https://github.com/<owner>/oet-tonnage) and other Open Engineering Tools apps. MIT; transcribed values are factual data from public sources with attribution recorded per dataset.
+Versioned engineering datasets and standard packs for [Tonnage](https://github.com/shubhs650/oet-tonnage) and other Open Engineering Tools apps. MIT; transcribed values are factual data from public sources with attribution recorded per dataset.
 
 ## Layout
 
