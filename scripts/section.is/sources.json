@@ -1,0 +1,21 @@
+{
+  "dataset": "section.is",
+  "retrieved": "2026-12-01",
+  "note": "Scans published by Public.Resource.Org (law.resource.org, 'Disclosure to Promote the Right To Information'); not redistributed here. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. Precedence decides which source's printed text is kept.",
+  "sources": [
+    {
+      "id": "is808",
+      "title": "IS 808:1989 'Dimensions for hot rolled steel beam, column, channel and angle sections' (third revision), Bureau of Indian Standards; scan with OCR text layer",
+      "license": "Indian Standard made public by Public.Resource.Org; dimensional facts extracted with attribution",
+      "precedence": 1,
+      "files": [{"file": "is.808.1989.pdf", "url": "https://law.resource.org/pub/in/bis/S03/is.808.1989.pdf", "sha256": "8fb21c5ad57d119e3854edda9f659c9237f9b9538cd6cbb93054794709bf7405"}]
+    },
+    {
+      "id": "sp6",
+      "title": "SP 6(1):1964 'ISI Handbook for Structural Engineers: Structural Steel Sections', Indian Standards Institution, Tables I-IV; scan with OCR text layer",
+      "license": "Indian Standard made public by Public.Resource.Org; dimensional facts extracted with attribution",
+      "precedence": 2,
+      "files": [{"file": "is.sp.6.1.1964.pdf", "url": "https://law.resource.org/pub/in/bis/S03/is.sp.6.1.1964.pdf", "sha256": "a11e3814fb2bdfab4114401fa82765b822db44288dd604765fcf36003962dd83"}]
+    }
+  ]
+}

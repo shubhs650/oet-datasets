@@ -1,0 +1,34 @@
+{
+  "dataset": "section.us",
+  "retrieved": "2026-12-01",
+  "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. Precedence decides which source's printed text is kept when agreeing sources print different precision.",
+  "sources": [
+    {
+      "id": "aisc",
+      "title": "AISC Shapes Database v15.0 (imperial and metric tables), as packaged in the xsect 1.1.2 wheel (BSD-3-Clause, xsect/data/xsect.sqlite tables aisc_imperial_15_0 / aisc_metric_15_0)",
+      "license": "AISC Shapes Database is published free by AISC; xsect packaging BSD-3-Clause; nominal weights extracted with attribution",
+      "precedence": 1,
+      "files": [{"file": "xsect-1.1.2-py2.py3-none-any.whl", "url": "https://files.pythonhosted.org/packages/3b/b5/27e4860db3ed29506764342c43fc8652554b7cf42a415f471b2b8a9e98f3/xsect-1.1.2-py2.py3-none-any.whl", "sha256": "b4da8df9c43dbf08cb0254d7b47e8a120f84735d2fbf7bf9f934138a404cd506"}]
+    },
+    {
+      "id": "am",
+      "title": "ArcelorMittal Europe - Long Products, 'Sections and Merchant Bars' sales programme, version 2026-3: American sections (ASTM A6/A6M) summary tables (imperial footweights) and angle tables (kg/m)",
+      "license": "Public manufacturer catalogue; masses per metre extracted with attribution",
+      "precedence": 2,
+      "files": [{"file": "am-sales-programme.pdf", "url": "https://constructalia.arcelormittal.com/files/V2026_3_Sales%20programme_FR_EN_DE--123b7234b68e0b1b5576b03bb791a537.pdf", "sha256": "95c65bce89084315f752aaa1b666c6109c0a7316a12297933725fd353c23c932"}]
+    },
+    {
+      "id": "etb",
+      "title": "The Engineering ToolBox, 'American Wide Flange Steel Beams (imperial)', 'American Standard Beams', 'American Standard Steel Channels', 'Steel Angles - Equal Legs / Unequal Legs' (imperial)",
+      "license": "Public web pages; weights extracted with attribution",
+      "precedence": 3,
+      "files": [
+        {"file": "etb-w.html", "url": "https://www.engineeringtoolbox.com/american-wide-flange-steel-beams-d_1319.html", "sha256": "0ce6866ec128a209c52ca3b704f4081ff8495ab42ac465e69ca667e35e65b3e8"},
+        {"file": "etb-s.html", "url": "https://www.engineeringtoolbox.com/american-standard-beams-d_1320.html", "sha256": "dfeda2236f58c5d2eb8e0b478851cae1b3b8d754e17609d64798e1dc5e844a52"},
+        {"file": "etb-c.html", "url": "https://www.engineeringtoolbox.com/american-standard-steel-channels-d_1321.html", "sha256": "4c2645321b43baac1f450e5cd1501bfa9ddae96b43f542aeed5d31e27ee6bdfc"},
+        {"file": "etb-l-equal.html", "url": "https://www.engineeringtoolbox.com/steel-angles-d_1322.html", "sha256": "0246636be1ed517874d85695eb20508a0a6a338f3903ade039a20d519ff3f8fa"},
+        {"file": "etb-l-unequal.html", "url": "https://www.engineeringtoolbox.com/steel-angles-unequal-legs-d_1323.html", "sha256": "b85290857e4e2305295f3e23cb88d236c3486ec635692e30923f9accf3b7dc8b"}
+      ]
+    }
+  ]
+}
