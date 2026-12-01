@@ -1,0 +1,33 @@
+{
+  "dataset": "fitting.b169",
+  "retrieved": "2026-12-01",
+  "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. A source votes once per cell; precedence decides whose printed weight is kept among agreeing sources. Looked at and not used: kalpatarupiping.com 'Steel Pipe Elbow' (weight columns shift by one schedule for NPS 8 and above), adcoforgefittings.com 90 degree elbow (a copy of the Project Materials table, typos included), piping-designer.com metric (mm) datasheets (weights inconsistent with the same site's inch datasheets).",
+  "sources": [
+    {"id": "texasflange", "precedence": 1,
+     "title": "Texas Flange, butt-weld fitting pages (ASME B16.9): 90 deg LR elbow, 45 deg LR elbow, straight tee, cap, 180 deg LR return; schedules STD, XS, 40, 80, 160, XXS; approximate weight lb",
+     "license": "Public web pages; factual data extracted with attribution",
+     "files": [
+       {"file": "tf-elbow-long-radius.html", "url": "https://texasflange.com/butt-weld-fittings/elbow-long-radius/", "sha256": "fc51cce1770ffc9612424b9607e2ba002717daa9e1f42162242f224f5b589fe4"},
+       {"file": "tf-elbow-45-long-radius.html", "url": "https://texasflange.com/butt-weld-fittings/elbow-45-long-radius/", "sha256": "4a409edba812ca83bd0cb2f577fc3137afc4e97382cec005de3231fa6ce10795"},
+       {"file": "tf-tee-straight.html", "url": "https://texasflange.com/butt-weld-fittings/tee-straight/", "sha256": "f3e1d5a6c9cecccd5d22e978c2996a2e9d937cda9ce0e47071c2f804961cad67"},
+       {"file": "tf-cap.html", "url": "https://texasflange.com/butt-weld-fittings/cap/", "sha256": "47b4e2e5c06ff4760274c1f9e8480af79d30db7b12568ce977f60dd56762b7c3"},
+       {"file": "tf-return-bend-180-long-radius.html", "url": "https://texasflange.com/butt-weld-fittings/return-bend-180-long-radius/", "sha256": "53d67ceb625a234758fb153cbc38ba190945821c4d72913eabb8ce99810b199d"}]},
+    {"id": "cnk", "precedence": 2,
+     "title": "CNK Pipe Fitting, 'ASME B16.9 90 Degree Elbow Dimension and Weight Chart' (LR elbows, STD and XS, lb and kg)",
+     "license": "Public web page; factual data extracted with attribution",
+     "files": [{"file": "cnk-elbow90.html", "url": "https://cnkpipefitting.com/asme-b16-9-90-degree-elbow-weight-list-how-to-calculate-the-weight-for-a-90deg-eblow/", "sha256": "ff3e73e33003747ba2ea6afb0ffaccaaa862d7dffd49277654a842d6b2ae3662"}]},
+    {"id": "projectmaterials", "precedence": 3,
+     "title": "Project Materials, 'BW Pipe Fittings Sizes (ASME B16.9)' (45/90 deg LR elbows, tee, cap; STD and XS; kg)",
+     "license": "Public web page; factual data extracted with attribution",
+     "files": [{"file": "pm-b169.html", "url": "https://blog.projectmaterials.com/pipe-fittings/buttweld-fittings/asme-b16-9-bw-fittings-sizes/", "sha256": "bd09e4cb58889174d433205de81ff35e6cc32c11b38950ab7df8b0187bd4ae48"}]},
+    {"id": "pipingdesigner", "precedence": 4,
+     "title": "Piping Designer, buttweld fitting datasheets, ANSI WCS (in): 90 deg LR elbow, 45 deg LR elbow, straight tee, cap, 180 deg LR return; STD, XS, XXS; approximate weight lb",
+     "license": "Public web pages; factual data extracted with attribution",
+     "files": [
+       {"file": "pd-675-elbow-90-degree-long-radius-buttweld-ansi-wcs.html", "url": "https://piping-designer.com/index.php/datasheets/fitting-datasheets/buttweld-fitting-datasheets/675-elbow-90-degree-long-radius-buttweld-ansi-wcs", "sha256": "36e9b9a8b650559295c9b8d977f2e309a12ae2ad328f3e0b71cb6a43447dae60"},
+       {"file": "pd-672-elbow-45-degree-long-radius-buttweld-ansi-wcs.html", "url": "https://piping-designer.com/index.php/datasheets/fitting-datasheets/buttweld-fitting-datasheets/672-elbow-45-degree-long-radius-buttweld-ansi-wcs", "sha256": "2c5528e57e626739d149b021d1b0f9b34d24d3f6efc790eb734b06c3857036ec"},
+       {"file": "pd-709-tee-straight-buttweld-ansi-wcs-in-mm.html", "url": "https://piping-designer.com/index.php/datasheets/fitting-datasheets/buttweld-fitting-datasheets/709-tee-straight-buttweld-ansi-wcs-in-mm", "sha256": "ab3cedc7af6125619402ce8a7917cd8bbe330cef60c2118b1f82ec9c04009a6b"},
+       {"file": "pd-374-cap-buttweld-ansi-wcs-in.html", "url": "https://piping-designer.com/index.php/datasheets/fitting-datasheets/buttweld-fitting-datasheets/374-cap-buttweld-ansi-wcs-in", "sha256": "8c56060d77d874be0573fb2e2b29243b9522fb22684b10543abad89f84a25538"},
+       {"file": "pd-701-return-180-degree-long-radius-buttweld-ansi-wcs-in.html", "url": "https://piping-designer.com/index.php/datasheets/fitting-datasheets/buttweld-fitting-datasheets/701-return-180-degree-long-radius-buttweld-ansi-wcs-in", "sha256": "f5384a8f383cf41d7a484236a1914852a40ab359137aaeae3ebf13087727c31e"}]}
+  ]
+}
