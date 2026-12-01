@@ -99,6 +99,32 @@ class GoldenRows(unittest.TestCase):
             self.assertEqual(s, sorted(s, reverse=True), spec)
 
 
+class MaintainerCheck(unittest.TestCase):
+    """input/verified.csv lists the source tables the maintainer checked; each such row carries verifiedBy."""
+
+    def test_checked_tables_mark_every_row(self):
+        obs = [{"source": "outokumpu", "spec": "SA-240 304", "form": "plate", "uns": "S30400", "temp": "RT",
+                "tempUnit": "C", "stress": "138", "stressUnit": "MPa", "where": "page 9"},
+               {"source": "metalspiping", "spec": "SA-516 Gr.70", "form": "plate", "uns": "K02700", "temp": "650",
+                "tempUnit": "F", "stress": "18.8", "stressUnit": "ksi", "where": "table 1 cell 6"}]
+        checks = [{"source": "outokumpu", "spec": "SA-240 304", "verifiedBy": "human:x", "verifiedOn": "2026-12-01"}]
+        rows, _ = generate.build(obs, checks)
+        self.assertEqual(rows[0][-2:], ["human:x", "2026-12-01"])
+        self.assertEqual(rows[1][-2:], ["", ""])
+
+    def test_check_for_unknown_table_is_refused(self):
+        obs = [{"source": "outokumpu", "spec": "SA-240 304", "form": "plate", "uns": "S30400", "temp": "RT",
+                "tempUnit": "C", "stress": "138", "stressUnit": "MPa", "where": "page 9"}]
+        with self.assertRaises(ValueError):
+            generate.build(obs, [{"source": "outokumpu", "spec": "SA-240 316", "verifiedBy": "human:x",
+                                  "verifiedOn": "2026-12-01"}])
+
+    def test_committed_dataset_fully_checked(self):
+        d = json.loads(DATASET.read_text())
+        i = d["columns"].index("verifiedBy")
+        self.assertTrue(all(r[i] for r in d["rows"]))
+
+
 class Reproducible(unittest.TestCase):
     def test_generate_reproduces_committed_files(self):
         with tempfile.TemporaryDirectory() as tmp:

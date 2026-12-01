@@ -3,8 +3,8 @@
 `datasets/stress.sec2d-small.json` is the small built-in table of ASME Section VIII Division 1 maximum allowable
 stress S (Section II Part D) for Tonnage's preliminary thickness helper (PRD §15, M7). It is **transcribed** and
 **single-source**: each row comes from one vendor table and no second public source prints the same spec at the
-same temperature (see oet-datasets #9). The maintainer chose this on 2026-12-01; every row stays without
-`verifiedBy` until the maintainer checks its source table (`SAMPLE.md`), so `validate.py` fails until then.
+same temperature (see oet-datasets #9). The maintainer chose this on 2026-12-01; each source table was then
+checked by the maintainer (`SAMPLE.md`, recorded in `input/verified.csv`, PR #17), which gives its rows `verifiedBy`.
 
 ## Pipeline
 

@@ -12,8 +12,9 @@ Each row is one (spec, temperature) cell exactly as its single source prints it:
   * temp: the printed temperature label with its unit ('RT', '100 C', '-20~100 F'); tempC / tempF are
     the numeric upper bound ('not exceeding'), tempC computed from °F as (F - 32) x 5/9 rounded to 0.1;
     'RT' has no number.
-No row is cross-checked by a second source (none overlaps; maintainer decision 2026-12-01), so verifiedBy
-stays empty until the maintainer checks each source table and the row is marked.
+No row is cross-checked by a second source (none overlaps; maintainer decision 2026-12-01). Instead the
+maintainer checks whole source tables; input/verified.csv (source, spec, verifiedBy, verifiedOn) records each
+checked table and every row of it gets that verifiedBy / verifiedOn. Unlisted tables stay empty.
 """
 from __future__ import annotations
 
@@ -57,11 +58,17 @@ def row(o: dict) -> list:
     return [o["spec"], o["uns"] or None, o["form"], label, _n(temp_c), _n(temp_f), _n(mpa), src, "", ""]
 
 
-def build(obs):
+def build(obs, checks=()):
     rows = [row(o) for o in obs]
     tables = OrderedDict()
     for o, r in zip(obs, rows):
         tables.setdefault((o["source"], o["spec"]), []).append((o, r))
+    for c in checks:
+        key = (c["source"], c["spec"])
+        if key not in tables:
+            raise ValueError(f"verified.csv names unknown table {key}")
+        for _, r in tables[key]:
+            r[-2:] = [c["verifiedBy"], c["verifiedOn"]]
     return rows, tables
 
 
@@ -79,7 +86,8 @@ def main(argv: list[str]) -> int:
     obs_p, out_p, review_p, sample_p = map(pathlib.Path, argv[1:])
     manifest = json.loads((HERE / "sources.json").read_text())
     urls = {(s["id"], f.get("spec")): f["url"] for s in manifest["sources"] for f in s["files"]}
-    rows, tables = build(load(obs_p))
+    checks_p = obs_p.parent / "verified.csv"
+    rows, tables = build(load(obs_p), load(checks_p) if checks_p.exists() else ())
     dataset = {
         "name": NAME,
         "version": VERSION,
@@ -96,7 +104,8 @@ def main(argv: list[str]) -> int:
         "note": ("Preliminary-design aid only (PRD §15): S for the helper's UG-27/UG-32 lines; the user can edit or "
                  "type S. Key: spec + temp (label as printed). tempC/tempF: upper bound of the printed row (metal "
                  "temperature not exceeding); RT has no number (the source's room-temperature column). Values "
-                 "between rows: linear interpolation, as Section II-D allows. Not cross-checked by a second source."),
+                 "between rows: linear interpolation, as Section II-D allows. Not cross-checked by a second source; "
+                 "verifiedBy 'human:<login>' = the maintainer checked the whole source table."),
         "columns": COLUMNS,
         "rows": rows,
     }
@@ -105,6 +114,8 @@ def main(argv: list[str]) -> int:
           f"{len(rows)} rows in {len(tables)} source tables. **No row has a second source**: Outokumpu covers "
           "stainless and duplex SA-240 only, metalspiping covers SA-516 and SB-265 only, and Alleima's table is "
           "ASME B31.3 (piping), not Section VIII-1. The maintainer chose single-source vendor rows on 2026-12-01.", "",
+          f"Maintainer check: {sum(1 for rs in tables.values() if rs[0][1][-2])} of {len(tables)} tables checked "
+          "against their source (input/verified.csv).", "",
           "## Open items", "",
           "- Neither vendor states the Section II-D edition. Values change between editions; check against the edition "
           "you design to.",
@@ -122,7 +133,8 @@ def main(argv: list[str]) -> int:
         url = urls.get((src, spec)) or urls.get((src, "SA-240"))
         unit = rs[0][0]["stressUnit"]
         vals = ", ".join(f"{r[3]}: {o['stress']}" for o, r in rs)
-        sm.append(f"- [ ] **{spec}** ({src}, {len(rs)} rows, {unit} as printed; {url}): {vals}")
+        tick = "x" if rs[0][1][-2] else " "
+        sm.append(f"- [{tick}] **{spec}** ({src}, {len(rs)} rows, {unit} as printed; {url}): {vals}")
     sample_p.write_text("\n".join(sm) + "\n", encoding="utf-8")
     print(f"wrote {len(rows)} rows ({len(tables)} tables) to {out_p}; review {review_p}; check list {sample_p}")
     return 0
