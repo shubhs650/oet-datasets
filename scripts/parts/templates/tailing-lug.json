@@ -1,0 +1,27 @@
+{
+  "id": "builtin.tailing-lug",
+  "name": "Tailing lug",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "welded-external",
+  "tags": ["attachment", "lifting"],
+  "note": "Tailing lug for upending a column: a lug plate less its shackle hole on a base plate (normally on the skirt base ring). Not sized for the load: check the lug design and enter its dimensions. Approximate defaults with no published source.",
+  "inputs": [
+    { "name": "n_lugs", "unit": "count", "default": 1, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w", "unit": "mm", "default": 250, "$source": "Tonnage default, no public source (review)" },
+    { "name": "h", "unit": "mm", "default": 300, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t", "unit": "mm", "default": 30, "$source": "Tonnage default, no public source (review)" },
+    { "name": "d_hole", "unit": "mm", "default": 70, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w_base", "unit": "mm", "default": 350, "$source": "Tonnage default, no public source (review)" },
+    { "name": "l_base", "unit": "mm", "default": 300, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_base", "unit": "mm", "default": 20, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "lug", "kind": "plate-rect", "form": "plate", "qty": "n_lugs",
+      "note": "lug plate", "params": { "w": "w", "h": "h", "t": "t" } },
+    { "id": "hole", "kind": "plate-circle", "form": "plate", "qty": "-n_lugs",
+      "note": "shackle hole", "params": { "d": "d_hole", "t": "t" } },
+    { "id": "base", "kind": "plate-rect", "form": "plate", "qty": "n_lugs",
+      "note": "base plate", "params": { "w": "w_base", "h": "l_base", "t": "t_base" } }
+  ]
+}

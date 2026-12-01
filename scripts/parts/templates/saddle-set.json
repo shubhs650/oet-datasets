@@ -1,0 +1,37 @@
+{
+  "id": "builtin.saddle-set",
+  "name": "Saddle set",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "support",
+  "tags": ["support", "saddle"],
+  "note": "Horizontal-vessel saddles per Tonnage KERNEL §4: wear plate (arc, width k_wear·OD), web, base plate and ribs, every plate max(shell t, t_min) thick. One instance is the whole set of n_saddles. Approximate defaults for estimating; replace with your standard (a pack) or enter the dimensions.",
+  "inputs": [
+    { "name": "D", "unit": "mm", "default": 2000, "binding": "shell.OD", "$source": "shell OD (binding); default used only without a shell" },
+    { "name": "t_shell", "unit": "mm", "default": 10, "binding": "shell.t", "$source": "shell t (binding); default used only without a shell" },
+    { "name": "n_saddles", "unit": "count", "default": { "$rule": "SADDLE COUNT" } },
+    { "name": "arc", "unit": "deg", "default": { "$rule": "SADDLE WEAR PLATE ARC" } },
+    { "name": "k_wear", "unit": "none", "default": { "$rule": "SADDLE WEAR PLATE WIDTH PER OD" } },
+    { "name": "k_web", "unit": "none", "default": { "$rule": "SADDLE WEB WIDTH PER OD" } },
+    { "name": "t_min", "unit": "mm", "default": { "$rule": "SADDLE MIN PLATE THICKNESS" } },
+    { "name": "k_chord", "unit": "none", "default": { "$sinHalf": { "$rule": "SADDLE WEAR PLATE ARC" } }, "$source": "sin(arc/2), driven by table chord" },
+    { "name": "s_rib", "unit": "mm", "default": 500, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "tables": [
+    { "name": "chord", "keyInput": "arc", "mode": "step", "rows": { "$sinHalfSteps": { "from": 90, "to": 180, "step": 5, "value": "k_chord" } } }
+  ],
+  "primitives": [
+    { "id": "wear", "kind": "plate-rect", "form": "plate", "qty": "n_saddles",
+      "note": "wear plate: arc developed at mid-thickness × width k_wear·OD",
+      "params": { "w": "PI*(D + max(t_shell, t_min))*arc/360", "h": "k_wear*D", "t": "max(t_shell, t_min)" } },
+    { "id": "web", "kind": "plate-rect", "form": "plate", "qty": "n_saddles",
+      "note": "web: horn-to-horn chord × mean height k_web·OD",
+      "params": { "w": "k_chord*D", "h": "k_web*D", "t": "max(t_shell, t_min)" } },
+    { "id": "base", "kind": "plate-rect", "form": "plate", "qty": "n_saddles",
+      "note": "base plate: chord × saddle width (= wear plate width)",
+      "params": { "w": "k_chord*D", "h": "k_wear*D", "t": "max(t_shell, t_min)" } },
+    { "id": "rib", "kind": "plate-rect", "form": "plate", "qty": "2*n_saddles*(floor(k_chord*D/s_rib) + 1)",
+      "note": "ribs on both sides of the web, at most s_rib apart",
+      "params": { "w": "(k_wear*D - max(t_shell, t_min))/2", "h": "k_web*D", "t": "max(t_shell, t_min)" } }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "builtin.backing-ring",
+  "name": "Split backing ring",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "pressure",
+  "tags": ["exchanger", "floating-head"],
+  "note": "Split backing ring of a TEMA S floating head: an annulus of outside diameter shell ID − 2·c and radial width w (the split is ignored). Bolting is not included. Approximate defaults with no published source.",
+  "inputs": [
+    { "name": "D", "unit": "mm", "default": 1000, "binding": "shell.ID", "$source": "shell ID (binding); default used only without a shell" },
+    { "name": "c", "unit": "mm", "default": 10, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w", "unit": "mm", "default": 100, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t", "unit": "mm", "default": 60, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "ring", "kind": "annulus", "form": "forging", "qty": 1,
+      "note": "backing ring", "params": { "od": "D - 2*c", "id": "D - 2*c - 2*w", "t": "t" } }
+  ]
+}

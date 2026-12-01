@@ -1,0 +1,50 @@
+{
+  "id": "builtin.base-ring",
+  "name": "Skirt base ring",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "inputs": [
+    {
+      "name": "D",
+      "unit": "mm",
+      "default": 2000,
+      "binding": "shell.OD"
+    },
+    {
+      "name": "t_skirt",
+      "unit": "mm",
+      "default": 10,
+      "binding": "shell.t"
+    },
+    {
+      "name": "k_w",
+      "unit": "none",
+      "default": 0.08
+    },
+    {
+      "name": "k_t",
+      "unit": "none",
+      "default": 1.5
+    }
+  ],
+  "primitives": [
+    {
+      "id": "ring",
+      "kind": "annulus",
+      "form": "plate",
+      "qty": 1,
+      "note": "base ring: width k_w·OD centred on the skirt OD",
+      "params": {
+        "od": "D + k_w*D",
+        "id": "D - k_w*D",
+        "t": "k_t*t_skirt"
+      }
+    }
+  ],
+  "category": "support",
+  "tags": [
+    "support",
+    "skirt"
+  ],
+  "note": "Skirt base ring per Tonnage KERNEL §4: an annulus of radial width k_w·OD centred on the skirt OD (taken as the shell OD), k_t × skirt thickness thick (skirt t taken as the shell t). Bolt holes are not deducted. Approximate defaults for estimating."
+}

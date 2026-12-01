@@ -1,0 +1,102 @@
+{
+  "id": "builtin.support-lugs",
+  "name": "Support lugs (brackets)",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "inputs": [
+    {
+      "name": "n_lugs",
+      "unit": "count",
+      "default": 4
+    },
+    {
+      "name": "h_g",
+      "unit": "mm",
+      "default": 300
+    },
+    {
+      "name": "w_g",
+      "unit": "mm",
+      "default": 200
+    },
+    {
+      "name": "t_g",
+      "unit": "mm",
+      "default": 16
+    },
+    {
+      "name": "w_base",
+      "unit": "mm",
+      "default": 250
+    },
+    {
+      "name": "l_base",
+      "unit": "mm",
+      "default": 200
+    },
+    {
+      "name": "t_base",
+      "unit": "mm",
+      "default": 20
+    },
+    {
+      "name": "w_top",
+      "unit": "mm",
+      "default": 250
+    },
+    {
+      "name": "l_top",
+      "unit": "mm",
+      "default": 150
+    },
+    {
+      "name": "t_top",
+      "unit": "mm",
+      "default": 16
+    }
+  ],
+  "primitives": [
+    {
+      "id": "gusset",
+      "kind": "plate-rect",
+      "form": "plate",
+      "qty": "2*n_lugs",
+      "note": "gussets, two per lug",
+      "params": {
+        "w": "w_g",
+        "h": "h_g",
+        "t": "t_g"
+      }
+    },
+    {
+      "id": "base",
+      "kind": "plate-rect",
+      "form": "plate",
+      "qty": "n_lugs",
+      "note": "base (bearing) plate",
+      "params": {
+        "w": "w_base",
+        "h": "l_base",
+        "t": "t_base"
+      }
+    },
+    {
+      "id": "top",
+      "kind": "plate-rect",
+      "form": "plate",
+      "qty": "n_lugs",
+      "note": "top plate",
+      "params": {
+        "w": "w_top",
+        "h": "l_top",
+        "t": "t_top"
+      }
+    }
+  ],
+  "category": "support",
+  "tags": [
+    "support",
+    "lugs"
+  ],
+  "note": "Bracket (lug) supports per Tonnage KERNEL §4: per lug two gussets, a base (bearing) plate and a top plate, × n_lugs. Approximate defaults with no published source; enter your standard's sizes or install a pack."
+}

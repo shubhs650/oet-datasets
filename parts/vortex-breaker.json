@@ -1,0 +1,44 @@
+{
+  "id": "builtin.vortex-breaker",
+  "name": "Vortex breaker (cross plates)",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "inputs": [
+    {
+      "name": "NPS",
+      "unit": "none",
+      "default": 4,
+      "binding": "nozzle.NPS"
+    },
+    {
+      "name": "k_w",
+      "unit": "none",
+      "default": 2
+    },
+    {
+      "name": "t",
+      "unit": "mm",
+      "default": 6
+    }
+  ],
+  "primitives": [
+    {
+      "id": "plate",
+      "kind": "plate-rect",
+      "form": "plate",
+      "qty": 2,
+      "note": "cross plates",
+      "params": {
+        "w": "k_w*NPS*25.4",
+        "h": "k_w*NPS*25.4/2",
+        "t": "t"
+      }
+    }
+  ],
+  "category": "welded-internal",
+  "tags": [
+    "internal",
+    "nozzle"
+  ],
+  "note": "Cross-plate vortex breaker over an outlet nozzle: two plates of width k_w × nominal size (NPS × 25.4 mm) and height half that width. Proportions are approximate defaults with no published source."
+}

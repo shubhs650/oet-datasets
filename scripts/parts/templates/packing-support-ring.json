@@ -1,0 +1,19 @@
+{
+  "id": "builtin.packing-support-ring",
+  "name": "Packing support ring",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "welded-internal",
+  "tags": ["internal", "packing"],
+  "note": "A flat ring welded inside the shell to carry a packing support grid or plate, radial width w and thickness t, × n rings. Defaults follow the tray support ring of Tonnage KERNEL §5 (60 mm, 10 mm); heavy beds need wider and thicker rings. The support grid itself is a separate item.",
+  "inputs": [
+    { "name": "D", "unit": "mm", "default": 2000, "binding": "shell.ID", "$source": "shell ID (binding); default used only without a shell" },
+    { "name": "n", "unit": "count", "default": 1, "$source": "one ring per instance unless entered" },
+    { "name": "w", "unit": "mm", "default": 60, "$source": "Tonnage KERNEL §5 tray support ring w, reused (review)" },
+    { "name": "t", "unit": "mm", "default": 10, "$source": "Tonnage KERNEL §5 tray support ring t, reused (review)" }
+  ],
+  "primitives": [
+    { "id": "ring", "kind": "annulus", "form": "plate", "qty": "n",
+      "note": "ring inside the shell ID", "params": { "od": "D", "id": "D - 2*w", "t": "t" } }
+  ]
+}
