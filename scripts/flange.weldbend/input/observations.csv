@@ -1,0 +1,1197 @@
+source,standard,cls,nps,type,value,unit,text,column,where
+wb-catalogue,B16.5,150,1/2,SO,2,lb,2.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,1/2,TH,2,lb,2.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,1/2,WN,2,lb,2.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,1/2,BL,2,lb,2.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,1/2,LJ,1,lb,1.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,3/4,SO,2,lb,2.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,3/4,TH,2,lb,2.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,3/4,WN,2,lb,2.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,3/4,BL,2,lb,2.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,3/4,LJ,2,lb,2.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,1,SO,2,lb,2.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,1,TH,2,lb,2.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,1,WN,3,lb,3.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,1,BL,2,lb,2.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,1,LJ,2,lb,2.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,1-1/4,SO,3,lb,3.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,1-1/4,TH,3,lb,3.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,1-1/4,WN,3,lb,3.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,1-1/4,BL,3,lb,3.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,1-1/4,LJ,3,lb,3.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,1-1/2,SO,3,lb,3.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,1-1/2,TH,3,lb,3.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,1-1/2,WN,4,lb,4.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,1-1/2,BL,4,lb,4.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,1-1/2,LJ,3,lb,3.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,2,SO,5,lb,5.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,2,TH,5,lb,5.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,2,WN,6,lb,6.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,2,BL,5,lb,5.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,2,LJ,5,lb,5.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,2-1/2,SO,8,lb,8.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,2-1/2,TH,8,lb,8.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,2-1/2,WN,10,lb,10.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,2-1/2,BL,7,lb,7.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,2-1/2,LJ,8,lb,8.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,3,SO,9,lb,9.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,3,TH,9,lb,9.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,3,WN,11.5,lb,11.50,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,3,BL,9,lb,9.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,3,LJ,9,lb,9.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,3-1/2,SO,12,lb,12.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,3-1/2,TH,12,lb,12.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,3-1/2,WN,12,lb,12.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,3-1/2,BL,13,lb,13.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,3-1/2,LJ,11,lb,11.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,4,SO,13,lb,13.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,4,TH,13,lb,13.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,4,WN,16.5,lb,16.50,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,4,BL,17,lb,17.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,4,LJ,13,lb,13.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,5,SO,15,lb,15.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,5,TH,15,lb,15.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,5,WN,21,lb,21.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,5,BL,20,lb,20.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,5,LJ,15,lb,15.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,6,SO,19,lb,19.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,6,TH,19,lb,19.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,6,WN,26,lb,26.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,6,BL,27,lb,27.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,6,LJ,19,lb,19.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,8,SO,30,lb,30.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,8,TH,30,lb,30.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,8,WN,42,lb,42.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,8,BL,47,lb,47.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,8,LJ,30,lb,30.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,10,SO,43,lb,43.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,10,TH,43,lb,43.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,10,WN,54,lb,54.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,10,BL,70,lb,70.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,10,LJ,43,lb,43.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,12,SO,64,lb,64.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,12,TH,64,lb,64.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,12,WN,88,lb,88.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,12,BL,123,lb,123.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,12,LJ,64,lb,64.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,14,SO,90,lb,90.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,14,TH,90,lb,90.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,14,WN,114,lb,114.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,14,BL,140,lb,140.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,14,LJ,105,lb,105.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,16,SO,106,lb,106.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,16,TH,106,lb,106.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,16,WN,140,lb,140.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,16,BL,180,lb,180.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,16,LJ,140,lb,140.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,18,SO,130,lb,130.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,18,TH,130,lb,130.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,18,WN,165,lb,165.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,18,BL,220,lb,220.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,18,LJ,160,lb,160.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,20,SO,165,lb,165.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,20,TH,165,lb,165.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,20,WN,197,lb,197.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,20,BL,285,lb,285.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,20,LJ,195,lb,195.00,lap joint,catalogue p.99
+wb-catalogue,B16.5,150,24,SO,220,lb,220.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,24,TH,220,lb,220.00,threaded & slip-on,catalogue p.99
+wb-catalogue,B16.5,150,24,WN,268,lb,268.00,weld neck,catalogue p.99
+wb-catalogue,B16.5,150,24,BL,430,lb,430.00,blind,catalogue p.99
+wb-catalogue,B16.5,150,24,LJ,275,lb,275.00,lap joint,catalogue p.99
+wb-catalogue,B16.47A,150,30,WN,400,lb,400.00,weld neck,catalogue p.99
+wb-catalogue,B16.47A,150,30,BL,982,lb,982.00,blind,catalogue p.99
+wb-catalogue,B16.47A,150,36,WN,640,lb,640.00,weld neck,catalogue p.99
+wb-catalogue,B16.47A,150,36,BL,1676,lb,1676.00,blind,catalogue p.99
+wb-catalogue,B16.47A,150,42,WN,890,lb,890.00,weld neck,catalogue p.99
+wb-catalogue,B16.47A,150,42,BL,2381,lb,2381.00,blind,catalogue p.99
+wb-catalogue,B16.47A,150,48,WN,1185,lb,1185.00,weld neck,catalogue p.99
+wb-catalogue,B16.47A,150,48,BL,3348,lb,3348.00,blind,catalogue p.99
+wb-catalogue,B16.47B,150,30,WN-B,150,lb,150.00,weld neck,catalogue p.99
+wb-catalogue,B16.47B,150,30,BL-B,543,lb,543.00,blind,catalogue p.99
+wb-catalogue,B16.47B,150,36,WN-B,240,lb,240.00,weld neck,catalogue p.99
+wb-catalogue,B16.47B,150,36,BL-B,890,lb,890.00,blind,catalogue p.99
+wb-catalogue,B16.47B,150,42,WN-B,345,lb,345.00,weld neck,catalogue p.99
+wb-catalogue,B16.47B,150,42,BL-B,1393,lb,1393.00,blind,catalogue p.99
+wb-catalogue,B16.47B,150,48,WN-B,480,lb,480.00,weld neck,catalogue p.99
+wb-catalogue,B16.47B,150,48,BL-B,2045,lb,2045.00,blind,catalogue p.99
+wb-catalogue,B16.5,300,1/2,SO,3,lb,3.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,1/2,TH,3,lb,3.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,1/2,WN,2,lb,2.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,1/2,BL,2,lb,2.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,1/2,LJ,2,lb,2.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,3/4,SO,3,lb,3.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,3/4,TH,3,lb,3.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,3/4,WN,3,lb,3.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,3/4,BL,3,lb,3.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,3/4,LJ,3,lb,3.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,1,SO,3,lb,3.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,1,TH,3,lb,3.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,1,WN,4,lb,4.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,1,BL,4,lb,4.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,1,LJ,3,lb,3.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,1-1/4,SO,4.5,lb,4.50,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,1-1/4,TH,4.5,lb,4.50,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,1-1/4,WN,5,lb,5.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,1-1/4,BL,6,lb,6.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,1-1/4,LJ,4.5,lb,4.50,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,1-1/2,SO,6.5,lb,6.50,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,1-1/2,TH,6.5,lb,6.50,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,1-1/2,WN,7,lb,7.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,1-1/2,BL,7,lb,7.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,1-1/2,LJ,6.5,lb,6.50,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,2,SO,7,lb,7.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,2,TH,7,lb,7.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,2,WN,9,lb,9.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,2,BL,8,lb,8.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,2,LJ,7,lb,7.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,2-1/2,SO,10,lb,10.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,2-1/2,TH,10,lb,10.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,2-1/2,WN,12,lb,12.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,2-1/2,BL,12,lb,12.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,2-1/2,LJ,10,lb,10.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,3,SO,14,lb,14.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,3,TH,14,lb,14.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,3,WN,18,lb,18.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,3,BL,16,lb,16.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,3,LJ,14,lb,14.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,3-1/2,SO,17,lb,17.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,3-1/2,TH,17,lb,17.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,3-1/2,WN,20,lb,20.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,3-1/2,BL,21,lb,21.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,3-1/2,LJ,17,lb,17.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,4,SO,24,lb,24.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,4,TH,24,lb,24.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,4,WN,26.5,lb,26.50,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,4,BL,28,lb,28.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,4,LJ,24,lb,24.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,5,SO,31,lb,31.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,5,TH,31,lb,31.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,5,WN,36,lb,36.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,5,BL,37,lb,37.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,5,LJ,28,lb,28.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,6,SO,39,lb,39.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,6,TH,39,lb,39.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,6,WN,45,lb,45.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,6,BL,50,lb,50.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,6,LJ,39,lb,39.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,8,SO,58,lb,58.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,8,TH,58,lb,58.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,8,WN,69,lb,69.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,8,BL,81,lb,81.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,8,LJ,58,lb,58.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,10,SO,81,lb,81.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,10,TH,81,lb,81.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,10,WN,100,lb,100.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,10,BL,124,lb,124.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,10,LJ,91,lb,91.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,12,SO,115,lb,115.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,12,TH,115,lb,115.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,12,WN,142,lb,142.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,12,BL,185,lb,185.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,12,LJ,140,lb,140.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,14,SO,165,lb,165.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,14,TH,165,lb,165.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,14,WN,206,lb,206.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,14,BL,250,lb,250.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,14,LJ,190,lb,190.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,16,SO,220,lb,220.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,16,TH,220,lb,220.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,16,WN,250,lb,250.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,16,BL,315,lb,315.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,16,LJ,234,lb,234.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,18,SO,280,lb,280.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,18,TH,280,lb,280.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,18,WN,320,lb,320.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,18,BL,415,lb,415.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,18,LJ,305,lb,305.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,20,SO,325,lb,325.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,20,TH,325,lb,325.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,20,WN,400,lb,400.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,20,BL,515,lb,515.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,20,LJ,375,lb,375.00,lap joint,catalogue p.100
+wb-catalogue,B16.5,300,24,SO,490,lb,490.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,24,TH,490,lb,490.00,threaded & slip-on,catalogue p.100
+wb-catalogue,B16.5,300,24,WN,580,lb,580.00,weld neck,catalogue p.100
+wb-catalogue,B16.5,300,24,BL,800,lb,800.00,blind,catalogue p.100
+wb-catalogue,B16.5,300,24,LJ,550,lb,550.00,lap joint,catalogue p.100
+wb-catalogue,B16.47A,300,36,WN,1275,lb,1275.00,weld neck,catalogue p.100
+wb-catalogue,B16.47A,300,36,BL,2436,lb,2436.00,blind,catalogue p.100
+wb-catalogue,B16.47A,300,42,WN,950,lb,950.00,weld neck,catalogue p.100
+wb-catalogue,B16.47A,300,42,BL,2688,lb,2688.00,blind,catalogue p.100
+wb-catalogue,B16.47A,300,48,WN,1380,lb,1380.00,weld neck,catalogue p.100
+wb-catalogue,B16.47A,300,48,BL,3896,lb,3896.00,blind,catalogue p.100
+wb-catalogue,B16.47B,300,30,WN-B,550,lb,550.00,weld neck,catalogue p.100
+wb-catalogue,B16.47B,300,30,BL-B,1249,lb,1249.00,blind,catalogue p.100
+wb-catalogue,B16.47B,300,36,WN-B,840,lb,840.00,weld neck,catalogue p.100
+wb-catalogue,B16.47B,300,36,BL-B,1921,lb,1921.00,blind,catalogue p.100
+wb-catalogue,B16.47B,300,42,WN-B,1135,lb,1135.00,weld neck,catalogue p.100
+wb-catalogue,B16.47B,300,42,BL-B,2876,lb,2876.00,blind,catalogue p.100
+wb-catalogue,B16.47B,300,48,WN-B,1575,lb,1575.00,weld neck,catalogue p.100
+wb-catalogue,B16.47B,300,48,BL-B,4183,lb,4183.00,blind,catalogue p.100
+wb-catalogue,B16.5,600,1/2,SO,2,lb,2.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,1/2,TH,2,lb,2.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,1/2,WN,3,lb,3.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,1/2,BL,3,lb,3.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,1/2,LJ,2,lb,2.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,3/4,SO,3,lb,3.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,3/4,TH,3,lb,3.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,3/4,WN,4,lb,4.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,3/4,BL,4,lb,4.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,3/4,LJ,3,lb,3.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,1,SO,4,lb,4.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,1,TH,4,lb,4.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,1,WN,4,lb,4.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,1,BL,4,lb,4.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,1,LJ,4,lb,4.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,1-1/4,SO,5,lb,5.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,1-1/4,TH,5,lb,5.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,1-1/4,WN,6,lb,6.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,1-1/4,BL,6,lb,6.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,1-1/4,LJ,5,lb,5.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,1-1/2,SO,7,lb,7.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,1-1/2,TH,7,lb,7.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,1-1/2,WN,8,lb,8.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,1-1/2,BL,8,lb,8.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,1-1/2,LJ,7,lb,7.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,2,SO,9,lb,9.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,2,TH,9,lb,9.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,2,WN,12,lb,12.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,2,BL,10,lb,10.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,2,LJ,9,lb,9.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,2-1/2,SO,13,lb,13.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,2-1/2,TH,13,lb,13.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,2-1/2,WN,18,lb,18.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,2-1/2,BL,15,lb,15.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,2-1/2,LJ,12,lb,12.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,3,SO,16,lb,16.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,3,TH,16,lb,16.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,3,WN,23,lb,23.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,3,BL,20,lb,20.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,3,LJ,15,lb,15.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,3-1/2,SO,21,lb,21.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,3-1/2,TH,21,lb,21.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,3-1/2,WN,26,lb,26.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,3-1/2,BL,29,lb,29.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,3-1/2,LJ,20,lb,20.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,4,SO,37,lb,37.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,4,TH,37,lb,37.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,4,WN,42,lb,42.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,4,BL,41,lb,41.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,4,LJ,36,lb,36.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,5,SO,63,lb,63.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,5,TH,63,lb,63.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,5,WN,68,lb,68.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,5,BL,68,lb,68.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,5,LJ,63,lb,63.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,6,SO,80,lb,80.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,6,TH,80,lb,80.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,6,WN,81,lb,81.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,6,BL,86,lb,86.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,6,LJ,78,lb,78.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,8,SO,115,lb,115.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,8,TH,115,lb,115.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,8,WN,120,lb,120.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,8,BL,140,lb,140.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,8,LJ,112,lb,112.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,10,SO,177,lb,177.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,10,TH,177,lb,177.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,10,WN,190,lb,190.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,10,BL,231,lb,231.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,10,LJ,195,lb,195.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,12,SO,215,lb,215.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,12,TH,215,lb,215.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,12,WN,226,lb,226.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,12,BL,295,lb,295.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,12,LJ,240,lb,240.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,14,SO,259,lb,259.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,14,TH,259,lb,259.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,14,WN,347,lb,347.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,14,BL,378,lb,378.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,14,LJ,290,lb,290.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,16,SO,366,lb,366.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,16,TH,366,lb,366.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,16,WN,481,lb,481.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,16,BL,527,lb,527.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,16,LJ,400,lb,400.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,18,SO,476,lb,476.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,18,TH,476,lb,476.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,18,WN,555,lb,555.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,18,BL,665,lb,665.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,18,LJ,469,lb,469.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,20,SO,612,lb,612.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,20,TH,612,lb,612.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,20,WN,690,lb,690.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,20,BL,855,lb,855.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,20,LJ,604,lb,604.00,lap joint,catalogue p.101
+wb-catalogue,B16.5,600,24,SO,876,lb,876.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,24,TH,876,lb,876.00,threaded & slip-on,catalogue p.101
+wb-catalogue,B16.5,600,24,WN,977,lb,977.00,weld neck,catalogue p.101
+wb-catalogue,B16.5,600,24,BL,1250,lb,1250.00,blind,catalogue p.101
+wb-catalogue,B16.5,600,24,LJ,866,lb,866.00,lap joint,catalogue p.101
+wb-catalogue,B16.47A,600,30,WN,1210,lb,1210.00,weld neck,catalogue p.101
+wb-catalogue,B16.47A,600,30,BL,2423,lb,2423.00,blind,catalogue p.101
+wb-catalogue,B16.47A,600,36,WN,1705,lb,1705.00,weld neck,catalogue p.101
+wb-catalogue,B16.47A,600,36,BL,3802,lb,3802.00,blind,catalogue p.101
+wb-catalogue,B16.47A,600,42,WN,2030,lb,2030.00,weld neck,catalogue p.101
+wb-catalogue,B16.47A,600,42,BL,4585,lb,4585.00,blind,catalogue p.101
+wb-catalogue,B16.47A,600,48,WN,2855,lb,2855.00,weld neck,catalogue p.101
+wb-catalogue,B16.47A,600,48,BL,6737,lb,6737.00,blind,catalogue p.101
+wb-catalogue,B16.47B,600,30,WN-B,810,lb,810.00,weld neck,catalogue p.101
+wb-catalogue,B16.47B,600,30,BL-B,1802,lb,1802.00,blind,catalogue p.101
+wb-catalogue,B16.47B,600,36,WN-B,1340,lb,1340.00,weld neck,catalogue p.101
+wb-catalogue,B16.47B,600,36,BL-B,3013,lb,3013.00,blind,catalogue p.101
+wb-catalogue,B16.5,900,1/2,SO,6,lb,6.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,1/2,TH,6,lb,6.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,1/2,WN,7,lb,7.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,1/2,BL,4,lb,4.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,1/2,LJ,6,lb,6.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,3/4,SO,6,lb,6.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,3/4,TH,6,lb,6.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,3/4,WN,7,lb,7.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,3/4,BL,6,lb,6.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,3/4,LJ,6,lb,6.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,1,SO,7.5,lb,7.50,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,1,TH,7.5,lb,7.50,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,1,WN,8.5,lb,8.50,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,1,BL,9,lb,9.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,1,LJ,7.5,lb,7.50,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,1-1/4,SO,10,lb,10.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,1-1/4,TH,10,lb,10.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,1-1/4,WN,10,lb,10.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,1-1/4,BL,10,lb,10.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,1-1/4,LJ,10,lb,10.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,1-1/2,SO,14,lb,14.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,1-1/2,TH,14,lb,14.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,1-1/2,WN,14,lb,14.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,1-1/2,BL,14,lb,14.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,1-1/2,LJ,14,lb,14.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,2,SO,22,lb,22.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,2,TH,22,lb,22.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,2,WN,24,lb,24.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,2,BL,25,lb,25.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,2,LJ,21,lb,21.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,2-1/2,SO,31,lb,31.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,2-1/2,TH,31,lb,31.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,2-1/2,WN,31,lb,31.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,2-1/2,BL,32,lb,32.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,2-1/2,LJ,25,lb,25.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,3,SO,36,lb,36.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,3,TH,36,lb,36.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,3,WN,36,lb,36.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,3,BL,35,lb,35.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,3,LJ,29,lb,29.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,4,SO,53,lb,53.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,4,TH,53,lb,53.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,4,WN,53,lb,53.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,4,BL,54,lb,54.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,4,LJ,51,lb,51.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,5,SO,83,lb,83.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,5,TH,83,lb,83.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,5,WN,86,lb,86.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,5,BL,87,lb,87.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,5,LJ,81,lb,81.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,6,SO,110,lb,110.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,6,TH,110,lb,110.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,6,WN,110,lb,110.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,6,BL,115,lb,115.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,6,LJ,105,lb,105.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,8,SO,172,lb,172.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,8,TH,172,lb,172.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,8,WN,187,lb,187.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,8,BL,200,lb,200.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,8,LJ,190,lb,190.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,10,SO,245,lb,245.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,10,TH,245,lb,245.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,10,WN,268,lb,268.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,10,BL,290,lb,290.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,10,LJ,277,lb,277.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,12,SO,326,lb,326.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,12,TH,326,lb,326.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,12,WN,372,lb,372.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,12,BL,415,lb,415.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,12,LJ,371,lb,371.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,14,SO,400,lb,400.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,14,TH,400,lb,400.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,14,WN,562,lb,562.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,14,BL,520,lb,520.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,14,LJ,415,lb,415.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,16,SO,459,lb,459.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,16,TH,459,lb,459.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,16,WN,685,lb,685.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,16,BL,619,lb,619.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,16,LJ,488,lb,488.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,18,SO,647,lb,647.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,18,TH,647,lb,647.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,18,WN,924,lb,924.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,18,BL,880,lb,880.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,18,LJ,670,lb,670.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,20,SO,792,lb,792.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,20,TH,792,lb,792.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,20,WN,1164,lb,1164.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,20,BL,1107,lb,1107.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,20,LJ,868,lb,868.00,lap joint,catalogue p.102
+wb-catalogue,B16.5,900,24,SO,1480,lb,1480.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,24,TH,1480,lb,1480.00,threaded & slip-on,catalogue p.102
+wb-catalogue,B16.5,900,24,WN,2107,lb,2107.00,weld neck,catalogue p.102
+wb-catalogue,B16.5,900,24,BL,2099,lb,2099.00,blind,catalogue p.102
+wb-catalogue,B16.5,900,24,LJ,1659,lb,1659.00,lap joint,catalogue p.102
+wb-catalogue,B16.47A,900,30,WN,2120,lb,2120.00,weld neck,catalogue p.102
+wb-catalogue,B16.47A,900,30,BL,3758,lb,3758.00,blind,catalogue p.102
+wb-catalogue,B16.47A,900,42,WN,3960,lb,3960.00,weld neck,catalogue p.102
+wb-catalogue,B16.47A,900,42,BL,7675,lb,7675.00,blind,catalogue p.102
+wb-catalogue,B16.47A,900,48,WN,4980,lb,4980.00,weld neck,catalogue p.102
+wb-catalogue,B16.47A,900,48,BL,11398,lb,11398.00,blind,catalogue p.102
+wb-catalogue,B16.47B,900,30,WN-B,1820,lb,1820.00,weld neck,catalogue p.102
+wb-catalogue,B16.47B,900,30,BL-B,3334,lb,3334.00,blind,catalogue p.102
+wb-catalogue,B16.47B,900,36,WN-B,2520,lb,2520.00,weld neck,catalogue p.102
+wb-catalogue,B16.47B,900,36,BL-B,4963,lb,4963.00,blind,catalogue p.102
+wb-catalogue,B16.5,1500,1/2,SO,6,lb,6.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,1/2,TH,6,lb,6.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,1/2,WN,7,lb,7.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,1/2,BL,4,lb,4.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,1/2,LJ,6,lb,6.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,3/4,SO,6,lb,6.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,3/4,TH,6,lb,6.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,3/4,WN,7,lb,7.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,3/4,BL,6,lb,6.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,3/4,LJ,6,lb,6.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,1,SO,8,lb,8.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,1,TH,8,lb,8.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,1,WN,9,lb,9.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,1,BL,9,lb,9.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,1,LJ,8,lb,8.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/4,SO,10,lb,10.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/4,TH,10,lb,10.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/4,WN,10,lb,10.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/4,BL,10,lb,10.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/4,LJ,10,lb,10.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/2,SO,14,lb,14.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/2,TH,14,lb,14.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/2,WN,14,lb,14.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/2,BL,14,lb,14.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,1-1/2,LJ,14,lb,14.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,2,SO,25,lb,25.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,2,TH,25,lb,25.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,2,WN,25,lb,25.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,2,BL,25,lb,25.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,2,LJ,25,lb,25.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,2-1/2,SO,36,lb,36.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,2-1/2,TH,36,lb,36.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,2-1/2,WN,36,lb,36.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,2-1/2,BL,35,lb,35.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,2-1/2,LJ,35,lb,35.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,3,SO,48,lb,48.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,3,TH,48,lb,48.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,3,WN,48,lb,48.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,3,BL,48,lb,48.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,3,LJ,47,lb,47.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,4,SO,73,lb,73.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,4,TH,73,lb,73.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,4,WN,73,lb,73.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,4,BL,73,lb,73.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,4,LJ,75,lb,75.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,5,SO,132,lb,132.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,5,TH,132,lb,132.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,5,WN,132,lb,132.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,5,BL,140,lb,140.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,5,LJ,140,lb,140.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,6,SO,165,lb,165.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,6,TH,165,lb,165.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,6,WN,165,lb,165.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,6,BL,160,lb,160.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,6,LJ,170,lb,170.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,8,SO,260,lb,260.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,8,TH,260,lb,260.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,8,WN,275,lb,275.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,8,BL,302,lb,302.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,8,LJ,286,lb,286.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,10,SO,436,lb,436.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,10,TH,436,lb,436.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,10,WN,455,lb,455.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,10,BL,510,lb,510.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,10,LJ,485,lb,485.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,12,SO,667,lb,667.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,12,TH,667,lb,667.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,12,WN,690,lb,690.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,12,BL,775,lb,775.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,12,LJ,749,lb,749.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,14,SO,940,lb,940.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,14,TH,940,lb,940.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,14,WN,940,lb,940.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,14,BL,975,lb,975.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,14,LJ,890,lb,890.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,16,SO,1250,lb,1250.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,16,TH,1250,lb,1250.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,16,WN,1250,lb,1250.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,16,BL,1300,lb,1300.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,16,LJ,1250,lb,1250.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,18,SO,1625,lb,1625.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,18,TH,1625,lb,1625.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,18,WN,1625,lb,1625.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,18,BL,1750,lb,1750.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,18,LJ,1475,lb,1475.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,20,SO,2050,lb,2050.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,20,TH,2050,lb,2050.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,20,WN,2050,lb,2050.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,20,BL,2225,lb,2225.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,20,LJ,1775,lb,1775.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,1500,24,SO,2825,lb,2825.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,24,TH,2825,lb,2825.00,threaded & slip-on,catalogue p.103
+wb-catalogue,B16.5,1500,24,WN,3325,lb,3325.00,weld neck,catalogue p.103
+wb-catalogue,B16.5,1500,24,BL,3625,lb,3625.00,blind,catalogue p.103
+wb-catalogue,B16.5,1500,24,LJ,2825,lb,2825.00,lap joint,catalogue p.103
+wb-catalogue,B16.5,2500,1/2,TH,7,lb,7.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,1/2,WN,8,lb,8.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,1/2,BL,7,lb,7.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,1/2,LJ,7,lb,7.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,3/4,TH,9,lb,9.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,3/4,WN,9,lb,9.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,3/4,BL,10,lb,10.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,3/4,LJ,8,lb,8.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,1,TH,12,lb,12.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,1,WN,13,lb,13.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,1,BL,12,lb,12.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,1,LJ,12,lb,12.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,1-1/4,TH,18,lb,18.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,1-1/4,WN,20,lb,20.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,1-1/4,BL,18,lb,18.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,1-1/4,LJ,17,lb,17.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,1-1/2,TH,25,lb,25.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,1-1/2,WN,28,lb,28.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,1-1/2,BL,25,lb,25.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,1-1/2,LJ,24,lb,24.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,2,TH,38,lb,38.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,2,WN,42,lb,42.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,2,BL,39,lb,39.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,2,LJ,37,lb,37.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,2-1/2,TH,55,lb,55.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,2-1/2,WN,52,lb,52.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,2-1/2,BL,56,lb,56.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,2-1/2,LJ,53,lb,53.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,3,TH,83,lb,83.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,3,WN,94,lb,94.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,3,BL,86,lb,86.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,3,LJ,80,lb,80.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,4,TH,127,lb,127.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,4,WN,146,lb,146.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,4,BL,133,lb,133.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,4,LJ,122,lb,122.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,5,TH,210,lb,210.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,5,WN,244,lb,244.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,5,BL,223,lb,223.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,5,LJ,204,lb,204.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,6,TH,323,lb,323.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,6,WN,378,lb,378.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,6,BL,345,lb,345.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,6,LJ,314,lb,314.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,8,TH,485,lb,485.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,8,WN,576,lb,576.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,8,BL,533,lb,533.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,8,LJ,471,lb,471.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,10,TH,925,lb,925.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,10,WN,1068,lb,1068.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,10,BL,1025,lb,1025.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,10,LJ,897,lb,897.00,lap joint,catalogue p.104
+wb-catalogue,B16.5,2500,12,TH,1300,lb,1300.00,threaded & slip-on,catalogue p.104
+wb-catalogue,B16.5,2500,12,WN,1608,lb,1608.00,weld neck,catalogue p.104
+wb-catalogue,B16.5,2500,12,BL,1464,lb,1464.00,blind,catalogue p.104
+wb-catalogue,B16.5,2500,12,LJ,1262,lb,1262.00,lap joint,catalogue p.104
+wb-metric,B16.5,150,1/2,SO,0.91,kg,0.91,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,1/2,TH,0.91,kg,0.91,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,1/2,WN,0.91,kg,0.91,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,1/2,BL,0.91,kg,0.91,blind,metric catalogue p.99
+wb-metric,B16.5,150,1/2,LJ,0.45,kg,0.45,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,3/4,SO,0.91,kg,0.91,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,3/4,TH,0.91,kg,0.91,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,3/4,WN,0.91,kg,0.91,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,3/4,BL,0.91,kg,0.91,blind,metric catalogue p.99
+wb-metric,B16.5,150,3/4,LJ,0.91,kg,0.91,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,1,SO,0.91,kg,0.91,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,1,TH,0.91,kg,0.91,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,1,WN,1.36,kg,1.36,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,1,BL,0.91,kg,0.91,blind,metric catalogue p.99
+wb-metric,B16.5,150,1,LJ,0.91,kg,0.91,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,1-1/4,SO,1.36,kg,1.36,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,1-1/4,TH,1.36,kg,1.36,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,1-1/4,WN,1.36,kg,1.36,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,1-1/4,BL,1.36,kg,1.36,blind,metric catalogue p.99
+wb-metric,B16.5,150,1-1/4,LJ,1.36,kg,1.36,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,1-1/2,SO,1.36,kg,1.36,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,1-1/2,TH,1.36,kg,1.36,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,1-1/2,WN,1.81,kg,1.81,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,1-1/2,BL,1.81,kg,1.81,blind,metric catalogue p.99
+wb-metric,B16.5,150,1-1/2,LJ,1.36,kg,1.36,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,2,SO,2.27,kg,2.27,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,2,TH,2.27,kg,2.27,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,2,WN,2.72,kg,2.72,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,2,BL,2.27,kg,2.27,blind,metric catalogue p.99
+wb-metric,B16.5,150,2,LJ,2.27,kg,2.27,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,2-1/2,SO,3.63,kg,3.63,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,2-1/2,TH,3.63,kg,3.63,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,2-1/2,WN,4.54,kg,4.54,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,2-1/2,BL,3.18,kg,3.18,blind,metric catalogue p.99
+wb-metric,B16.5,150,2-1/2,LJ,3.63,kg,3.63,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,3,SO,4.08,kg,4.08,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,3,TH,4.08,kg,4.08,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,3,WN,5.22,kg,5.22,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,3,BL,4.08,kg,4.08,blind,metric catalogue p.99
+wb-metric,B16.5,150,3,LJ,4.08,kg,4.08,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,3-1/2,SO,5.44,kg,5.44,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,3-1/2,TH,5.44,kg,5.44,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,3-1/2,WN,5.44,kg,5.44,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,3-1/2,BL,5.9,kg,5.90,blind,metric catalogue p.99
+wb-metric,B16.5,150,3-1/2,LJ,4.99,kg,4.99,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,4,SO,5.9,kg,5.90,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,4,TH,5.9,kg,5.90,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,4,WN,7.48,kg,7.48,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,4,BL,7.71,kg,7.71,blind,metric catalogue p.99
+wb-metric,B16.5,150,4,LJ,5.9,kg,5.90,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,5,SO,6.8,kg,6.80,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,5,TH,6.8,kg,6.80,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,5,WN,9.53,kg,9.53,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,5,BL,9.07,kg,9.07,blind,metric catalogue p.99
+wb-metric,B16.5,150,5,LJ,6.8,kg,6.80,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,6,SO,8.62,kg,8.62,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,6,TH,8.62,kg,8.62,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,6,WN,11.79,kg,11.79,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,6,BL,12.25,kg,12.25,blind,metric catalogue p.99
+wb-metric,B16.5,150,6,LJ,8.62,kg,8.62,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,8,SO,13.61,kg,13.61,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,8,TH,13.61,kg,13.61,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,8,WN,19.05,kg,19.05,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,8,BL,21.32,kg,21.32,blind,metric catalogue p.99
+wb-metric,B16.5,150,8,LJ,13.61,kg,13.61,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,10,SO,19.5,kg,19.50,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,10,TH,19.5,kg,19.50,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,10,WN,24.49,kg,24.49,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,10,BL,31.75,kg,31.75,blind,metric catalogue p.99
+wb-metric,B16.5,150,10,LJ,19.5,kg,19.50,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,12,SO,29.03,kg,29.03,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,12,TH,29.03,kg,29.03,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,12,WN,39.92,kg,39.92,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,12,BL,55.79,kg,55.79,blind,metric catalogue p.99
+wb-metric,B16.5,150,12,LJ,29.03,kg,29.03,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,14,SO,40.82,kg,40.82,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,14,TH,40.82,kg,40.82,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,14,WN,51.71,kg,51.71,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,14,BL,63.5,kg,63.50,blind,metric catalogue p.99
+wb-metric,B16.5,150,14,LJ,47.63,kg,47.63,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,16,SO,48.08,kg,48.08,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,16,TH,48.08,kg,48.08,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,16,WN,63.5,kg,63.50,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,16,BL,81.65,kg,81.65,blind,metric catalogue p.99
+wb-metric,B16.5,150,16,LJ,63.5,kg,63.50,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,18,SO,58.97,kg,58.97,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,18,TH,58.97,kg,58.97,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,18,WN,74.84,kg,74.84,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,18,BL,99.79,kg,99.79,blind,metric catalogue p.99
+wb-metric,B16.5,150,18,LJ,72.57,kg,72.57,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,20,SO,74.84,kg,74.84,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,20,TH,74.84,kg,74.84,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,20,WN,89.36,kg,89.36,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,20,BL,129.27,kg,129.27,blind,metric catalogue p.99
+wb-metric,B16.5,150,20,LJ,88.45,kg,88.45,lap joint,metric catalogue p.99
+wb-metric,B16.5,150,24,SO,99.79,kg,99.79,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,24,TH,99.79,kg,99.79,threaded & slip-on,metric catalogue p.99
+wb-metric,B16.5,150,24,WN,121.56,kg,121.56,weld neck,metric catalogue p.99
+wb-metric,B16.5,150,24,BL,195.04,kg,195.04,blind,metric catalogue p.99
+wb-metric,B16.5,150,24,LJ,124.74,kg,124.74,lap joint,metric catalogue p.99
+wb-metric,B16.47A,150,30,WN,181.44,kg,181.44,weld neck,metric catalogue p.99
+wb-metric,B16.47A,150,30,BL,445.43,kg,445.43,blind,metric catalogue p.99
+wb-metric,B16.47A,150,36,WN,290.3,kg,290.30,weld neck,metric catalogue p.99
+wb-metric,B16.47A,150,36,BL,760.22,kg,760.22,blind,metric catalogue p.99
+wb-metric,B16.47A,150,42,WN,403.7,kg,403.70,weld neck,metric catalogue p.99
+wb-metric,B16.47A,150,42,BL,1080,kg,1080.00,blind,metric catalogue p.99
+wb-metric,B16.47A,150,48,WN,537.5,kg,537.50,weld neck,metric catalogue p.99
+wb-metric,B16.47A,150,48,BL,1518.62,kg,1518.62,blind,metric catalogue p.99
+wb-metric,B16.47B,150,30,WN-B,68.04,kg,68.04,weld neck,metric catalogue p.99
+wb-metric,B16.47B,150,30,BL-B,246.3,kg,246.30,blind,metric catalogue p.99
+wb-metric,B16.47B,150,36,WN-B,108.86,kg,108.86,weld neck,metric catalogue p.99
+wb-metric,B16.47B,150,36,BL-B,403.7,kg,403.70,blind,metric catalogue p.99
+wb-metric,B16.47B,150,42,WN-B,156.49,kg,156.49,weld neck,metric catalogue p.99
+wb-metric,B16.47B,150,42,BL-B,631.85,kg,631.85,blind,metric catalogue p.99
+wb-metric,B16.47B,150,48,WN-B,217.72,kg,217.72,weld neck,metric catalogue p.99
+wb-metric,B16.47B,150,48,BL-B,927.59,kg,927.59,blind,metric catalogue p.99
+wb-metric,B16.5,300,1/2,SO,1.36,kg,1.36,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,1/2,TH,1.36,kg,1.36,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,1/2,WN,0.91,kg,0.91,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,1/2,BL,0.91,kg,0.91,blind,metric catalogue p.100
+wb-metric,B16.5,300,1/2,LJ,0.91,kg,0.91,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,3/4,SO,1.36,kg,1.36,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,3/4,TH,1.36,kg,1.36,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,3/4,WN,1.36,kg,1.36,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,3/4,BL,1.36,kg,1.36,blind,metric catalogue p.100
+wb-metric,B16.5,300,3/4,LJ,1.36,kg,1.36,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,1,SO,1.36,kg,1.36,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,1,TH,1.36,kg,1.36,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,1,WN,1.81,kg,1.81,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,1,BL,1.81,kg,1.81,blind,metric catalogue p.100
+wb-metric,B16.5,300,1,LJ,1.36,kg,1.36,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,1-1/4,SO,2.04,kg,2.04,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,1-1/4,TH,2.04,kg,2.04,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,1-1/4,WN,2.27,kg,2.27,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,1-1/4,BL,2.72,kg,2.72,blind,metric catalogue p.100
+wb-metric,B16.5,300,1-1/4,LJ,2.04,kg,2.04,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,1-1/2,SO,2.95,kg,2.95,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,1-1/2,TH,2.95,kg,2.95,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,1-1/2,WN,3.18,kg,3.18,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,1-1/2,BL,3.18,kg,3.18,blind,metric catalogue p.100
+wb-metric,B16.5,300,1-1/2,LJ,2.95,kg,2.95,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,2,SO,3.18,kg,3.18,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,2,TH,3.18,kg,3.18,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,2,WN,4.08,kg,4.08,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,2,BL,3.63,kg,3.63,blind,metric catalogue p.100
+wb-metric,B16.5,300,2,LJ,3.18,kg,3.18,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,2-1/2,SO,4.54,kg,4.54,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,2-1/2,TH,4.54,kg,4.54,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,2-1/2,WN,5.44,kg,5.44,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,2-1/2,BL,5.44,kg,5.44,blind,metric catalogue p.100
+wb-metric,B16.5,300,2-1/2,LJ,4.54,kg,4.54,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,3,SO,6.35,kg,6.35,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,3,TH,6.35,kg,6.35,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,3,WN,8.16,kg,8.16,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,3,BL,7.26,kg,7.26,blind,metric catalogue p.100
+wb-metric,B16.5,300,3,LJ,6.35,kg,6.35,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,3-1/2,SO,7.71,kg,7.71,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,3-1/2,TH,7.71,kg,7.71,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,3-1/2,WN,9.07,kg,9.07,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,3-1/2,BL,9.53,kg,9.53,blind,metric catalogue p.100
+wb-metric,B16.5,300,3-1/2,LJ,7.71,kg,7.71,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,4,SO,10.89,kg,10.89,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,4,TH,10.89,kg,10.89,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,4,WN,12.02,kg,12.02,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,4,BL,12.7,kg,12.70,blind,metric catalogue p.100
+wb-metric,B16.5,300,4,LJ,10.89,kg,10.89,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,5,SO,14.06,kg,14.06,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,5,TH,14.06,kg,14.06,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,5,WN,16.33,kg,16.33,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,5,BL,16.78,kg,16.78,blind,metric catalogue p.100
+wb-metric,B16.5,300,5,LJ,12.7,kg,12.70,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,6,SO,17.69,kg,17.69,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,6,TH,17.69,kg,17.69,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,6,WN,20.41,kg,20.41,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,6,BL,22.68,kg,22.68,blind,metric catalogue p.100
+wb-metric,B16.5,300,6,LJ,17.69,kg,17.69,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,8,SO,26.31,kg,26.31,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,8,TH,26.31,kg,26.31,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,8,WN,31.3,kg,31.30,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,8,BL,36.74,kg,36.74,blind,metric catalogue p.100
+wb-metric,B16.5,300,8,LJ,26.31,kg,26.31,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,10,SO,36.74,kg,36.74,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,10,TH,36.74,kg,36.74,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,10,WN,45.36,kg,45.36,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,10,BL,56.25,kg,56.25,blind,metric catalogue p.100
+wb-metric,B16.5,300,10,LJ,41.28,kg,41.28,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,12,SO,52.16,kg,52.16,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,12,TH,52.16,kg,52.16,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,12,WN,64.41,kg,64.41,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,12,BL,83.91,kg,83.91,blind,metric catalogue p.100
+wb-metric,B16.5,300,12,LJ,63.5,kg,63.50,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,14,SO,74.84,kg,74.84,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,14,TH,74.84,kg,74.84,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,14,WN,93.44,kg,93.44,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,14,BL,113.4,kg,113.40,blind,metric catalogue p.100
+wb-metric,B16.5,300,14,LJ,86.18,kg,86.18,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,16,SO,99.79,kg,99.79,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,16,TH,99.79,kg,99.79,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,16,WN,113.4,kg,113.40,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,16,BL,142.88,kg,142.88,blind,metric catalogue p.100
+wb-metric,B16.5,300,16,LJ,106.14,kg,106.14,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,18,SO,127.01,kg,127.01,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,18,TH,127.01,kg,127.01,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,18,WN,145.15,kg,145.15,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,18,BL,188.24,kg,188.24,blind,metric catalogue p.100
+wb-metric,B16.5,300,18,LJ,138.34,kg,138.34,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,20,SO,147.42,kg,147.42,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,20,TH,147.42,kg,147.42,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,20,WN,181.44,kg,181.44,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,20,BL,233.6,kg,233.60,blind,metric catalogue p.100
+wb-metric,B16.5,300,20,LJ,170.1,kg,170.10,lap joint,metric catalogue p.100
+wb-metric,B16.5,300,24,SO,222.26,kg,222.26,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,24,TH,222.26,kg,222.26,threaded & slip-on,metric catalogue p.100
+wb-metric,B16.5,300,24,WN,263.08,kg,263.08,weld neck,metric catalogue p.100
+wb-metric,B16.5,300,24,BL,362.87,kg,362.87,blind,metric catalogue p.100
+wb-metric,B16.5,300,24,LJ,249.47,kg,249.47,lap joint,metric catalogue p.100
+wb-metric,B16.47A,300,36,WN,578.33,kg,578.33,weld neck,metric catalogue p.100
+wb-metric,B16.47A,300,36,BL,1104.95,kg,1104.95,blind,metric catalogue p.100
+wb-metric,B16.47A,300,42,WN,430.91,kg,430.91,weld neck,metric catalogue p.100
+wb-metric,B16.47A,300,42,BL,1219.25,kg,1219.25,blind,metric catalogue p.100
+wb-metric,B16.47A,300,48,WN,625.95,kg,625.95,weld neck,metric catalogue p.100
+wb-metric,B16.47A,300,48,BL,1767.19,kg,1767.19,blind,metric catalogue p.100
+wb-metric,B16.47B,300,30,WN-B,249.47,kg,249.47,weld neck,metric catalogue p.100
+wb-metric,B16.47B,300,30,BL-B,566.53,kg,566.53,blind,metric catalogue p.100
+wb-metric,B16.47B,300,36,WN-B,381.02,kg,381.02,weld neck,metric catalogue p.100
+wb-metric,B16.47B,300,36,BL-B,871.35,kg,871.35,blind,metric catalogue p.100
+wb-metric,B16.47B,300,42,WN-B,514.82,kg,514.82,weld neck,metric catalogue p.100
+wb-metric,B16.47B,300,42,BL-B,1304.52,kg,1304.52,blind,metric catalogue p.100
+wb-metric,B16.47B,300,48,WN-B,714.4,kg,714.40,weld neck,metric catalogue p.100
+wb-metric,B16.47B,300,48,BL-B,1897.37,kg,1897.37,blind,metric catalogue p.100
+wb-metric,B16.5,600,1/2,SO,0.41,kg,0.41,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,1/2,TH,0.41,kg,0.41,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,1/2,WN,0.62,kg,0.62,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,1/2,BL,0.62,kg,0.62,blind,metric catalogue p.101
+wb-metric,B16.5,600,1/2,LJ,0.41,kg,0.41,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,3/4,SO,0.62,kg,0.62,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,3/4,TH,0.62,kg,0.62,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,3/4,WN,0.82,kg,0.82,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,3/4,BL,0.82,kg,0.82,blind,metric catalogue p.101
+wb-metric,B16.5,600,3/4,LJ,0.62,kg,0.62,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,1,SO,0.82,kg,0.82,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,1,TH,0.82,kg,0.82,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,1,WN,0.82,kg,0.82,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,1,BL,0.82,kg,0.82,blind,metric catalogue p.101
+wb-metric,B16.5,600,1,LJ,0.82,kg,0.82,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,1-1/4,SO,1.03,kg,1.03,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,1-1/4,TH,1.03,kg,1.03,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,1-1/4,WN,1.23,kg,1.23,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,1-1/4,BL,1.23,kg,1.23,blind,metric catalogue p.101
+wb-metric,B16.5,600,1-1/4,LJ,1.03,kg,1.03,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,1-1/2,SO,1.44,kg,1.44,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,1-1/2,TH,1.44,kg,1.44,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,1-1/2,WN,1.65,kg,1.65,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,1-1/2,BL,1.65,kg,1.65,blind,metric catalogue p.101
+wb-metric,B16.5,600,1-1/2,LJ,1.44,kg,1.44,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,2,SO,1.85,kg,1.85,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,2,TH,1.85,kg,1.85,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,2,WN,2.47,kg,2.47,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,2,BL,2.06,kg,2.06,blind,metric catalogue p.101
+wb-metric,B16.5,600,2,LJ,1.85,kg,1.85,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,2-1/2,SO,2.68,kg,2.68,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,2-1/2,TH,2.68,kg,2.68,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,2-1/2,WN,3.7,kg,3.70,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,2-1/2,BL,3.08,kg,3.08,blind,metric catalogue p.101
+wb-metric,B16.5,600,2-1/2,LJ,2.47,kg,2.47,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,3,SO,3.29,kg,3.29,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,3,TH,3.29,kg,3.29,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,3,WN,4.73,kg,4.73,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,3,BL,4.11,kg,4.11,blind,metric catalogue p.101
+wb-metric,B16.5,600,3,LJ,3.08,kg,3.08,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,3-1/2,SO,4.32,kg,4.32,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,3-1/2,TH,4.32,kg,4.32,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,3-1/2,WN,5.35,kg,5.35,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,3-1/2,BL,5.96,kg,5.96,blind,metric catalogue p.101
+wb-metric,B16.5,600,3-1/2,LJ,4.11,kg,4.11,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,4,SO,7.61,kg,7.61,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,4,TH,7.61,kg,7.61,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,4,WN,8.64,kg,8.64,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,4,BL,8.44,kg,8.44,blind,metric catalogue p.101
+wb-metric,B16.5,600,4,LJ,7.41,kg,7.41,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,5,SO,12.96,kg,12.96,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,5,TH,12.96,kg,12.96,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,5,WN,13.99,kg,13.99,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,5,BL,13.99,kg,13.99,blind,metric catalogue p.101
+wb-metric,B16.5,600,5,LJ,12.96,kg,12.96,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,6,SO,16.46,kg,16.46,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,6,TH,16.46,kg,16.46,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,6,WN,16.66,kg,16.66,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,6,BL,17.69,kg,17.69,blind,metric catalogue p.101
+wb-metric,B16.5,600,6,LJ,16.05,kg,16.05,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,8,SO,23.66,kg,23.66,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,8,TH,23.66,kg,23.66,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,8,WN,24.69,kg,24.69,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,8,BL,28.8,kg,28.80,blind,metric catalogue p.101
+wb-metric,B16.5,600,8,LJ,23.04,kg,23.04,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,10,SO,36.42,kg,36.42,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,10,TH,36.42,kg,36.42,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,10,WN,39.09,kg,39.09,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,10,BL,47.53,kg,47.53,blind,metric catalogue p.101
+wb-metric,B16.5,600,10,LJ,40.12,kg,40.12,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,12,SO,44.23,kg,44.23,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,12,TH,44.23,kg,44.23,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,12,WN,46.5,kg,46.50,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,12,BL,60.69,kg,60.69,blind,metric catalogue p.101
+wb-metric,B16.5,600,12,LJ,49.38,kg,49.38,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,14,SO,53.29,kg,53.29,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,14,TH,53.29,kg,53.29,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,14,WN,71.4,kg,71.40,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,14,BL,77.77,kg,77.77,blind,metric catalogue p.101
+wb-metric,B16.5,600,14,LJ,59.67,kg,59.67,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,16,SO,75.3,kg,75.30,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,16,TH,75.3,kg,75.30,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,16,WN,98.96,kg,98.96,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,16,BL,108.43,kg,108.43,blind,metric catalogue p.101
+wb-metric,B16.5,600,16,LJ,82.3,kg,82.30,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,18,SO,97.93,kg,97.93,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,18,TH,97.93,kg,97.93,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,18,WN,114.19,kg,114.19,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,18,BL,136.82,kg,136.82,blind,metric catalogue p.101
+wb-metric,B16.5,600,18,LJ,96.49,kg,96.49,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,20,SO,125.92,kg,125.92,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,20,TH,125.92,kg,125.92,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,20,WN,141.96,kg,141.96,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,20,BL,175.91,kg,175.91,blind,metric catalogue p.101
+wb-metric,B16.5,600,20,LJ,124.27,kg,124.27,lap joint,metric catalogue p.101
+wb-metric,B16.5,600,24,SO,180.23,kg,180.23,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,24,TH,180.23,kg,180.23,threaded & slip-on,metric catalogue p.101
+wb-metric,B16.5,600,24,WN,201.01,kg,201.01,weld neck,metric catalogue p.101
+wb-metric,B16.5,600,24,BL,257.18,kg,257.18,blind,metric catalogue p.101
+wb-metric,B16.5,600,24,LJ,178.17,kg,178.17,lap joint,metric catalogue p.101
+wb-metric,B16.47A,600,30,WN,548.84,kg,548.84,weld neck,metric catalogue p.101
+wb-metric,B16.47A,600,30,BL,1099.05,kg,1099.05,blind,metric catalogue p.101
+wb-metric,B16.47A,600,36,WN,773.37,kg,773.37,weld neck,metric catalogue p.101
+wb-metric,B16.47A,600,36,BL,1724.55,kg,1724.55,blind,metric catalogue p.101
+wb-metric,B16.47A,600,42,WN,920.79,kg,920.79,weld neck,metric catalogue p.101
+wb-metric,B16.47A,600,42,BL,2079.71,kg,2079.71,blind,metric catalogue p.101
+wb-metric,B16.47A,600,48,WN,1295,kg,1295.00,weld neck,metric catalogue p.101
+wb-metric,B16.47A,600,48,BL,3055.84,kg,3055.84,blind,metric catalogue p.101
+wb-metric,B16.47B,600,30,WN-B,367.41,kg,367.41,weld neck,metric catalogue p.101
+wb-metric,B16.47B,600,30,BL-B,817.37,kg,817.37,blind,metric catalogue p.101
+wb-metric,B16.47B,600,36,WN-B,607.81,kg,607.81,weld neck,metric catalogue p.101
+wb-metric,B16.47B,600,36,BL-B,1366.67,kg,1366.67,blind,metric catalogue p.101
+wb-metric,B16.5,900,1/2,SO,2.72,kg,2.72,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,1/2,TH,2.72,kg,2.72,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,1/2,WN,3.18,kg,3.18,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,1/2,BL,1.81,kg,1.81,blind,metric catalogue p.102
+wb-metric,B16.5,900,1/2,LJ,2.72,kg,2.72,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,3/4,SO,2.72,kg,2.72,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,3/4,TH,2.72,kg,2.72,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,3/4,WN,3.18,kg,3.18,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,3/4,BL,2.72,kg,2.72,blind,metric catalogue p.102
+wb-metric,B16.5,900,3/4,LJ,2.72,kg,2.72,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,1,SO,3.4,kg,3.40,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,1,TH,3.4,kg,3.40,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,1,WN,3.86,kg,3.86,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,1,BL,4.08,kg,4.08,blind,metric catalogue p.102
+wb-metric,B16.5,900,1,LJ,3.4,kg,3.40,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,1-1/4,SO,4.54,kg,4.54,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,1-1/4,TH,4.54,kg,4.54,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,1-1/4,WN,4.54,kg,4.54,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,1-1/4,BL,4.54,kg,4.54,blind,metric catalogue p.102
+wb-metric,B16.5,900,1-1/4,LJ,4.54,kg,4.54,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,1-1/2,SO,6.35,kg,6.35,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,1-1/2,TH,6.35,kg,6.35,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,1-1/2,WN,6.35,kg,6.35,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,1-1/2,BL,6.35,kg,6.35,blind,metric catalogue p.102
+wb-metric,B16.5,900,1-1/2,LJ,6.35,kg,6.35,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,2,SO,9.98,kg,9.98,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,2,TH,9.98,kg,9.98,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,2,WN,10.89,kg,10.89,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,2,BL,11.34,kg,11.34,blind,metric catalogue p.102
+wb-metric,B16.5,900,2,LJ,9.53,kg,9.53,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,2-1/2,SO,14.06,kg,14.06,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,2-1/2,TH,14.06,kg,14.06,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,2-1/2,WN,14.06,kg,14.06,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,2-1/2,BL,14.51,kg,14.51,blind,metric catalogue p.102
+wb-metric,B16.5,900,2-1/2,LJ,11.34,kg,11.34,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,3,SO,16.33,kg,16.33,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,3,TH,16.33,kg,16.33,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,3,WN,16.33,kg,16.33,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,3,BL,15.88,kg,15.88,blind,metric catalogue p.102
+wb-metric,B16.5,900,3,LJ,13.15,kg,13.15,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,4,SO,24.04,kg,24.04,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,4,TH,24.04,kg,24.04,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,4,WN,24.04,kg,24.04,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,4,BL,24.49,kg,24.49,blind,metric catalogue p.102
+wb-metric,B16.5,900,4,LJ,23.13,kg,23.13,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,5,SO,37.65,kg,37.65,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,5,TH,37.65,kg,37.65,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,5,WN,39.01,kg,39.01,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,5,BL,39.46,kg,39.46,blind,metric catalogue p.102
+wb-metric,B16.5,900,5,LJ,36.74,kg,36.74,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,6,SO,49.89,kg,49.89,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,6,TH,49.89,kg,49.89,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,6,WN,49.89,kg,49.89,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,6,BL,52.16,kg,52.16,blind,metric catalogue p.102
+wb-metric,B16.5,900,6,LJ,47.63,kg,47.63,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,8,SO,78.02,kg,78.02,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,8,TH,78.02,kg,78.02,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,8,WN,84.82,kg,84.82,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,8,BL,90.72,kg,90.72,blind,metric catalogue p.102
+wb-metric,B16.5,900,8,LJ,86.18,kg,86.18,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,10,SO,111.13,kg,111.13,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,10,TH,111.13,kg,111.13,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,10,WN,121.56,kg,121.56,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,10,BL,131.54,kg,131.54,blind,metric catalogue p.102
+wb-metric,B16.5,900,10,LJ,125.64,kg,125.64,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,12,SO,147.87,kg,147.87,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,12,TH,147.87,kg,147.87,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,12,WN,168.74,kg,168.74,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,12,BL,188.24,kg,188.24,blind,metric catalogue p.102
+wb-metric,B16.5,900,12,LJ,168.28,kg,168.28,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,14,SO,181.44,kg,181.44,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,14,TH,181.44,kg,181.44,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,14,WN,254.92,kg,254.92,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,14,BL,235.87,kg,235.87,blind,metric catalogue p.102
+wb-metric,B16.5,900,14,LJ,188.24,kg,188.24,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,16,SO,208.2,kg,208.20,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,16,TH,208.2,kg,208.20,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,16,WN,310.71,kg,310.71,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,16,BL,280.77,kg,280.77,blind,metric catalogue p.102
+wb-metric,B16.5,900,16,LJ,221.35,kg,221.35,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,18,SO,293.47,kg,293.47,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,18,TH,293.47,kg,293.47,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,18,WN,419.12,kg,419.12,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,18,BL,399.16,kg,399.16,blind,metric catalogue p.102
+wb-metric,B16.5,900,18,LJ,303.91,kg,303.91,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,20,SO,359.24,kg,359.24,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,20,TH,359.24,kg,359.24,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,20,WN,527.98,kg,527.98,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,20,BL,502.12,kg,502.12,blind,metric catalogue p.102
+wb-metric,B16.5,900,20,LJ,393.72,kg,393.72,lap joint,metric catalogue p.102
+wb-metric,B16.5,900,24,SO,671.31,kg,671.31,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,24,TH,671.31,kg,671.31,threaded & slip-on,metric catalogue p.102
+wb-metric,B16.5,900,24,WN,955.71,kg,955.71,weld neck,metric catalogue p.102
+wb-metric,B16.5,900,24,BL,952.09,kg,952.09,blind,metric catalogue p.102
+wb-metric,B16.5,900,24,LJ,752.51,kg,752.51,lap joint,metric catalogue p.102
+wb-metric,B16.47A,900,30,WN,961.61,kg,961.61,weld neck,metric catalogue p.102
+wb-metric,B16.47A,900,30,BL,1704.59,kg,1704.59,blind,metric catalogue p.102
+wb-metric,B16.47A,900,42,WN,1796.22,kg,1796.22,weld neck,metric catalogue p.102
+wb-metric,B16.47A,900,42,BL,3481.3,kg,3481.30,blind,metric catalogue p.102
+wb-metric,B16.47A,900,48,WN,2258.88,kg,2258.88,weld neck,metric catalogue p.102
+wb-metric,B16.47A,900,48,BL,5170.02,kg,5170.02,blind,metric catalogue p.102
+wb-metric,B16.47B,900,30,WN-B,825.53,kg,825.53,weld neck,metric catalogue p.102
+wb-metric,B16.47B,900,30,BL-B,1512.27,kg,1512.27,blind,metric catalogue p.102
+wb-metric,B16.47B,900,36,WN-B,1143.05,kg,1143.05,weld neck,metric catalogue p.102
+wb-metric,B16.47B,900,36,BL-B,2251.17,kg,2251.17,blind,metric catalogue p.102
+wb-metric,B16.5,1500,1/2,SO,2.72,kg,2.72,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,1/2,TH,2.72,kg,2.72,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,1/2,WN,3.18,kg,3.18,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,1/2,BL,1.81,kg,1.81,blind,metric catalogue p.103
+wb-metric,B16.5,1500,1/2,LJ,2.72,kg,2.72,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,3/4,SO,2.72,kg,2.72,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,3/4,TH,2.72,kg,2.72,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,3/4,WN,3.18,kg,3.18,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,3/4,BL,2.72,kg,2.72,blind,metric catalogue p.103
+wb-metric,B16.5,1500,3/4,LJ,2.72,kg,2.72,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,1,SO,3.63,kg,3.63,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,1,TH,3.63,kg,3.63,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,1,WN,4.08,kg,4.08,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,1,BL,4.08,kg,4.08,blind,metric catalogue p.103
+wb-metric,B16.5,1500,1,LJ,3.63,kg,3.63,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/4,SO,4.54,kg,4.54,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/4,TH,4.54,kg,4.54,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/4,WN,4.54,kg,4.54,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/4,BL,4.54,kg,4.54,blind,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/4,LJ,4.54,kg,4.54,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/2,SO,6.35,kg,6.35,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/2,TH,6.35,kg,6.35,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/2,WN,6.35,kg,6.35,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/2,BL,6.35,kg,6.35,blind,metric catalogue p.103
+wb-metric,B16.5,1500,1-1/2,LJ,6.35,kg,6.35,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,2,SO,11.34,kg,11.34,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,2,TH,11.34,kg,11.34,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,2,WN,11.34,kg,11.34,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,2,BL,11.34,kg,11.34,blind,metric catalogue p.103
+wb-metric,B16.5,1500,2,LJ,11.34,kg,11.34,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,2-1/2,SO,16.33,kg,16.33,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,2-1/2,TH,16.33,kg,16.33,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,2-1/2,WN,16.33,kg,16.33,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,2-1/2,BL,15.88,kg,15.88,blind,metric catalogue p.103
+wb-metric,B16.5,1500,2-1/2,LJ,15.88,kg,15.88,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,3,SO,21.77,kg,21.77,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,3,TH,21.77,kg,21.77,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,3,WN,21.77,kg,21.77,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,3,BL,21.77,kg,21.77,blind,metric catalogue p.103
+wb-metric,B16.5,1500,3,LJ,21.32,kg,21.32,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,4,SO,33.11,kg,33.11,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,4,TH,33.11,kg,33.11,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,4,WN,33.11,kg,33.11,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,4,BL,33.11,kg,33.11,blind,metric catalogue p.103
+wb-metric,B16.5,1500,4,LJ,34.02,kg,34.02,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,5,SO,59.87,kg,59.87,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,5,TH,59.87,kg,59.87,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,5,WN,59.87,kg,59.87,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,5,BL,63.5,kg,63.50,blind,metric catalogue p.103
+wb-metric,B16.5,1500,5,LJ,63.5,kg,63.50,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,6,SO,74.84,kg,74.84,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,6,TH,74.84,kg,74.84,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,6,WN,74.84,kg,74.84,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,6,BL,72.57,kg,72.57,blind,metric catalogue p.103
+wb-metric,B16.5,1500,6,LJ,77.11,kg,77.11,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,8,SO,117.93,kg,117.93,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,8,TH,117.93,kg,117.93,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,8,WN,124.74,kg,124.74,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,8,BL,136.98,kg,136.98,blind,metric catalogue p.103
+wb-metric,B16.5,1500,8,LJ,129.73,kg,129.73,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,10,SO,197.77,kg,197.77,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,10,TH,197.77,kg,197.77,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,10,WN,206.38,kg,206.38,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,10,BL,231.33,kg,231.33,blind,metric catalogue p.103
+wb-metric,B16.5,1500,10,LJ,219.99,kg,219.99,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,12,SO,302.54,kg,302.54,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,12,TH,302.54,kg,302.54,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,12,WN,312.98,kg,312.98,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,12,BL,351.53,kg,351.53,blind,metric catalogue p.103
+wb-metric,B16.5,1500,12,LJ,339.74,kg,339.74,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,14,SO,426.37,kg,426.37,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,14,TH,426.37,kg,426.37,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,14,WN,426.37,kg,426.37,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,14,BL,442.25,kg,442.25,blind,metric catalogue p.103
+wb-metric,B16.5,1500,14,LJ,403.7,kg,403.70,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,16,SO,566.99,kg,566.99,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,16,TH,566.99,kg,566.99,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,16,WN,566.99,kg,566.99,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,16,BL,589.67,kg,589.67,blind,metric catalogue p.103
+wb-metric,B16.5,1500,16,LJ,566.99,kg,566.99,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,18,SO,737.08,kg,737.08,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,18,TH,737.08,kg,737.08,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,18,WN,737.08,kg,737.08,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,18,BL,793.78,kg,793.78,blind,metric catalogue p.103
+wb-metric,B16.5,1500,18,LJ,669.05,kg,669.05,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,20,SO,929.86,kg,929.86,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,20,TH,929.86,kg,929.86,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,20,WN,929.86,kg,929.86,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,20,BL,1009.24,kg,1009.24,blind,metric catalogue p.103
+wb-metric,B16.5,1500,20,LJ,805.12,kg,805.12,lap joint,metric catalogue p.103
+wb-metric,B16.5,1500,24,SO,1281.39,kg,1281.39,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,24,TH,1281.39,kg,1281.39,threaded & slip-on,metric catalogue p.103
+wb-metric,B16.5,1500,24,WN,1508.19,kg,1508.19,weld neck,metric catalogue p.103
+wb-metric,B16.5,1500,24,BL,1644.26,kg,1644.26,blind,metric catalogue p.103
+wb-metric,B16.5,1500,24,LJ,1281.39,kg,1281.39,lap joint,metric catalogue p.103
+wb-metric,B16.5,2500,1/2,TH,3.18,kg,3.18,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,1/2,WN,3.63,kg,3.63,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,1/2,BL,3.18,kg,3.18,blind,metric catalogue p.104
+wb-metric,B16.5,2500,1/2,LJ,3.18,kg,3.18,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,3/4,TH,4.08,kg,4.08,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,3/4,WN,4.08,kg,4.08,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,3/4,BL,4.54,kg,4.54,blind,metric catalogue p.104
+wb-metric,B16.5,2500,3/4,LJ,3.63,kg,3.63,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,1,TH,5.44,kg,5.44,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,1,WN,5.9,kg,5.90,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,1,BL,5.44,kg,5.44,blind,metric catalogue p.104
+wb-metric,B16.5,2500,1,LJ,5.44,kg,5.44,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,1-1/4,TH,8.16,kg,8.16,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,1-1/4,WN,9.07,kg,9.07,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,1-1/4,BL,8.16,kg,8.16,blind,metric catalogue p.104
+wb-metric,B16.5,2500,1-1/4,LJ,7.71,kg,7.71,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,1-1/2,TH,11.34,kg,11.34,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,1-1/2,WN,12.7,kg,12.70,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,1-1/2,BL,11.34,kg,11.34,blind,metric catalogue p.104
+wb-metric,B16.5,2500,1-1/2,LJ,10.89,kg,10.89,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,2,TH,17.24,kg,17.24,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,2,WN,19.05,kg,19.05,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,2,BL,17.69,kg,17.69,blind,metric catalogue p.104
+wb-metric,B16.5,2500,2,LJ,16.78,kg,16.78,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,2-1/2,TH,24.95,kg,24.95,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,2-1/2,WN,23.59,kg,23.59,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,2-1/2,BL,25.4,kg,25.40,blind,metric catalogue p.104
+wb-metric,B16.5,2500,2-1/2,LJ,24.04,kg,24.04,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,3,TH,37.65,kg,37.65,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,3,WN,42.64,kg,42.64,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,3,BL,39.01,kg,39.01,blind,metric catalogue p.104
+wb-metric,B16.5,2500,3,LJ,36.29,kg,36.29,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,4,TH,57.61,kg,57.61,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,4,WN,66.22,kg,66.22,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,4,BL,60.33,kg,60.33,blind,metric catalogue p.104
+wb-metric,B16.5,2500,4,LJ,55.34,kg,55.34,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,5,TH,95.25,kg,95.25,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,5,WN,110.68,kg,110.68,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,5,BL,101.15,kg,101.15,blind,metric catalogue p.104
+wb-metric,B16.5,2500,5,LJ,92.53,kg,92.53,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,6,TH,146.51,kg,146.51,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,6,WN,171.46,kg,171.46,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,6,BL,156.49,kg,156.49,blind,metric catalogue p.104
+wb-metric,B16.5,2500,6,LJ,142.43,kg,142.43,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,8,TH,219.99,kg,219.99,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,8,WN,261.27,kg,261.27,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,8,BL,241.76,kg,241.76,blind,metric catalogue p.104
+wb-metric,B16.5,2500,8,LJ,213.64,kg,213.64,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,10,TH,419.57,kg,419.57,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,10,WN,484.43,kg,484.43,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,10,BL,464.93,kg,464.93,blind,metric catalogue p.104
+wb-metric,B16.5,2500,10,LJ,406.87,kg,406.87,lap joint,metric catalogue p.104
+wb-metric,B16.5,2500,12,TH,589.67,kg,589.67,threaded & slip-on,metric catalogue p.104
+wb-metric,B16.5,2500,12,WN,729.37,kg,729.37,weld neck,metric catalogue p.104
+wb-metric,B16.5,2500,12,BL,664.06,kg,664.06,blind,metric catalogue p.104
+wb-metric,B16.5,2500,12,LJ,572.43,kg,572.43,lap joint,metric catalogue p.104

@@ -1,0 +1,276 @@
+kind,source,subject,family,form,value,lo,hi,text,where
+family,tonnage-prd,Aluminium,,,2700,,,2700,§14 row 10 value 0
+family,tonnage-prd,Carbon steel,,,7850,,,7850,§14 row 00 value 0
+family,tonnage-prd,Cast iron / castings,,,7850,,,7850 / 7200,§14 row 11 value 0
+family,tonnage-prd,Cast iron / castings,,,7200,,,7850 / 7200,§14 row 11 value 1
+family,tonnage-prd,Copper alloys,,,,8500,8900,8500–8900,§14 row 09
+family,tonnage-prd,Duplex / super-duplex,,,7800,,,7800,§14 row 06 value 0
+family,tonnage-prd,LTCS,,,7850,,,7850,§14 row 01 value 0
+family,tonnage-prd,Low-alloy Cr-Mo,,,7850,,,7850,§14 row 02 value 0
+family,tonnage-prd,Nickel alloys,,,,8100,8900,8100–8900 per spec,§14 row 07
+family,tonnage-prd,Stainless 304 type,,,8000,,,8000,§14 row 03 value 0
+family,tonnage-prd,Stainless 316 type,,,8000,,,8000,§14 row 04 value 0
+family,tonnage-prd,Stainless 321/347,,,8000,,,8000,§14 row 05 value 0
+family,tonnage-prd,Titanium,,,4510,,,4510,§14 row 08 value 0
+spec,tonnage-prd,90/10 Cu-Ni,Copper alloys,tube,,,,90/10 Cu-Ni,§14 item 050
+spec,tonnage-prd,Admiralty brass,Copper alloys,,,,,Admiralty brass,§14 item 049
+spec,tonnage-prd,Cast iron,Cast iron / castings,,,,,cast iron,§14 item 054
+spec,tonnage-prd,Hastelloy C-276,Nickel alloys,,,,,Hastelloy C-276,§14 item 046
+spec,tonnage-prd,IS 2062,Carbon steel,plate,,,,IS 2062,§14 item 007
+spec,tonnage-prd,IS 2062,Carbon steel,section,,,,IS 2062,§14 item 007
+spec,tonnage-prd,Incoloy 800,Nickel alloys,,,,,Incoloy 800/825,§14 item 044
+spec,tonnage-prd,Incoloy 825,Nickel alloys,,,,,Incoloy 800/825,§14 item 045
+spec,tonnage-prd,Inconel 600,Nickel alloys,,,,,Inconel 600/625,§14 item 042
+spec,tonnage-prd,Inconel 625,Nickel alloys,,,,,Inconel 600/625,§14 item 043
+spec,tonnage-prd,Monel 400,Nickel alloys,,,,,Monel 400,§14 item 041
+spec,tonnage-prd,SA-105,Carbon steel,forging,,,,SA-105,§14 item 001
+spec,tonnage-prd,SA-106 Gr.B,Carbon steel,pipe,,,,SA-106 Gr.B,§14 item 002
+spec,tonnage-prd,SA-179,Carbon steel,tube,,,,SA-179,§14 item 003
+spec,tonnage-prd,SA-182 F11,Low-alloy Cr-Mo,,,,,SA-182 F11/F22,§14 item 015
+spec,tonnage-prd,SA-182 F22,Low-alloy Cr-Mo,,,,,SA-182 F11/F22,§14 item 016
+spec,tonnage-prd,SA-182 F304L,Stainless 304 type,,,,,SA-182 F304L,§14 item 023
+spec,tonnage-prd,SA-182 F316L,Stainless 316 type,,,,,SA-182 F316L,§14 item 028
+spec,tonnage-prd,SA-182 F51,Duplex / super-duplex,,,,,SA-182 F51/F53,§14 item 037
+spec,tonnage-prd,SA-182 F53,Duplex / super-duplex,,,,,SA-182 F51/F53,§14 item 038
+spec,tonnage-prd,SA-193 B16,Low-alloy Cr-Mo,,,,,SA-193 B16,§14 item 021
+spec,tonnage-prd,SA-193 B7,Carbon steel,bolting,,,,SA-193 B7,§14 item 004
+spec,tonnage-prd,SA-193 B8,Stainless 304 type,,,,,SA-193 B8,§14 item 026
+spec,tonnage-prd,SA-193 B8M,Stainless 316 type,,,,,SA-193 B8M,§14 item 031
+spec,tonnage-prd,SA-194 2H,Carbon steel,bolting,,,,SA-194 2H,§14 item 005
+spec,tonnage-prd,SA-213 T11,Low-alloy Cr-Mo,,,,,SA-213 T11/T22,§14 item 019
+spec,tonnage-prd,SA-213 T22,Low-alloy Cr-Mo,,,,,SA-213 T11/T22,§14 item 020
+spec,tonnage-prd,SA-213 TP304L,Stainless 304 type,,,,,SA-213 TP304L,§14 item 025
+spec,tonnage-prd,SA-213 TP316L,Stainless 316 type,,,,,SA-213 TP316L,§14 item 030
+spec,tonnage-prd,SA-216 WCB,Cast iron / castings,,,,,SA-216 WCB,§14 item 053
+spec,tonnage-prd,SA-234 WPB,Carbon steel,fitting,,,,SA-234 WPB,§14 item 006
+spec,tonnage-prd,SA-240 304/304L,Stainless 304 type,,,,,SA-240 304/304L,§14 item 022
+spec,tonnage-prd,SA-240 316/316L,Stainless 316 type,,,,,SA-240 316/316L,§14 item 027
+spec,tonnage-prd,SA-240 321,Stainless 321/347,,,,,SA-240 321/347,§14 item 032
+spec,tonnage-prd,SA-240 347,Stainless 321/347,,,,,SA-240 321/347,§14 item 033
+spec,tonnage-prd,SA-240 S31803,Duplex / super-duplex,,,,,SA-240 S31803/S32205,§14 item 034
+spec,tonnage-prd,SA-240 S32205,Duplex / super-duplex,,,,,SA-240 S31803/S32205,§14 item 035
+spec,tonnage-prd,SA-240 S32750,Duplex / super-duplex,,,,,S32750,§14 item 036
+spec,tonnage-prd,SA-312 TP304L,Stainless 304 type,,,,,SA-312 TP304L,§14 item 024
+spec,tonnage-prd,SA-312 TP316L,Stainless 316 type,,,,,SA-312 TP316L,§14 item 029
+spec,tonnage-prd,SA-320 L7,LTCS,,,,,SA-320 L7,§14 item 012
+spec,tonnage-prd,SA-333 Gr.6,LTCS,,,,,SA-333 Gr.6,§14 item 010
+spec,tonnage-prd,SA-334 Gr.6,LTCS,,,,,SA-334 Gr.6,§14 item 011
+spec,tonnage-prd,SA-335 P11,Low-alloy Cr-Mo,,,,,SA-335 P11/P22,§14 item 017
+spec,tonnage-prd,SA-335 P22,Low-alloy Cr-Mo,,,,,SA-335 P11/P22,§14 item 018
+spec,tonnage-prd,SA-350 LF2,LTCS,,,,,SA-350 LF2,§14 item 009
+spec,tonnage-prd,SA-387 Gr.11,Low-alloy Cr-Mo,plate,,,,SA-387 Gr.11/22,§14 item 013
+spec,tonnage-prd,SA-387 Gr.22,Low-alloy Cr-Mo,plate,,,,SA-387 Gr.11/22,§14 item 014
+spec,tonnage-prd,SA-516 Gr.70,Carbon steel,plate,,,,SA-516 Gr.70,§14 item 000
+spec,tonnage-prd,SA-516 Gr.70N,LTCS,,,,,SA-516 Gr.70N,§14 item 008
+spec,tonnage-prd,SA-789,Duplex / super-duplex,tube,,,,SA-789,§14 item 040
+spec,tonnage-prd,SA-790,Duplex / super-duplex,pipe,,,,SA-790,§14 item 039
+spec,tonnage-prd,SB-209 5083,Aluminium,,,,,SB-209 5083/6061,§14 item 051
+spec,tonnage-prd,SB-209 6061,Aluminium,,,,,SB-209 5083/6061,§14 item 052
+spec,tonnage-prd,SB-265 Gr.2,Titanium,plate,,,,SB-265 Gr.2,§14 item 047
+spec,tonnage-prd,SB-338,Titanium,tube,,,,SB-338,§14 item 048
+note,tonnage-prd,,,,,,,Stainless 321/347: 'SA-240 321/347 and matching forging/pipe/tube': 'and matching forging/pipe/tube' names no spec; left out,§14
+note,tonnage-prd,,,,,,,Nickel alloys: 'Hastelloy C-276 (SB specs by form)': parenthesis '(SB specs by form)' is not a form list; ignored,§14
+title,astm,A105,,,,,,Standard Specification for Carbon Steel Forgings for Piping Applications,store.astm.org/a0105_a0105m-26.html
+title,astm,A106,,,,,,Standard Specification for Seamless Carbon Steel Pipe for High-Temperature Service,store.astm.org/a0106_a0106m-26.html
+title,astm,A179,,,,,,Standard Specification for Seamless Cold-Drawn Low-Carbon Steel Heat-Exchanger and Condenser Tubes,store.astm.org/a0179_a0179m-24.html
+title,astm,A182,,,,,,"Standard Specification for Forged or Rolled Alloy and Stainless Steel Pipe Flanges, Forged Fittings, and Valves and Parts for High-Temperature Service",store.astm.org/a0182_a0182m-26b.html
+title,astm,A193,,,,,,Standard Specification for Alloy-Steel and Stainless Steel Bolting for High Temperature or High Pressure Service and Other Special Purpose Applications,store.astm.org/a0193_a0193m-26.html
+title,astm,A194,,,,,,"Standard Specification for Carbon Steel, Alloy Steel, and Stainless Steel Nuts for Bolts for High Pressure or High Temperature Service, or Both",store.astm.org/a0194_a0194m-26.html
+title,astm,A213,,,,,,"Standard Specification for Seamless Ferritic and Austenitic Alloy-Steel Boiler, Superheater, and Heat-Exchanger Tubes",store.astm.org/a0213_a0213m-25.html
+title,astm,A216,,,,,,"Standard Specification for Steel Castings, Carbon, Suitable for Fusion Welding, for High-Temperature Service",store.astm.org/a0216_a0216m-26.html
+title,astm,A234,,,,,,Standard Specification for Piping Fittings of Wrought Carbon Steel and Alloy Steel for Moderate and High Temperature Service,store.astm.org/a0234_a0234m-26.html
+title,astm,A240,,,,,,"Standard Specification for Chromium and Chromium-Nickel Stainless Steel Plate, Sheet, and Strip for Pressure Vessels and for General Applications",store.astm.org/a0240_a0240m-26.html
+title,astm,A312,,,,,,"Standard Specification for Seamless, Welded, and Heavily Cold Worked Austenitic Stainless Steel Pipes",store.astm.org/a0312_a0312m-25.html
+title,astm,A320,,,,,,Standard Specification for Alloy-Steel and Stainless Steel Bolting for Low-Temperature Service,store.astm.org/a0320_a0320m-26.html
+title,astm,A333,,,,,,Standard Specification for Seamless and Welded Steel Pipe for Low-Temperature Service and Other Applications with Required Notch Toughness,store.astm.org/a0333_a0333m-24.html
+title,astm,A334,,,,,,Standard Specification for Seamless and Welded Carbon and Alloy-Steel Tubes for Low-Temperature Service,store.astm.org/a0334_a0334m-26.html
+title,astm,A335,,,,,,Standard Specification for Seamless Ferritic Alloy-Steel Pipe for High-Temperature Service,store.astm.org/a0335_a0335m-26.html
+title,astm,A350,,,,,,"Standard Specification for Carbon and Low-Alloy Steel Forgings, Requiring Notch Toughness Testing for Piping Components",store.astm.org/a0350_a0350m-26a.html
+title,astm,A387,,,,,,"Standard Specification for Pressure Vessel Plates, Alloy Steel, Chromium-Molybdenum",store.astm.org/a0387_a0387m-25.html
+title,astm,A516,,,,,,"Standard Specification for Pressure Vessel Plates, Carbon Steel, for Moderate- and Lower-Temperature Service",store.astm.org/a0516_a0516m-25.html
+title,astm,A789,,,,,,Standard Specification for Seamless and Welded Ferritic/Austenitic Stainless Steel Tubing for General Service,store.astm.org/a0789_a0789m-26.html
+title,astm,A790,,,,,,Standard Specification for Seamless and Welded Ferritic/Austenitic Stainless Steel Pipe,store.astm.org/a0790_a0790m-26.html
+title,astm,B209,,,,,,Standard Specification for Aluminum and Aluminum-Alloy Sheet and Plate,store.astm.org/b0209_b0209m-21a.html
+title,astm,B265,,,,,,"Standard Specification for Titanium and Titanium Alloy Strip, Sheet, and Plate",store.astm.org/b0265-25.html
+title,astm,B338,,,,,,Standard Specification for Seamless and Welded Titanium and Titanium Alloy Tubes for Condensers and Heat Exchangers,store.astm.org/b0338-17r26.html
+density,copper-org,90/10 Cu-Ni C70600,,,8940,,,SG 8.94,physical properties
+density,copper-org,Admiralty brass C44300,,,8530,,,SG 8.53,physical properties
+density,engineeringtoolbox,Actinium,,,10070,,,10070,density table
+density,engineeringtoolbox,Admiralty Brass,,,8525,,,8525,density table
+density,engineeringtoolbox,Aluminum,,,2712,,,2712,density table
+density,engineeringtoolbox,Aluminum - melted,,,,2560,2640,2560 - 2640,density table
+density,engineeringtoolbox,Aluminum alloy - 1100,,,2720,,,2720,density table
+density,engineeringtoolbox,Aluminum alloy - 6061,,,2720,,,2720,density table
+density,engineeringtoolbox,Aluminum alloy - 7050,,,2800,,,2800,density table
+density,engineeringtoolbox,Aluminum alloy - 7178,,,2830,,,2830,density table
+density,engineeringtoolbox,"Aluminum alloy 2014, annealed",,,2800,,,2800,density table
+density,engineeringtoolbox,Aluminum alloy 2024-T6,,,2770,,,2770,density table
+density,engineeringtoolbox,"Aluminum alloy 3003, rolled",,,2730,,,2730,density table
+density,engineeringtoolbox,Aluminum alloy 360,,,2640,,,2640,density table
+density,engineeringtoolbox,Antimonial lead (hard lead),,,10900,,,10900,density table
+density,engineeringtoolbox,Antimony,,,6690,,,6690,density table
+density,engineeringtoolbox,Babbitt,,,7272,,,7272,density table
+density,engineeringtoolbox,Barium,,,3594,,,3594,density table
+density,engineeringtoolbox,Beryllium,,,1840,,,1840,density table
+density,engineeringtoolbox,Beryllium copper,,,,8100,8250,8100 - 8250,density table
+density,engineeringtoolbox,Bismuth,,,9750,,,9750,density table
+density,engineeringtoolbox,Brass - casting,,,,8400,8700,8400 - 8700,density table
+density,engineeringtoolbox,Brass - rolled and drawn,,,,8430,8730,8430 - 8730,density table
+density,engineeringtoolbox,Brass 60/40,,,8520,,,8520,density table
+density,engineeringtoolbox,Bronze - lead,,,,7700,8700,7700 - 8700,density table
+density,engineeringtoolbox,Bronze - phosphorous,,,,8780,8920,8780 - 8920,density table
+density,engineeringtoolbox,Brushed metal,,,7860,,,7860,density table
+density,engineeringtoolbox,Cadmium,,,8640,,,8640,density table
+density,engineeringtoolbox,Caesium,,,1873,,,1873,density table
+density,engineeringtoolbox,Calcium,,,1540,,,1540,density table
+density,engineeringtoolbox,Cast iron,,,,6800,7800,6800 - 7800,density table
+density,engineeringtoolbox,Cerium,,,6770,,,6770,density table
+density,engineeringtoolbox,Chemical Lead,,,11340,,,11340,density table
+density,engineeringtoolbox,Chromium,,,7190,,,7190,density table
+density,engineeringtoolbox,Cobalt,,,8746,,,8746,density table
+density,engineeringtoolbox,Columbium,,,8600,,,8600,density table
+density,engineeringtoolbox,Constantan,,,8920,,,8920,density table
+density,engineeringtoolbox,Constantan,,,8880,,,8880,density table
+density,engineeringtoolbox,Copper,,,8940,,,8940,density table
+density,engineeringtoolbox,Cupronickel,,,,8908,8940,8908 - 8940,density table
+density,engineeringtoolbox,Delta metal,,,8600,,,8600,density table
+density,engineeringtoolbox,Duralumin,,,2790,,,2790,density table
+density,engineeringtoolbox,Dysprosium,,,8550,,,8550,density table
+density,engineeringtoolbox,Electrum (natural alloy silver and gold),,,,12500,15000,12500 - 15000,density table
+density,engineeringtoolbox,Erbium,,,9070,,,9070,density table
+density,engineeringtoolbox,Eroded metal,,,7860,,,7860,density table
+density,engineeringtoolbox,Europium,,,5243,,,5243,density table
+density,engineeringtoolbox,Gadolinium,,,7900,,,7900,density table
+density,engineeringtoolbox,Gallium,,,5907,,,5907,density table
+density,engineeringtoolbox,Germanium,,,5323,,,5323,density table
+density,engineeringtoolbox,Gold,,,19320,,,19320,density table
+density,engineeringtoolbox,Hafnium,,,13310,,,13310,density table
+density,engineeringtoolbox,Hastelloy C,,,8940,,,8940,density table
+density,engineeringtoolbox,Holmium,,,8800,,,8800,density table
+density,engineeringtoolbox,Incoloy,,,8027,,,8027,density table
+density,engineeringtoolbox,Inconel,,,8497,,,8497,density table
+density,engineeringtoolbox,Indium,,,7310,,,7310,density table
+density,engineeringtoolbox,Iridium,,,22650,,,22650,density table
+density,engineeringtoolbox,Iron,,,7850,,,7850,density table
+density,engineeringtoolbox,Lanthanum,,,6145,,,6145,density table
+density,engineeringtoolbox,Lead,,,11340,,,11340,density table
+density,engineeringtoolbox,Light alloy based on Al,,,,2560,2800,2560 - 2800,density table
+density,engineeringtoolbox,Light alloy based on Mg,,,,1760,1870,1760 - 1870,density table
+density,engineeringtoolbox,Lutetium,,,9840,,,9840,density table
+density,engineeringtoolbox,Magnesium,,,1738,,,1738,density table
+density,engineeringtoolbox,Magnesium alloy AZ31B,,,1770,,,1770,density table
+density,engineeringtoolbox,Manganese,,,7440,,,7440,density table
+density,engineeringtoolbox,Manganese Bronze,,,8359,,,8359,density table
+density,engineeringtoolbox,Manganin,,,8500,,,8500,density table
+density,engineeringtoolbox,Mercury,,,13593,,,13593,density table
+density,engineeringtoolbox,Molybdenum,,,10188,,,10188,density table
+density,engineeringtoolbox,Monel,,,,8360,8840,8360 - 8840,density table
+density,engineeringtoolbox,Neodymium,,,7007,,,7007,density table
+density,engineeringtoolbox,Neptunium,,,20200,,,20200,density table
+density,engineeringtoolbox,Nichrome,,,8400,,,8400,density table
+density,engineeringtoolbox,Nickel,,,8908,,,8908,density table
+density,engineeringtoolbox,Nickel 20,,,8090,,,8090,density table
+density,engineeringtoolbox,Nickel 200,,,8890,,,8890,density table
+density,engineeringtoolbox,Nickel silver,,,,8400,8900,8400 - 8900,density table
+density,engineeringtoolbox,Nickeline,,,8770,,,8770,density table
+density,engineeringtoolbox,Nimonic,,,8100,,,8100,density table
+density,engineeringtoolbox,Niobium,,,8570,,,8570,density table
+density,engineeringtoolbox,Osmium,,,22610,,,22610,density table
+density,engineeringtoolbox,Palladium,,,12160,,,12160,density table
+density,engineeringtoolbox,Phosphor bronze,,,8900,,,8900,density table
+density,engineeringtoolbox,Platinum,,,21400,,,21400,density table
+density,engineeringtoolbox,Plutonium,,,19816,,,19816,density table
+density,engineeringtoolbox,Polonium,,,9200,,,9200,density table
+density,engineeringtoolbox,Praseodymium,,,6770,,,6770,density table
+density,engineeringtoolbox,Promethium,,,7260,,,7260,density table
+density,engineeringtoolbox,Protactinium,,,15400,,,15400,density table
+density,engineeringtoolbox,Radium,,,5000,,,5000,density table
+density,engineeringtoolbox,Red Brass,,,8746,,,8746,density table
+density,engineeringtoolbox,Rhenium,,,20800,,,20800,density table
+density,engineeringtoolbox,Rhodium,,,12400,,,12400,density table
+density,engineeringtoolbox,Rubidium,,,1530,,,1530,density table
+density,engineeringtoolbox,Ruthenium,,,12100,,,12100,density table
+density,engineeringtoolbox,Samarium,,,7520,,,7520,density table
+density,engineeringtoolbox,Scandium,,,2990,,,2990,density table
+density,engineeringtoolbox,Silver,,,10490,,,10490,density table
+density,engineeringtoolbox,Solder 50/50 Pb Sn,,,8885,,,8885,density table
+density,engineeringtoolbox,Stainless Steel,,,,7480,8000,7480 - 8000,density table
+density,engineeringtoolbox,Steel,,,7850,,,7850,density table
+density,engineeringtoolbox,Strontium,,,2640,,,2640,density table
+density,engineeringtoolbox,Tantalum,,,16400,,,16400,density table
+density,engineeringtoolbox,Technetium,,,11000,,,11000,density table
+density,engineeringtoolbox,Terbium,,,8230,,,8230,density table
+density,engineeringtoolbox,Thallium,,,11873,,,11873,density table
+density,engineeringtoolbox,Thorium,,,11700,,,11700,density table
+density,engineeringtoolbox,Thulium,,,9320,,,9320,density table
+density,engineeringtoolbox,Tin,,,7280,,,7280,density table
+density,engineeringtoolbox,Titanium,,,4500,,,4500,density table
+density,engineeringtoolbox,Tungsten,,,19600,,,19600,density table
+density,engineeringtoolbox,Uranium,,,18900,,,18900,density table
+density,engineeringtoolbox,Vanadium,,,5494,,,5494,density table
+density,engineeringtoolbox,White metal,,,7100,,,7100,density table
+density,engineeringtoolbox,Wrought Iron,,,7750,,,7750,density table
+density,engineeringtoolbox,Yellow Brass,,,8470,,,8470,density table
+density,engineeringtoolbox,Ytterbium,,,6900,,,6900,density table
+density,engineeringtoolbox,Yttrium,,,4470,,,4470,density table
+density,engineeringtoolbox,Zinc,,,7135,,,7135,density table
+density,engineeringtoolbox,Zirconium,,,6570,,,6570,density table
+density,outokumpu,201 S20100,,,7800,,,7.8 kg/dm3,"page 13, Outokumpu 4372"
+density,outokumpu,301 S30100,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4310"
+density,outokumpu,301LN S30153,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4318"
+density,outokumpu,303 S30300,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4305"
+density,outokumpu,304 S30400,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4301"
+density,outokumpu,304H S30409,,,7900,,,7.9 kg/dm3,"page 12, Outokumpu 4948"
+density,outokumpu,304L S30403,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4306"
+density,outokumpu,304L S30403,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4307"
+density,outokumpu,304LN S30453,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4311"
+density,outokumpu,305 S30500,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4303"
+density,outokumpu,314 S31400,,,7800,,,7.8 kg/dm3,"page 12, Outokumpu 4841"
+density,outokumpu,316 S31600,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4401"
+density,outokumpu,316 S31600,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4436"
+density,outokumpu,316L S31603,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4404"
+density,outokumpu,316L S31603,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4432"
+density,outokumpu,316LN S31653,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4406"
+density,outokumpu,316Ti S32100,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4571"
+density,outokumpu,317L6 S31703,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4438"
+density,outokumpu,317LMN4 S31726,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4439"
+density,outokumpu,321 S32100,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4541"
+density,outokumpu,347 S34700,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4550"
+density,outokumpu,410 S41000,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4006"
+density,outokumpu,410S S41008,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4000"
+density,outokumpu,416 S41600,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4005"
+density,outokumpu,420 S42000,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4021"
+density,outokumpu,420 S42000,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4028"
+density,outokumpu,420 S42000,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4031"
+density,outokumpu,420 S42000,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4034"
+density,outokumpu,430 S43000,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4016"
+density,outokumpu,434 S43400,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4113"
+density,outokumpu,439 S43035,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4510"
+density,outokumpu,444 S44400,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4521"
+density,outokumpu,630 S17400,,,7800,,,7.8 kg/dm3,"page 12, Outokumpu 4542"
+density,outokumpu,631 S17700,,,7800,,,7.8 kg/dm3,"page 12, Outokumpu 4568"
+density,outokumpu,631 S17700,,,7800,,,7.8 kg/dm3,"page 13, Outokumpu 4568"
+density,outokumpu,S30430,,,7900,,,7.9 kg/dm3,"page 13, Outokumpu 4567"
+density,outokumpu,S31653,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4429"
+density,outokumpu,S32205,,,7800,,,7.8 kg/dm3,"page 13, Outokumpu 2205"
+density,outokumpu,S32750,,,7800,,,7.8 kg/dm3,"page 13, Outokumpu 2507"
+density,outokumpu,S32760,,,7800,,,7.8 kg/dm3,"page 13, Outokumpu 4501"
+density,outokumpu,S34565,,,8000,,,8.0 kg/dm3,"page 13, Outokumpu 4565"
+density,outokumpu,S40977,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4003"
+density,outokumpu,S41500,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4313"
+density,outokumpu,S42035,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4589"
+density,outokumpu,S43600,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4513"
+density,outokumpu,S43940,,,7700,,,7.7 kg/dm3,"page 12, Outokumpu 4509"
+density,rolledalloys,2205 S32205,,,7695,,,0.278 lb/in3,page 3
+density,rolledalloys,Inconel 600,,,8415,,,0.304 lb/in3,page 1
+density,specialmetals,Hastelloy C-276,,,8890,,,8.89 g/cm3,page 1
+density,specialmetals,Incoloy 800,,,7940,,,7.94 g/cm3,page 3
+density,specialmetals,Incoloy 825,,,8140,,,8.14 g/cm3,page 1
+density,specialmetals,Inconel 600,,,8470,,,8.47 g/cm3,page 1
+density,specialmetals,Inconel 625,,,8440,,,8.44 g/cm3,page 2
+density,specialmetals,Monel 400,,,8800,,,8.80 g/cm3,page 1
+density,vdm,Hastelloy C-276,,,8900,,,8.9 g/cm3,page 3
+density,vdm,Incoloy 800,,,8000,,,"8,0 g/cm3",page 3
+density,vdm,Incoloy 825,,,8140,,,8.14 g/cm3,page 3
+density,vdm,Inconel 625,,,8470,,,8.47 g/cm3,page 3
+density,vdm,Monel 400,,,8820,,,8.82 g/cm3,page 3

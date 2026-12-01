@@ -1,0 +1,11 @@
+source,factor,value,text,where
+kernel-md,thinningPct,0.1,default thinning 0.10,§2.1 Blank and ordered thickness
+kernel-md,ellipFactor,1.24,2:1 ellipsoidal 1.24·D + 2·sf,§2.1 Blank and ordered thickness
+kernel-md,toriDivisor,42.0,torispherical D + D/42 +,§2.1 Blank and ordered thickness
+kernel-md,toriKnuckleFactor,0.6666666666666666,+ (2/3)·rk,§2.1 Blank and ordered thickness
+kernel-md,extraMm,0.0,`extraMm` (default 0),§2.1 Blank and ordered thickness
+kernel-code,thinningPct,0.1,thinningPct: 0.1,DEFAULT_HEAD_BLANK
+kernel-code,ellipFactor,1.24,ellipFactor: 1.24,DEFAULT_HEAD_BLANK
+kernel-code,toriDivisor,42.0,toriDivisor: 42,DEFAULT_HEAD_BLANK
+kernel-code,toriKnuckleFactor,0.6666666666666666,toriKnuckleFactor: 2 / 3,DEFAULT_HEAD_BLANK
+kernel-code,extraMm,0.0,extraMm: 0,DEFAULT_HEAD_BLANK

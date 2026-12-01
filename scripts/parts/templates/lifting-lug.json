@@ -1,0 +1,27 @@
+{
+  "id": "builtin.lifting-lug",
+  "name": "Lifting lugs",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "welded-external",
+  "tags": ["attachment", "lifting"],
+  "note": "Lifting lugs: per lug a rectangular lug plate less its shackle hole, welded on a reinforcing pad of shell thickness, × n_lugs. Not sized for the load: check the lug design and enter its dimensions. Approximate defaults with no published source.",
+  "inputs": [
+    { "name": "t_shell", "unit": "mm", "default": 10, "binding": "shell.t", "$source": "shell t (binding); pad thickness" },
+    { "name": "n_lugs", "unit": "count", "default": 2, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w", "unit": "mm", "default": 200, "$source": "Tonnage default, no public source (review)" },
+    { "name": "h", "unit": "mm", "default": 250, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t", "unit": "mm", "default": 25, "$source": "Tonnage default, no public source (review)" },
+    { "name": "d_hole", "unit": "mm", "default": 60, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w_pad", "unit": "mm", "default": 300, "$source": "Tonnage default, no public source (review)" },
+    { "name": "h_pad", "unit": "mm", "default": 350, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "lug", "kind": "plate-rect", "form": "plate", "qty": "n_lugs",
+      "note": "lug plate", "params": { "w": "w", "h": "h", "t": "t" } },
+    { "id": "hole", "kind": "plate-circle", "form": "plate", "qty": "-n_lugs",
+      "note": "shackle hole", "params": { "d": "d_hole", "t": "t" } },
+    { "id": "pad", "kind": "plate-rect", "form": "plate", "qty": "n_lugs",
+      "note": "reinforcing pad, shell thickness", "params": { "w": "w_pad", "h": "h_pad", "t": "t_shell" } }
+  ]
+}

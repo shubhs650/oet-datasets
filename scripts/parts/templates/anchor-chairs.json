@@ -1,0 +1,30 @@
+{
+  "id": "builtin.anchor-chairs",
+  "name": "Anchor chairs",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "support",
+  "tags": ["support", "skirt"],
+  "note": "Skirt anchor chairs per Tonnage KERNEL §4: one chair per anchor bolt (two gussets and a top plate with a bolt hole); the count follows the skirt OD class (table chairs) unless entered. Chair dimensions are approximate defaults with no published source; enter your standard's sizes or install a pack.",
+  "inputs": [
+    { "name": "D", "unit": "mm", "default": 2000, "binding": "shell.OD", "$source": "shell OD (binding); default used only without a shell" },
+    { "name": "n_chairs", "unit": "count", "default": { "$ruleFirst": "SKIRT ANCHOR CHAIRS" }, "$source": "rules.supports SKIRT ANCHOR CHAIRS 1..4 (table chairs)" },
+    { "name": "h_g", "unit": "mm", "default": 300, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w_g", "unit": "mm", "default": 150, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_g", "unit": "mm", "default": 20, "$source": "Tonnage default, no public source (review)" },
+    { "name": "a_top", "unit": "mm", "default": 200, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_top", "unit": "mm", "default": 30, "$source": "Tonnage default, no public source (review)" },
+    { "name": "d_hole", "unit": "mm", "default": 40, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "tables": [
+    { "name": "chairs", "keyInput": "D", "mode": "step", "rows": { "$ruleSteps": { "prefix": "SKIRT ANCHOR CHAIRS", "value": "n_chairs" } } }
+  ],
+  "primitives": [
+    { "id": "gusset", "kind": "plate-rect", "form": "plate", "qty": "2*n_chairs",
+      "note": "gussets, two per chair", "params": { "w": "w_g", "h": "h_g", "t": "t_g" } },
+    { "id": "top", "kind": "plate-rect", "form": "plate", "qty": "n_chairs",
+      "note": "top plate, one per chair", "params": { "w": "a_top", "h": "a_top", "t": "t_top" } },
+    { "id": "hole", "kind": "plate-circle", "form": "plate", "qty": "-n_chairs",
+      "note": "bolt hole in each top plate", "params": { "d": "d_hole", "t": "t_top" } }
+  ]
+}

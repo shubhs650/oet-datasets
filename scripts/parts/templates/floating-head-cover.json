@@ -1,0 +1,24 @@
+{
+  "id": "builtin.floating-head-cover",
+  "name": "Floating-head cover",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "pressure",
+  "tags": ["exchanger", "floating-head"],
+  "note": "Floating-head cover of a TEMA S exchanger: a bolting flange ring (outside diameter shell ID − 2·c, radial width w_f) and a spherical dish of inside crown radius k_R × shell ID spanning the flange ID. Bolting is not included. Approximate defaults with no published source.",
+  "inputs": [
+    { "name": "D", "unit": "mm", "default": 1000, "binding": "shell.ID", "$source": "shell ID (binding); default used only without a shell" },
+    { "name": "c", "unit": "mm", "default": 10, "$source": "Tonnage default, no public source (review)" },
+    { "name": "w_f", "unit": "mm", "default": 100, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_f", "unit": "mm", "default": 60, "$source": "Tonnage default, no public source (review)" },
+    { "name": "k_R", "unit": "none", "default": 0.8, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_d", "unit": "mm", "default": 16, "$source": "Tonnage default, no public source (review)" }
+  ],
+  "primitives": [
+    { "id": "flange", "kind": "annulus", "form": "forging", "qty": 1,
+      "note": "cover flange ring", "params": { "od": "D - 2*c", "id": "D - 2*c - 2*w_f", "t": "t_f" } },
+    { "id": "dish", "kind": "sphere-zone", "form": "plate", "qty": 1,
+      "note": "dish, mean radius k_R·ID + t_d/2",
+      "params": { "R": "k_R*D + t_d/2", "d_top": 0, "d_bot": "D - 2*c - 2*w_f", "t": "t_d" } }
+  ]
+}
