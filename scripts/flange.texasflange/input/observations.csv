@@ -1,0 +1,2585 @@
+source,standard,cls,nps,type,value,unit,text,lengthIn,perInLb,where
+tf-catalogue,B16.5,150,1/2,SO,1,lb,1,,,catalogue p.10
+tf-catalogue,B16.5,150,1/2,TH,1,lb,1,,,catalogue p.10
+tf-catalogue,B16.5,150,1/2,SW,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,1/2,LJ,1,lb,1,,,catalogue p.10
+tf-catalogue,B16.5,150,1/2,BL,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,1/2,WN,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,3/4,SO,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,3/4,TH,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,3/4,SW,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,3/4,LJ,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,3/4,BL,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,3/4,WN,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,1,SO,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,1,TH,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,1,SW,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,1,LJ,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,1,BL,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,150,1,WN,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/4,SO,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/4,TH,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/4,SW,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/4,LJ,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/4,BL,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/4,WN,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/2,SO,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/2,TH,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/2,SW,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/2,LJ,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/2,BL,4,lb,4,,,catalogue p.10
+tf-catalogue,B16.5,150,1-1/2,WN,4,lb,4,,,catalogue p.10
+tf-catalogue,B16.5,150,2,SO,5,lb,5,,,catalogue p.10
+tf-catalogue,B16.5,150,2,TH,5,lb,5,,,catalogue p.10
+tf-catalogue,B16.5,150,2,SW,5,lb,5,,,catalogue p.10
+tf-catalogue,B16.5,150,2,LJ,5,lb,5,,,catalogue p.10
+tf-catalogue,B16.5,150,2,BL,5,lb,5,,,catalogue p.10
+tf-catalogue,B16.5,150,2,WN,6,lb,6,,,catalogue p.10
+tf-catalogue,B16.5,150,2-1/2,SO,8,lb,8,,,catalogue p.10
+tf-catalogue,B16.5,150,2-1/2,TH,8,lb,8,,,catalogue p.10
+tf-catalogue,B16.5,150,2-1/2,SW,8,lb,8,,,catalogue p.10
+tf-catalogue,B16.5,150,2-1/2,LJ,8,lb,8,,,catalogue p.10
+tf-catalogue,B16.5,150,2-1/2,BL,7,lb,7,,,catalogue p.10
+tf-catalogue,B16.5,150,2-1/2,WN,10,lb,10,,,catalogue p.10
+tf-catalogue,B16.5,150,3,SO,9,lb,9,,,catalogue p.10
+tf-catalogue,B16.5,150,3,TH,9,lb,9,,,catalogue p.10
+tf-catalogue,B16.5,150,3,SW,9,lb,9,,,catalogue p.10
+tf-catalogue,B16.5,150,3,LJ,9,lb,9,,,catalogue p.10
+tf-catalogue,B16.5,150,3,BL,9,lb,9,,,catalogue p.10
+tf-catalogue,B16.5,150,3,WN,11.5,lb,11.5,,,catalogue p.10
+tf-catalogue,B16.5,150,3-1/2,SO,11,lb,11,,,catalogue p.10
+tf-catalogue,B16.5,150,3-1/2,TH,12,lb,12,,,catalogue p.10
+tf-catalogue,B16.5,150,3-1/2,SW,11,lb,11,,,catalogue p.10
+tf-catalogue,B16.5,150,3-1/2,LJ,11,lb,11,,,catalogue p.10
+tf-catalogue,B16.5,150,3-1/2,BL,13,lb,13,,,catalogue p.10
+tf-catalogue,B16.5,150,3-1/2,WN,12,lb,12,,,catalogue p.10
+tf-catalogue,B16.5,150,4,SO,13,lb,13,,,catalogue p.10
+tf-catalogue,B16.5,150,4,TH,13,lb,13,,,catalogue p.10
+tf-catalogue,B16.5,150,4,SW,13,lb,13,,,catalogue p.10
+tf-catalogue,B16.5,150,4,LJ,13,lb,13,,,catalogue p.10
+tf-catalogue,B16.5,150,4,BL,17,lb,17,,,catalogue p.10
+tf-catalogue,B16.5,150,4,WN,16.5,lb,16.5,,,catalogue p.10
+tf-catalogue,B16.5,150,5,SO,15,lb,15,,,catalogue p.10
+tf-catalogue,B16.5,150,5,TH,15,lb,15,,,catalogue p.10
+tf-catalogue,B16.5,150,5,SW,15,lb,15,,,catalogue p.10
+tf-catalogue,B16.5,150,5,LJ,15,lb,15,,,catalogue p.10
+tf-catalogue,B16.5,150,5,BL,20,lb,20,,,catalogue p.10
+tf-catalogue,B16.5,150,5,WN,21,lb,21,,,catalogue p.10
+tf-catalogue,B16.5,150,6,SO,19,lb,19,,,catalogue p.10
+tf-catalogue,B16.5,150,6,TH,19,lb,19,,,catalogue p.10
+tf-catalogue,B16.5,150,6,SW,19,lb,19,,,catalogue p.10
+tf-catalogue,B16.5,150,6,LJ,19,lb,19,,,catalogue p.10
+tf-catalogue,B16.5,150,6,BL,27,lb,27,,,catalogue p.10
+tf-catalogue,B16.5,150,6,WN,26,lb,26,,,catalogue p.10
+tf-catalogue,B16.5,150,8,SO,30,lb,30,,,catalogue p.10
+tf-catalogue,B16.5,150,8,TH,30,lb,30,,,catalogue p.10
+tf-catalogue,B16.5,150,8,SW,30,lb,30,,,catalogue p.10
+tf-catalogue,B16.5,150,8,LJ,30,lb,30,,,catalogue p.10
+tf-catalogue,B16.5,150,8,BL,47,lb,47,,,catalogue p.10
+tf-catalogue,B16.5,150,8,WN,42,lb,42,,,catalogue p.10
+tf-catalogue,B16.5,150,10,SO,43,lb,43,,,catalogue p.10
+tf-catalogue,B16.5,150,10,TH,43,lb,43,,,catalogue p.10
+tf-catalogue,B16.5,150,10,SW,43,lb,43,,,catalogue p.10
+tf-catalogue,B16.5,150,10,LJ,43,lb,43,,,catalogue p.10
+tf-catalogue,B16.5,150,10,BL,70,lb,70,,,catalogue p.10
+tf-catalogue,B16.5,150,10,WN,54,lb,54,,,catalogue p.10
+tf-catalogue,B16.5,150,12,SO,64,lb,64,,,catalogue p.10
+tf-catalogue,B16.5,150,12,TH,64,lb,64,,,catalogue p.10
+tf-catalogue,B16.5,150,12,SW,64,lb,64,,,catalogue p.10
+tf-catalogue,B16.5,150,12,LJ,64,lb,64,,,catalogue p.10
+tf-catalogue,B16.5,150,12,BL,123,lb,123,,,catalogue p.10
+tf-catalogue,B16.5,150,12,WN,88,lb,88,,,catalogue p.10
+tf-catalogue,B16.5,150,14,SO,90,lb,90,,,catalogue p.10
+tf-catalogue,B16.5,150,14,TH,90,lb,90,,,catalogue p.10
+tf-catalogue,B16.5,150,14,SW,90,lb,90,,,catalogue p.10
+tf-catalogue,B16.5,150,14,LJ,105,lb,105,,,catalogue p.10
+tf-catalogue,B16.5,150,14,BL,140,lb,140,,,catalogue p.10
+tf-catalogue,B16.5,150,14,WN,114,lb,114,,,catalogue p.10
+tf-catalogue,B16.5,150,16,SO,106,lb,106,,,catalogue p.10
+tf-catalogue,B16.5,150,16,TH,98,lb,98,,,catalogue p.10
+tf-catalogue,B16.5,150,16,SW,98,lb,98,,,catalogue p.10
+tf-catalogue,B16.5,150,16,LJ,140,lb,140,,,catalogue p.10
+tf-catalogue,B16.5,150,16,BL,180,lb,180,,,catalogue p.10
+tf-catalogue,B16.5,150,16,WN,140,lb,140,,,catalogue p.10
+tf-catalogue,B16.5,150,18,SO,130,lb,130,,,catalogue p.10
+tf-catalogue,B16.5,150,18,TH,130,lb,130,,,catalogue p.10
+tf-catalogue,B16.5,150,18,SW,130,lb,130,,,catalogue p.10
+tf-catalogue,B16.5,150,18,LJ,160,lb,160,,,catalogue p.10
+tf-catalogue,B16.5,150,18,BL,220,lb,220,,,catalogue p.10
+tf-catalogue,B16.5,150,18,WN,165,lb,165,,,catalogue p.10
+tf-catalogue,B16.5,150,20,SO,165,lb,165,,,catalogue p.10
+tf-catalogue,B16.5,150,20,TH,165,lb,165,,,catalogue p.10
+tf-catalogue,B16.5,150,20,SW,165,lb,165,,,catalogue p.10
+tf-catalogue,B16.5,150,20,LJ,195,lb,195,,,catalogue p.10
+tf-catalogue,B16.5,150,20,BL,285,lb,285,,,catalogue p.10
+tf-catalogue,B16.5,150,20,WN,197,lb,197,,,catalogue p.10
+tf-catalogue,B16.5,150,22,SO,185,lb,185,,,catalogue p.10
+tf-catalogue,B16.5,150,22,TH,185,lb,185,,,catalogue p.10
+tf-catalogue,B16.5,150,22,SW,185,lb,185,,,catalogue p.10
+tf-catalogue,B16.5,150,22,LJ,245,lb,245,,,catalogue p.10
+tf-catalogue,B16.5,150,22,BL,355,lb,355,,,catalogue p.10
+tf-catalogue,B16.5,150,22,WN,225,lb,225,,,catalogue p.10
+tf-catalogue,B16.5,150,24,SO,220,lb,220,,,catalogue p.10
+tf-catalogue,B16.5,150,24,TH,220,lb,220,,,catalogue p.10
+tf-catalogue,B16.5,150,24,SW,220,lb,220,,,catalogue p.10
+tf-catalogue,B16.5,150,24,LJ,275,lb,275,,,catalogue p.10
+tf-catalogue,B16.5,150,24,BL,430,lb,430,,,catalogue p.10
+tf-catalogue,B16.5,150,24,WN,268,lb,268,,,catalogue p.10
+tf-catalogue,B16.5,300,1/2,SO,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,300,1/2,TH,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,300,1/2,SW,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,1/2,LJ,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,300,1/2,BL,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,300,1/2,WN,2,lb,2,,,catalogue p.10
+tf-catalogue,B16.5,300,3/4,SO,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,3/4,TH,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,3/4,SW,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,3/4,LJ,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,3/4,BL,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,3/4,WN,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,1,SO,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,1,TH,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,1,SW,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,1,LJ,3,lb,3,,,catalogue p.10
+tf-catalogue,B16.5,300,1,BL,4,lb,4,,,catalogue p.10
+tf-catalogue,B16.5,300,1,WN,4,lb,4,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/4,SO,4.5,lb,4.5,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/4,TH,4.5,lb,4.5,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/4,SW,4,lb,4,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/4,LJ,4.5,lb,4.5,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/4,BL,6,lb,6,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/4,WN,5,lb,5,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/2,SO,6.5,lb,6.5,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/2,TH,6.5,lb,6.5,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/2,SW,6,lb,6,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/2,LJ,6.5,lb,6.5,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/2,BL,7,lb,7,,,catalogue p.10
+tf-catalogue,B16.5,300,1-1/2,WN,7,lb,7,,,catalogue p.10
+tf-catalogue,B16.5,300,2,SO,7,lb,7,,,catalogue p.10
+tf-catalogue,B16.5,300,2,TH,7,lb,7,,,catalogue p.10
+tf-catalogue,B16.5,300,2,SW,7,lb,7,,,catalogue p.10
+tf-catalogue,B16.5,300,2,LJ,7,lb,7,,,catalogue p.10
+tf-catalogue,B16.5,300,2,BL,8,lb,8,,,catalogue p.10
+tf-catalogue,B16.5,300,2,WN,9,lb,9,,,catalogue p.10
+tf-catalogue,B16.5,300,2-1/2,SO,10,lb,10,,,catalogue p.10
+tf-catalogue,B16.5,300,2-1/2,TH,10,lb,10,,,catalogue p.10
+tf-catalogue,B16.5,300,2-1/2,SW,10,lb,10,,,catalogue p.10
+tf-catalogue,B16.5,300,2-1/2,LJ,10,lb,10,,,catalogue p.10
+tf-catalogue,B16.5,300,2-1/2,BL,12,lb,12,,,catalogue p.10
+tf-catalogue,B16.5,300,2-1/2,WN,12,lb,12,,,catalogue p.10
+tf-catalogue,B16.5,300,3,SO,13,lb,13,,,catalogue p.10
+tf-catalogue,B16.5,300,3,TH,14,lb,14,,,catalogue p.10
+tf-catalogue,B16.5,300,3,SW,13,lb,13,,,catalogue p.10
+tf-catalogue,B16.5,300,3,LJ,14.5,lb,14.5,,,catalogue p.10
+tf-catalogue,B16.5,300,3,BL,16,lb,16,,,catalogue p.10
+tf-catalogue,B16.5,300,3,WN,18,lb,18,,,catalogue p.10
+tf-catalogue,B16.5,300,3-1/2,SO,17,lb,17,,,catalogue p.10
+tf-catalogue,B16.5,300,3-1/2,TH,17,lb,17,,,catalogue p.10
+tf-catalogue,B16.5,300,3-1/2,SW,17,lb,17,,,catalogue p.10
+tf-catalogue,B16.5,300,3-1/2,LJ,17,lb,17,,,catalogue p.10
+tf-catalogue,B16.5,300,3-1/2,BL,21,lb,21,,,catalogue p.10
+tf-catalogue,B16.5,300,3-1/2,WN,20,lb,20,,,catalogue p.10
+tf-catalogue,B16.5,300,4,SO,23.5,lb,23.5,,,catalogue p.10
+tf-catalogue,B16.5,300,4,TH,24,lb,24,,,catalogue p.10
+tf-catalogue,B16.5,300,4,SW,22,lb,22,,,catalogue p.10
+tf-catalogue,B16.5,300,4,LJ,24,lb,24,,,catalogue p.10
+tf-catalogue,B16.5,300,4,BL,28,lb,28,,,catalogue p.10
+tf-catalogue,B16.5,300,4,WN,26.5,lb,26.5,,,catalogue p.10
+tf-catalogue,B16.5,300,5,SO,29,lb,29,,,catalogue p.10
+tf-catalogue,B16.5,300,5,TH,31,lb,31,,,catalogue p.10
+tf-catalogue,B16.5,300,5,SW,28,lb,28,,,catalogue p.10
+tf-catalogue,B16.5,300,5,LJ,28,lb,28,,,catalogue p.10
+tf-catalogue,B16.5,300,5,BL,37,lb,37,,,catalogue p.10
+tf-catalogue,B16.5,300,5,WN,36,lb,36,,,catalogue p.10
+tf-catalogue,B16.5,300,6,SO,39,lb,39,,,catalogue p.10
+tf-catalogue,B16.5,300,6,TH,39,lb,39,,,catalogue p.10
+tf-catalogue,B16.5,300,6,SW,39,lb,39,,,catalogue p.10
+tf-catalogue,B16.5,300,6,LJ,39,lb,39,,,catalogue p.10
+tf-catalogue,B16.5,300,6,BL,50,lb,50,,,catalogue p.10
+tf-catalogue,B16.5,300,6,WN,45,lb,45,,,catalogue p.10
+tf-catalogue,B16.5,300,8,SO,58,lb,58,,,catalogue p.10
+tf-catalogue,B16.5,300,8,TH,58,lb,58,,,catalogue p.10
+tf-catalogue,B16.5,300,8,SW,58,lb,58,,,catalogue p.10
+tf-catalogue,B16.5,300,8,LJ,58,lb,58,,,catalogue p.10
+tf-catalogue,B16.5,300,8,BL,81,lb,81,,,catalogue p.10
+tf-catalogue,B16.5,300,8,WN,69,lb,69,,,catalogue p.10
+tf-catalogue,B16.5,300,10,SO,81,lb,81,,,catalogue p.10
+tf-catalogue,B16.5,300,10,TH,81,lb,81,,,catalogue p.10
+tf-catalogue,B16.5,300,10,SW,81,lb,81,,,catalogue p.10
+tf-catalogue,B16.5,300,10,LJ,91,lb,91,,,catalogue p.10
+tf-catalogue,B16.5,300,10,BL,124,lb,124,,,catalogue p.10
+tf-catalogue,B16.5,300,10,WN,100,lb,100,,,catalogue p.10
+tf-catalogue,B16.5,300,12,SO,115,lb,115,,,catalogue p.10
+tf-catalogue,B16.5,300,12,TH,115,lb,115,,,catalogue p.10
+tf-catalogue,B16.5,300,12,SW,115,lb,115,,,catalogue p.10
+tf-catalogue,B16.5,300,12,LJ,140,lb,140,,,catalogue p.10
+tf-catalogue,B16.5,300,12,BL,185,lb,185,,,catalogue p.10
+tf-catalogue,B16.5,300,12,WN,142,lb,142,,,catalogue p.10
+tf-catalogue,B16.5,300,14,SO,165,lb,165,,,catalogue p.10
+tf-catalogue,B16.5,300,14,TH,165,lb,165,,,catalogue p.10
+tf-catalogue,B16.5,300,14,SW,165,lb,165,,,catalogue p.10
+tf-catalogue,B16.5,300,14,LJ,190,lb,190,,,catalogue p.10
+tf-catalogue,B16.5,300,14,BL,250,lb,250,,,catalogue p.10
+tf-catalogue,B16.5,300,14,WN,206,lb,206,,,catalogue p.10
+tf-catalogue,B16.5,300,16,SO,210,lb,210,,,catalogue p.10
+tf-catalogue,B16.5,300,16,TH,220,lb,220,,,catalogue p.10
+tf-catalogue,B16.5,300,16,SW,190,lb,190,,,catalogue p.10
+tf-catalogue,B16.5,300,16,LJ,234,lb,234,,,catalogue p.10
+tf-catalogue,B16.5,300,16,BL,315,lb,315,,,catalogue p.10
+tf-catalogue,B16.5,300,16,WN,250,lb,250,,,catalogue p.10
+tf-catalogue,B16.5,300,18,SO,253,lb,253,,,catalogue p.10
+tf-catalogue,B16.5,300,18,TH,280,lb,280,,,catalogue p.10
+tf-catalogue,B16.5,300,18,SW,250,lb,250,,,catalogue p.10
+tf-catalogue,B16.5,300,18,LJ,305,lb,305,,,catalogue p.10
+tf-catalogue,B16.5,300,18,BL,414,lb,414,,,catalogue p.10
+tf-catalogue,B16.5,300,18,WN,320,lb,320,,,catalogue p.10
+tf-catalogue,B16.5,300,20,SO,315,lb,315,,,catalogue p.10
+tf-catalogue,B16.5,300,20,TH,325,lb,325,,,catalogue p.10
+tf-catalogue,B16.5,300,20,SW,315,lb,315,,,catalogue p.10
+tf-catalogue,B16.5,300,20,LJ,375,lb,375,,,catalogue p.10
+tf-catalogue,B16.5,300,20,BL,515,lb,515,,,catalogue p.10
+tf-catalogue,B16.5,300,20,WN,400,lb,400,,,catalogue p.10
+tf-catalogue,B16.5,300,22,SO,370,lb,370,,,catalogue p.10
+tf-catalogue,B16.5,300,22,TH,370,lb,370,,,catalogue p.10
+tf-catalogue,B16.5,300,22,SW,370,lb,370,,,catalogue p.10
+tf-catalogue,B16.5,300,22,LJ,435,lb,435,,,catalogue p.10
+tf-catalogue,B16.5,300,22,BL,640,lb,640,,,catalogue p.10
+tf-catalogue,B16.5,300,22,WN,465,lb,465,,,catalogue p.10
+tf-catalogue,B16.5,300,24,SO,490,lb,490,,,catalogue p.10
+tf-catalogue,B16.5,300,24,TH,490,lb,490,,,catalogue p.10
+tf-catalogue,B16.5,300,24,SW,475,lb,475,,,catalogue p.10
+tf-catalogue,B16.5,300,24,LJ,550,lb,550,,,catalogue p.10
+tf-catalogue,B16.5,300,24,BL,800,lb,800,,,catalogue p.10
+tf-catalogue,B16.5,300,24,WN,580,lb,580,,,catalogue p.10
+tf-catalogue,B16.5,400,1/2,SO,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,400,1/2,TH,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,400,1/2,SW,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,400,1/2,LJ,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,400,1/2,BL,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,400,1/2,WN,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,400,3/4,SO,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,400,3/4,TH,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,400,3/4,SW,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,400,3/4,LJ,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,400,3/4,BL,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,400,3/4,WN,3.5,lb,3.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1,SO,3.5,lb,3.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1,TH,3.5,lb,3.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1,SW,3.5,lb,3.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1,LJ,3.5,lb,3.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1,BL,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,400,1,WN,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/4,SO,4.5,lb,4.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/4,TH,4.5,lb,4.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/4,SW,4.5,lb,4.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/4,LJ,4.5,lb,4.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/4,BL,6,lb,6,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/4,WN,4.5,lb,4.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/2,SO,6.5,lb,6.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/2,TH,6.5,lb,6.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/2,SW,6.5,lb,6.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/2,LJ,6.5,lb,6.5,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/2,BL,8,lb,8,,,catalogue p.11
+tf-catalogue,B16.5,400,1-1/2,WN,8,lb,8,,,catalogue p.11
+tf-catalogue,B16.5,400,2,SO,8,lb,8,,,catalogue p.11
+tf-catalogue,B16.5,400,2,TH,8,lb,8,,,catalogue p.11
+tf-catalogue,B16.5,400,2,SW,8,lb,8,,,catalogue p.11
+tf-catalogue,B16.5,400,2,LJ,8,lb,8,,,catalogue p.11
+tf-catalogue,B16.5,400,2,BL,10,lb,10,,,catalogue p.11
+tf-catalogue,B16.5,400,2,WN,10,lb,10,,,catalogue p.11
+tf-catalogue,B16.5,400,2-1/2,SO,12,lb,12,,,catalogue p.11
+tf-catalogue,B16.5,400,2-1/2,TH,12,lb,12,,,catalogue p.11
+tf-catalogue,B16.5,400,2-1/2,SW,12,lb,12,,,catalogue p.11
+tf-catalogue,B16.5,400,2-1/2,LJ,11,lb,11,,,catalogue p.11
+tf-catalogue,B16.5,400,2-1/2,BL,15,lb,15,,,catalogue p.11
+tf-catalogue,B16.5,400,2-1/2,WN,14,lb,14,,,catalogue p.11
+tf-catalogue,B16.5,400,3,SO,15,lb,15,,,catalogue p.11
+tf-catalogue,B16.5,400,3,TH,15,lb,15,,,catalogue p.11
+tf-catalogue,B16.5,400,3,SW,15,lb,15,,,catalogue p.11
+tf-catalogue,B16.5,400,3,LJ,14,lb,14,,,catalogue p.11
+tf-catalogue,B16.5,400,3,BL,20,lb,20,,,catalogue p.11
+tf-catalogue,B16.5,400,3,WN,18,lb,18,,,catalogue p.11
+tf-catalogue,B16.5,400,3-1/2,SO,21,lb,21,,,catalogue p.11
+tf-catalogue,B16.5,400,3-1/2,TH,21,lb,21,,,catalogue p.11
+tf-catalogue,B16.5,400,3-1/2,SW,21,lb,21,,,catalogue p.11
+tf-catalogue,B16.5,400,3-1/2,LJ,20,lb,20,,,catalogue p.11
+tf-catalogue,B16.5,400,3-1/2,BL,29,lb,29,,,catalogue p.11
+tf-catalogue,B16.5,400,3-1/2,WN,26,lb,26,,,catalogue p.11
+tf-catalogue,B16.5,400,4,SO,26,lb,26,,,catalogue p.11
+tf-catalogue,B16.5,400,4,TH,26,lb,26,,,catalogue p.11
+tf-catalogue,B16.5,400,4,SW,26,lb,26,,,catalogue p.11
+tf-catalogue,B16.5,400,4,LJ,25,lb,25,,,catalogue p.11
+tf-catalogue,B16.5,400,4,BL,33,lb,33,,,catalogue p.11
+tf-catalogue,B16.5,400,4,WN,35,lb,35,,,catalogue p.11
+tf-catalogue,B16.5,400,5,SO,31,lb,31,,,catalogue p.11
+tf-catalogue,B16.5,400,5,TH,31,lb,31,,,catalogue p.11
+tf-catalogue,B16.5,400,5,SW,31,lb,31,,,catalogue p.11
+tf-catalogue,B16.5,400,5,LJ,29,lb,29,,,catalogue p.11
+tf-catalogue,B16.5,400,5,BL,44,lb,44,,,catalogue p.11
+tf-catalogue,B16.5,400,5,WN,43,lb,43,,,catalogue p.11
+tf-catalogue,B16.5,400,6,SO,44,lb,44,,,catalogue p.11
+tf-catalogue,B16.5,400,6,TH,44,lb,44,,,catalogue p.11
+tf-catalogue,B16.5,400,6,SW,44,lb,44,,,catalogue p.11
+tf-catalogue,B16.5,400,6,LJ,42,lb,42,,,catalogue p.11
+tf-catalogue,B16.5,400,6,BL,61,lb,61,,,catalogue p.11
+tf-catalogue,B16.5,400,6,WN,57,lb,57,,,catalogue p.11
+tf-catalogue,B16.5,400,8,SO,67,lb,67,,,catalogue p.11
+tf-catalogue,B16.5,400,8,TH,67,lb,67,,,catalogue p.11
+tf-catalogue,B16.5,400,8,SW,67,lb,67,,,catalogue p.11
+tf-catalogue,B16.5,400,8,LJ,64,lb,64,,,catalogue p.11
+tf-catalogue,B16.5,400,8,BL,100,lb,100,,,catalogue p.11
+tf-catalogue,B16.5,400,8,WN,89,lb,89,,,catalogue p.11
+tf-catalogue,B16.5,400,10,SO,91,lb,91,,,catalogue p.11
+tf-catalogue,B16.5,400,10,TH,91,lb,91,,,catalogue p.11
+tf-catalogue,B16.5,400,10,SW,91,lb,91,,,catalogue p.11
+tf-catalogue,B16.5,400,10,LJ,110,lb,110,,,catalogue p.11
+tf-catalogue,B16.5,400,10,BL,155,lb,155,,,catalogue p.11
+tf-catalogue,B16.5,400,10,WN,125,lb,125,,,catalogue p.11
+tf-catalogue,B16.5,400,12,SO,130,lb,130,,,catalogue p.11
+tf-catalogue,B16.5,400,12,TH,130,lb,130,,,catalogue p.11
+tf-catalogue,B16.5,400,12,SW,130,lb,130,,,catalogue p.11
+tf-catalogue,B16.5,400,12,LJ,152,lb,152,,,catalogue p.11
+tf-catalogue,B16.5,400,12,BL,226,lb,226,,,catalogue p.11
+tf-catalogue,B16.5,400,12,WN,175,lb,175,,,catalogue p.11
+tf-catalogue,B16.5,400,14,SO,191,lb,191,,,catalogue p.11
+tf-catalogue,B16.5,400,14,TH,191,lb,191,,,catalogue p.11
+tf-catalogue,B16.5,400,14,SW,191,lb,191,,,catalogue p.11
+tf-catalogue,B16.5,400,14,LJ,210,lb,210,,,catalogue p.11
+tf-catalogue,B16.5,400,14,BL,310,lb,310,,,catalogue p.11
+tf-catalogue,B16.5,400,14,WN,233,lb,233,,,catalogue p.11
+tf-catalogue,B16.5,400,16,SO,253,lb,253,,,catalogue p.11
+tf-catalogue,B16.5,400,16,TH,253,lb,253,,,catalogue p.11
+tf-catalogue,B16.5,400,16,SW,253,lb,253,,,catalogue p.11
+tf-catalogue,B16.5,400,16,LJ,280,lb,280,,,catalogue p.11
+tf-catalogue,B16.5,400,16,BL,398,lb,398,,,catalogue p.11
+tf-catalogue,B16.5,400,16,WN,295,lb,295,,,catalogue p.11
+tf-catalogue,B16.5,400,18,SO,310,lb,310,,,catalogue p.11
+tf-catalogue,B16.5,400,18,TH,310,lb,310,,,catalogue p.11
+tf-catalogue,B16.5,400,18,SW,310,lb,310,,,catalogue p.11
+tf-catalogue,B16.5,400,18,LJ,345,lb,345,,,catalogue p.11
+tf-catalogue,B16.5,400,18,BL,502,lb,502,,,catalogue p.11
+tf-catalogue,B16.5,400,18,WN,360,lb,360,,,catalogue p.11
+tf-catalogue,B16.5,400,20,SO,378,lb,378,,,catalogue p.11
+tf-catalogue,B16.5,400,20,TH,378,lb,378,,,catalogue p.11
+tf-catalogue,B16.5,400,20,SW,378,lb,378,,,catalogue p.11
+tf-catalogue,B16.5,400,20,LJ,420,lb,420,,,catalogue p.11
+tf-catalogue,B16.5,400,20,BL,621,lb,621,,,catalogue p.11
+tf-catalogue,B16.5,400,20,WN,445,lb,445,,,catalogue p.11
+tf-catalogue,B16.5,400,22,SO,405,lb,405,,,catalogue p.11
+tf-catalogue,B16.5,400,22,TH,405,lb,405,,,catalogue p.11
+tf-catalogue,B16.5,400,22,SW,405,lb,405,,,catalogue p.11
+tf-catalogue,B16.5,400,22,LJ,455,lb,455,,,catalogue p.11
+tf-catalogue,B16.5,400,22,BL,720,lb,720,,,catalogue p.11
+tf-catalogue,B16.5,400,22,WN,505,lb,505,,,catalogue p.11
+tf-catalogue,B16.5,400,24,SO,539,lb,539,,,catalogue p.11
+tf-catalogue,B16.5,400,24,TH,539,lb,539,,,catalogue p.11
+tf-catalogue,B16.5,400,24,SW,539,lb,539,,,catalogue p.11
+tf-catalogue,B16.5,400,24,LJ,615,lb,615,,,catalogue p.11
+tf-catalogue,B16.5,400,24,BL,936,lb,936,,,catalogue p.11
+tf-catalogue,B16.5,400,24,WN,640,lb,640,,,catalogue p.11
+tf-catalogue,B16.5,600,1/2,SO,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,600,1/2,TH,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,600,1/2,SW,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,600,1/2,LJ,2,lb,2,,,catalogue p.11
+tf-catalogue,B16.5,600,1/2,BL,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,600,1/2,WN,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,600,3/4,SO,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,600,3/4,TH,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,600,3/4,SW,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,600,3/4,LJ,3,lb,3,,,catalogue p.11
+tf-catalogue,B16.5,600,3/4,BL,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,600,3/4,WN,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,600,1,SO,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,600,1,TH,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,600,1,SW,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,600,1,LJ,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,600,1,BL,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,600,1,WN,4,lb,4,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/4,SO,5,lb,5,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/4,TH,5,lb,5,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/4,SW,5,lb,5,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/4,LJ,5,lb,5,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/4,BL,6,lb,6,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/4,WN,6,lb,6,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/2,SO,7,lb,7,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/2,TH,7,lb,7,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/2,SW,7,lb,7,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/2,LJ,7,lb,7,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/2,BL,8,lb,8,,,catalogue p.11
+tf-catalogue,B16.5,600,1-1/2,WN,8,lb,8,,,catalogue p.11
+tf-catalogue,B16.5,600,2,SO,9,lb,9,,,catalogue p.11
+tf-catalogue,B16.5,600,2,TH,9,lb,9,,,catalogue p.11
+tf-catalogue,B16.5,600,2,SW,9,lb,9,,,catalogue p.11
+tf-catalogue,B16.5,600,2,LJ,9,lb,9,,,catalogue p.11
+tf-catalogue,B16.5,600,2,BL,10,lb,10,,,catalogue p.11
+tf-catalogue,B16.5,600,2,WN,12,lb,12,,,catalogue p.11
+tf-catalogue,B16.5,600,2-1/2,SO,13,lb,13,,,catalogue p.11
+tf-catalogue,B16.5,600,2-1/2,TH,13,lb,13,,,catalogue p.11
+tf-catalogue,B16.5,600,2-1/2,SW,13,lb,13,,,catalogue p.11
+tf-catalogue,B16.5,600,2-1/2,LJ,12,lb,12,,,catalogue p.11
+tf-catalogue,B16.5,600,2-1/2,BL,15,lb,15,,,catalogue p.11
+tf-catalogue,B16.5,600,2-1/2,WN,18,lb,18,,,catalogue p.11
+tf-catalogue,B16.5,600,3,SO,16,lb,16,,,catalogue p.11
+tf-catalogue,B16.5,600,3,TH,16,lb,16,,,catalogue p.11
+tf-catalogue,B16.5,600,3,SW,16,lb,16,,,catalogue p.11
+tf-catalogue,B16.5,600,3,LJ,15,lb,15,,,catalogue p.11
+tf-catalogue,B16.5,600,3,BL,20,lb,20,,,catalogue p.11
+tf-catalogue,B16.5,600,3,WN,23,lb,23,,,catalogue p.11
+tf-catalogue,B16.5,600,3-1/2,SO,21,lb,21,,,catalogue p.11
+tf-catalogue,B16.5,600,3-1/2,TH,21,lb,21,,,catalogue p.11
+tf-catalogue,B16.5,600,3-1/2,SW,21,lb,21,,,catalogue p.11
+tf-catalogue,B16.5,600,3-1/2,LJ,20,lb,20,,,catalogue p.11
+tf-catalogue,B16.5,600,3-1/2,BL,29,lb,29,,,catalogue p.11
+tf-catalogue,B16.5,600,3-1/2,WN,26,lb,26,,,catalogue p.11
+tf-catalogue,B16.5,600,4,SO,37,lb,37,,,catalogue p.11
+tf-catalogue,B16.5,600,4,TH,37,lb,37,,,catalogue p.11
+tf-catalogue,B16.5,600,4,SW,37,lb,37,,,catalogue p.11
+tf-catalogue,B16.5,600,4,LJ,36,lb,36,,,catalogue p.11
+tf-catalogue,B16.5,600,4,BL,41,lb,41,,,catalogue p.11
+tf-catalogue,B16.5,600,4,WN,42,lb,42,,,catalogue p.11
+tf-catalogue,B16.5,600,5,SO,63,lb,63,,,catalogue p.11
+tf-catalogue,B16.5,600,5,TH,63,lb,63,,,catalogue p.11
+tf-catalogue,B16.5,600,5,SW,63,lb,63,,,catalogue p.11
+tf-catalogue,B16.5,600,5,LJ,63,lb,63,,,catalogue p.11
+tf-catalogue,B16.5,600,5,BL,68,lb,68,,,catalogue p.11
+tf-catalogue,B16.5,600,5,WN,68,lb,68,,,catalogue p.11
+tf-catalogue,B16.5,600,6,SO,80,lb,80,,,catalogue p.11
+tf-catalogue,B16.5,600,6,TH,80,lb,80,,,catalogue p.11
+tf-catalogue,B16.5,600,6,SW,80,lb,80,,,catalogue p.11
+tf-catalogue,B16.5,600,6,LJ,78,lb,78,,,catalogue p.11
+tf-catalogue,B16.5,600,6,BL,86,lb,86,,,catalogue p.11
+tf-catalogue,B16.5,600,6,WN,81,lb,81,,,catalogue p.11
+tf-catalogue,B16.5,600,8,SO,115,lb,115,,,catalogue p.11
+tf-catalogue,B16.5,600,8,TH,15,lb,15,,,catalogue p.11
+tf-catalogue,B16.5,600,8,SW,15,lb,15,,,catalogue p.11
+tf-catalogue,B16.5,600,8,LJ,112,lb,112,,,catalogue p.11
+tf-catalogue,B16.5,600,8,BL,140,lb,140,,,catalogue p.11
+tf-catalogue,B16.5,600,8,WN,120,lb,120,,,catalogue p.11
+tf-catalogue,B16.5,600,10,SO,177,lb,177,,,catalogue p.11
+tf-catalogue,B16.5,600,10,TH,177,lb,177,,,catalogue p.11
+tf-catalogue,B16.5,600,10,SW,177,lb,177,,,catalogue p.11
+tf-catalogue,B16.5,600,10,LJ,195,lb,195,,,catalogue p.11
+tf-catalogue,B16.5,600,10,BL,231,lb,231,,,catalogue p.11
+tf-catalogue,B16.5,600,10,WN,190,lb,190,,,catalogue p.11
+tf-catalogue,B16.5,600,12,SO,215,lb,215,,,catalogue p.11
+tf-catalogue,B16.5,600,12,TH,215,lb,215,,,catalogue p.11
+tf-catalogue,B16.5,600,12,SW,215,lb,215,,,catalogue p.11
+tf-catalogue,B16.5,600,12,LJ,240,lb,240,,,catalogue p.11
+tf-catalogue,B16.5,600,12,BL,295,lb,295,,,catalogue p.11
+tf-catalogue,B16.5,600,12,WN,226,lb,226,,,catalogue p.11
+tf-catalogue,B16.5,600,14,SO,259,lb,259,,,catalogue p.11
+tf-catalogue,B16.5,600,14,TH,259,lb,259,,,catalogue p.11
+tf-catalogue,B16.5,600,14,SW,259,lb,259,,,catalogue p.11
+tf-catalogue,B16.5,600,14,LJ,290,lb,290,,,catalogue p.11
+tf-catalogue,B16.5,600,14,BL,378,lb,378,,,catalogue p.11
+tf-catalogue,B16.5,600,14,WN,347,lb,347,,,catalogue p.11
+tf-catalogue,B16.5,600,16,SO,366,lb,366,,,catalogue p.11
+tf-catalogue,B16.5,600,16,TH,366,lb,366,,,catalogue p.11
+tf-catalogue,B16.5,600,16,SW,366,lb,366,,,catalogue p.11
+tf-catalogue,B16.5,600,16,LJ,400,lb,400,,,catalogue p.11
+tf-catalogue,B16.5,600,16,BL,527,lb,527,,,catalogue p.11
+tf-catalogue,B16.5,600,16,WN,481,lb,481,,,catalogue p.11
+tf-catalogue,B16.5,600,18,SO,476,lb,476,,,catalogue p.11
+tf-catalogue,B16.5,600,18,TH,476,lb,476,,,catalogue p.11
+tf-catalogue,B16.5,600,18,SW,476,lb,476,,,catalogue p.11
+tf-catalogue,B16.5,600,18,LJ,469,lb,469,,,catalogue p.11
+tf-catalogue,B16.5,600,18,BL,665,lb,665,,,catalogue p.11
+tf-catalogue,B16.5,600,18,WN,555,lb,555,,,catalogue p.11
+tf-catalogue,B16.5,600,20,SO,612,lb,612,,,catalogue p.11
+tf-catalogue,B16.5,600,20,TH,612,lb,612,,,catalogue p.11
+tf-catalogue,B16.5,600,20,SW,612,lb,612,,,catalogue p.11
+tf-catalogue,B16.5,600,20,LJ,604,lb,604,,,catalogue p.11
+tf-catalogue,B16.5,600,20,BL,855,lb,855,,,catalogue p.11
+tf-catalogue,B16.5,600,20,WN,690,lb,690,,,catalogue p.11
+tf-catalogue,B16.5,600,22,SO,590,lb,590,,,catalogue p.11
+tf-catalogue,B16.5,600,22,TH,590,lb,590,,,catalogue p.11
+tf-catalogue,B16.5,600,22,SW,590,lb,590,,,catalogue p.11
+tf-catalogue,B16.5,600,22,LJ,670,lb,670,,,catalogue p.11
+tf-catalogue,B16.5,600,22,BL,1000,lb,1000,,,catalogue p.11
+tf-catalogue,B16.5,600,22,WN,720,lb,720,,,catalogue p.11
+tf-catalogue,B16.5,600,24,SO,876,lb,876,,,catalogue p.11
+tf-catalogue,B16.5,600,24,TH,876,lb,876,,,catalogue p.11
+tf-catalogue,B16.5,600,24,SW,876,lb,876,,,catalogue p.11
+tf-catalogue,B16.5,600,24,LJ,866,lb,866,,,catalogue p.11
+tf-catalogue,B16.5,600,24,BL,1250,lb,1250,,,catalogue p.11
+tf-catalogue,B16.5,600,24,WN,977,lb,977,,,catalogue p.11
+tf-catalogue,B16.5,900,1/2,SO,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,1/2,TH,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,1/2,SW,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,1/2,LJ,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,1/2,BL,4,lb,4,,,catalogue p.12
+tf-catalogue,B16.5,900,1/2,WN,7,lb,7,,,catalogue p.12
+tf-catalogue,B16.5,900,3/4,SO,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,3/4,TH,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,3/4,SW,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,3/4,LJ,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,3/4,BL,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,900,3/4,WN,7,lb,7,,,catalogue p.12
+tf-catalogue,B16.5,900,1,SO,7.5,lb,7.5,,,catalogue p.12
+tf-catalogue,B16.5,900,1,TH,7.5,lb,7.5,,,catalogue p.12
+tf-catalogue,B16.5,900,1,SW,7.5,lb,7.5,,,catalogue p.12
+tf-catalogue,B16.5,900,1,LJ,7.5,lb,7.5,,,catalogue p.12
+tf-catalogue,B16.5,900,1,BL,9,lb,9,,,catalogue p.12
+tf-catalogue,B16.5,900,1,WN,8.5,lb,8.5,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/4,SO,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/4,TH,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/4,SW,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/4,LJ,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/4,BL,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/4,WN,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/2,SO,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/2,TH,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/2,SW,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/2,LJ,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/2,BL,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,900,1-1/2,WN,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,900,2,SO,22,lb,22,,,catalogue p.12
+tf-catalogue,B16.5,900,2,TH,22,lb,22,,,catalogue p.12
+tf-catalogue,B16.5,900,2,SW,22,lb,22,,,catalogue p.12
+tf-catalogue,B16.5,900,2,LJ,21,lb,21,,,catalogue p.12
+tf-catalogue,B16.5,900,2,BL,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,900,2,WN,24,lb,24,,,catalogue p.12
+tf-catalogue,B16.5,900,2-1/2,SO,31,lb,31,,,catalogue p.12
+tf-catalogue,B16.5,900,2-1/2,TH,31,lb,31,,,catalogue p.12
+tf-catalogue,B16.5,900,2-1/2,SW,31,lb,31,,,catalogue p.12
+tf-catalogue,B16.5,900,2-1/2,LJ,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,900,2-1/2,BL,32,lb,32,,,catalogue p.12
+tf-catalogue,B16.5,900,2-1/2,WN,31,lb,31,,,catalogue p.12
+tf-catalogue,B16.5,900,3,SO,36,lb,36,,,catalogue p.12
+tf-catalogue,B16.5,900,3,TH,36,lb,36,,,catalogue p.12
+tf-catalogue,B16.5,900,3,SW,36,lb,36,,,catalogue p.12
+tf-catalogue,B16.5,900,3,LJ,29,lb,29,,,catalogue p.12
+tf-catalogue,B16.5,900,3,BL,35,lb,35,,,catalogue p.12
+tf-catalogue,B16.5,900,3,WN,36,lb,36,,,catalogue p.12
+tf-catalogue,B16.5,900,4,SO,53,lb,53,,,catalogue p.12
+tf-catalogue,B16.5,900,4,TH,53,lb,53,,,catalogue p.12
+tf-catalogue,B16.5,900,4,SW,53,lb,53,,,catalogue p.12
+tf-catalogue,B16.5,900,4,LJ,51,lb,51,,,catalogue p.12
+tf-catalogue,B16.5,900,4,BL,54,lb,54,,,catalogue p.12
+tf-catalogue,B16.5,900,4,WN,53,lb,53,,,catalogue p.12
+tf-catalogue,B16.5,900,5,SO,83,lb,83,,,catalogue p.12
+tf-catalogue,B16.5,900,5,TH,83,lb,83,,,catalogue p.12
+tf-catalogue,B16.5,900,5,SW,83,lb,83,,,catalogue p.12
+tf-catalogue,B16.5,900,5,LJ,81,lb,81,,,catalogue p.12
+tf-catalogue,B16.5,900,5,BL,87,lb,87,,,catalogue p.12
+tf-catalogue,B16.5,900,5,WN,86,lb,86,,,catalogue p.12
+tf-catalogue,B16.5,900,6,SO,110,lb,110,,,catalogue p.12
+tf-catalogue,B16.5,900,6,TH,110,lb,110,,,catalogue p.12
+tf-catalogue,B16.5,900,6,SW,110,lb,110,,,catalogue p.12
+tf-catalogue,B16.5,900,6,LJ,105,lb,105,,,catalogue p.12
+tf-catalogue,B16.5,900,6,BL,115,lb,115,,,catalogue p.12
+tf-catalogue,B16.5,900,6,WN,110,lb,110,,,catalogue p.12
+tf-catalogue,B16.5,900,8,SO,172,lb,172,,,catalogue p.12
+tf-catalogue,B16.5,900,8,TH,172,lb,172,,,catalogue p.12
+tf-catalogue,B16.5,900,8,SW,172,lb,172,,,catalogue p.12
+tf-catalogue,B16.5,900,8,LJ,190,lb,190,,,catalogue p.12
+tf-catalogue,B16.5,900,8,BL,200,lb,200,,,catalogue p.12
+tf-catalogue,B16.5,900,8,WN,187,lb,187,,,catalogue p.12
+tf-catalogue,B16.5,900,10,SO,245,lb,245,,,catalogue p.12
+tf-catalogue,B16.5,900,10,TH,245,lb,245,,,catalogue p.12
+tf-catalogue,B16.5,900,10,SW,245,lb,245,,,catalogue p.12
+tf-catalogue,B16.5,900,10,LJ,277,lb,277,,,catalogue p.12
+tf-catalogue,B16.5,900,10,BL,290,lb,290,,,catalogue p.12
+tf-catalogue,B16.5,900,10,WN,268,lb,268,,,catalogue p.12
+tf-catalogue,B16.5,900,12,SO,326,lb,326,,,catalogue p.12
+tf-catalogue,B16.5,900,12,TH,326,lb,326,,,catalogue p.12
+tf-catalogue,B16.5,900,12,SW,326,lb,326,,,catalogue p.12
+tf-catalogue,B16.5,900,12,LJ,371,lb,371,,,catalogue p.12
+tf-catalogue,B16.5,900,12,BL,415,lb,415,,,catalogue p.12
+tf-catalogue,B16.5,900,12,WN,372,lb,372,,,catalogue p.12
+tf-catalogue,B16.5,900,14,SO,400,lb,400,,,catalogue p.12
+tf-catalogue,B16.5,900,14,TH,400,lb,400,,,catalogue p.12
+tf-catalogue,B16.5,900,14,SW,400,lb,400,,,catalogue p.12
+tf-catalogue,B16.5,900,14,LJ,415,lb,415,,,catalogue p.12
+tf-catalogue,B16.5,900,14,BL,520,lb,520,,,catalogue p.12
+tf-catalogue,B16.5,900,14,WN,562,lb,562,,,catalogue p.12
+tf-catalogue,B16.5,900,16,SO,459,lb,459,,,catalogue p.12
+tf-catalogue,B16.5,900,16,TH,459,lb,459,,,catalogue p.12
+tf-catalogue,B16.5,900,16,SW,459,lb,459,,,catalogue p.12
+tf-catalogue,B16.5,900,16,LJ,488,lb,488,,,catalogue p.12
+tf-catalogue,B16.5,900,16,BL,619,lb,619,,,catalogue p.12
+tf-catalogue,B16.5,900,16,WN,685,lb,685,,,catalogue p.12
+tf-catalogue,B16.5,900,18,SO,647,lb,647,,,catalogue p.12
+tf-catalogue,B16.5,900,18,TH,647,lb,647,,,catalogue p.12
+tf-catalogue,B16.5,900,18,SW,647,lb,647,,,catalogue p.12
+tf-catalogue,B16.5,900,18,LJ,670,lb,670,,,catalogue p.12
+tf-catalogue,B16.5,900,18,BL,880,lb,880,,,catalogue p.12
+tf-catalogue,B16.5,900,18,WN,924,lb,924,,,catalogue p.12
+tf-catalogue,B16.5,900,20,SO,792,lb,792,,,catalogue p.12
+tf-catalogue,B16.5,900,20,TH,792,lb,792,,,catalogue p.12
+tf-catalogue,B16.5,900,20,SW,792,lb,792,,,catalogue p.12
+tf-catalogue,B16.5,900,20,LJ,868,lb,868,,,catalogue p.12
+tf-catalogue,B16.5,900,20,BL,1107,lb,1107,,,catalogue p.12
+tf-catalogue,B16.5,900,20,WN,1164,lb,1164,,,catalogue p.12
+tf-catalogue,B16.5,900,24,SO,1480,lb,1480,,,catalogue p.12
+tf-catalogue,B16.5,900,24,TH,1480,lb,1480,,,catalogue p.12
+tf-catalogue,B16.5,900,24,SW,1480,lb,1480,,,catalogue p.12
+tf-catalogue,B16.5,900,24,LJ,1659,lb,1659,,,catalogue p.12
+tf-catalogue,B16.5,900,24,BL,2099,lb,2099,,,catalogue p.12
+tf-catalogue,B16.5,900,24,WN,2107,lb,2107,,,catalogue p.12
+tf-catalogue,B16.5,1500,1/2,SO,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,1/2,TH,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,1/2,SW,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,1/2,LJ,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,1/2,BL,4,lb,4,,,catalogue p.12
+tf-catalogue,B16.5,1500,1/2,WN,7,lb,7,,,catalogue p.12
+tf-catalogue,B16.5,1500,3/4,SO,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,3/4,TH,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,3/4,SW,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,3/4,LJ,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,3/4,BL,6,lb,6,,,catalogue p.12
+tf-catalogue,B16.5,1500,3/4,WN,7,lb,7,,,catalogue p.12
+tf-catalogue,B16.5,1500,1,SO,8,lb,8,,,catalogue p.12
+tf-catalogue,B16.5,1500,1,TH,8,lb,8,,,catalogue p.12
+tf-catalogue,B16.5,1500,1,SW,8,lb,8,,,catalogue p.12
+tf-catalogue,B16.5,1500,1,LJ,8,lb,8,,,catalogue p.12
+tf-catalogue,B16.5,1500,1,BL,9,lb,9,,,catalogue p.12
+tf-catalogue,B16.5,1500,1,WN,9,lb,9,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/4,SO,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/4,TH,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/4,SW,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/4,LJ,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/4,BL,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/4,WN,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/2,SO,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/2,TH,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/2,SW,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/2,LJ,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/2,BL,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,1500,1-1/2,WN,14,lb,14,,,catalogue p.12
+tf-catalogue,B16.5,1500,2,SO,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,1500,2,TH,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,1500,2,SW,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,1500,2,LJ,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,1500,2,BL,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,1500,2,WN,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,1500,2-1/2,SO,36,lb,36,,,catalogue p.12
+tf-catalogue,B16.5,1500,2-1/2,TH,36,lb,36,,,catalogue p.12
+tf-catalogue,B16.5,1500,2-1/2,SW,36,lb,36,,,catalogue p.12
+tf-catalogue,B16.5,1500,2-1/2,LJ,35,lb,35,,,catalogue p.12
+tf-catalogue,B16.5,1500,2-1/2,BL,35,lb,35,,,catalogue p.12
+tf-catalogue,B16.5,1500,2-1/2,WN,36,lb,36,,,catalogue p.12
+tf-catalogue,B16.5,1500,3,SO,48,lb,48,,,catalogue p.12
+tf-catalogue,B16.5,1500,3,TH,48,lb,48,,,catalogue p.12
+tf-catalogue,B16.5,1500,3,SW,48,lb,48,,,catalogue p.12
+tf-catalogue,B16.5,1500,3,LJ,47,lb,47,,,catalogue p.12
+tf-catalogue,B16.5,1500,3,BL,48,lb,48,,,catalogue p.12
+tf-catalogue,B16.5,1500,3,WN,48,lb,48,,,catalogue p.12
+tf-catalogue,B16.5,1500,4,SO,73,lb,73,,,catalogue p.12
+tf-catalogue,B16.5,1500,4,TH,73,lb,73,,,catalogue p.12
+tf-catalogue,B16.5,1500,4,SW,73,lb,73,,,catalogue p.12
+tf-catalogue,B16.5,1500,4,LJ,75,lb,75,,,catalogue p.12
+tf-catalogue,B16.5,1500,4,BL,73,lb,73,,,catalogue p.12
+tf-catalogue,B16.5,1500,4,WN,73,lb,73,,,catalogue p.12
+tf-catalogue,B16.5,1500,5,SO,132,lb,132,,,catalogue p.12
+tf-catalogue,B16.5,1500,5,TH,132,lb,132,,,catalogue p.12
+tf-catalogue,B16.5,1500,5,SW,132,lb,132,,,catalogue p.12
+tf-catalogue,B16.5,1500,5,LJ,140,lb,140,,,catalogue p.12
+tf-catalogue,B16.5,1500,5,BL,140,lb,140,,,catalogue p.12
+tf-catalogue,B16.5,1500,5,WN,132,lb,132,,,catalogue p.12
+tf-catalogue,B16.5,1500,6,SO,165,lb,165,,,catalogue p.12
+tf-catalogue,B16.5,1500,6,TH,165,lb,165,,,catalogue p.12
+tf-catalogue,B16.5,1500,6,SW,165,lb,165,,,catalogue p.12
+tf-catalogue,B16.5,1500,6,LJ,170,lb,170,,,catalogue p.12
+tf-catalogue,B16.5,1500,6,BL,160,lb,160,,,catalogue p.12
+tf-catalogue,B16.5,1500,6,WN,165,lb,165,,,catalogue p.12
+tf-catalogue,B16.5,1500,8,SO,260,lb,260,,,catalogue p.12
+tf-catalogue,B16.5,1500,8,TH,260,lb,260,,,catalogue p.12
+tf-catalogue,B16.5,1500,8,SW,260,lb,260,,,catalogue p.12
+tf-catalogue,B16.5,1500,8,LJ,286,lb,286,,,catalogue p.12
+tf-catalogue,B16.5,1500,8,BL,302,lb,302,,,catalogue p.12
+tf-catalogue,B16.5,1500,8,WN,275,lb,275,,,catalogue p.12
+tf-catalogue,B16.5,1500,10,SO,436,lb,436,,,catalogue p.12
+tf-catalogue,B16.5,1500,10,TH,436,lb,436,,,catalogue p.12
+tf-catalogue,B16.5,1500,10,SW,436,lb,436,,,catalogue p.12
+tf-catalogue,B16.5,1500,10,LJ,485,lb,485,,,catalogue p.12
+tf-catalogue,B16.5,1500,10,BL,510,lb,510,,,catalogue p.12
+tf-catalogue,B16.5,1500,10,WN,455,lb,455,,,catalogue p.12
+tf-catalogue,B16.5,1500,12,SO,667,lb,667,,,catalogue p.12
+tf-catalogue,B16.5,1500,12,TH,667,lb,667,,,catalogue p.12
+tf-catalogue,B16.5,1500,12,SW,667,lb,667,,,catalogue p.12
+tf-catalogue,B16.5,1500,12,LJ,749,lb,749,,,catalogue p.12
+tf-catalogue,B16.5,1500,12,BL,775,lb,775,,,catalogue p.12
+tf-catalogue,B16.5,1500,12,WN,690,lb,690,,,catalogue p.12
+tf-catalogue,B16.5,1500,14,SO,940,lb,940,,,catalogue p.12
+tf-catalogue,B16.5,1500,14,TH,940,lb,940,,,catalogue p.12
+tf-catalogue,B16.5,1500,14,SW,940,lb,940,,,catalogue p.12
+tf-catalogue,B16.5,1500,14,LJ,890,lb,890,,,catalogue p.12
+tf-catalogue,B16.5,1500,14,BL,975,lb,975,,,catalogue p.12
+tf-catalogue,B16.5,1500,14,WN,940,lb,940,,,catalogue p.12
+tf-catalogue,B16.5,1500,16,SO,1250,lb,1250,,,catalogue p.12
+tf-catalogue,B16.5,1500,16,TH,1250,lb,1250,,,catalogue p.12
+tf-catalogue,B16.5,1500,16,SW,1250,lb,1250,,,catalogue p.12
+tf-catalogue,B16.5,1500,16,LJ,1250,lb,1250,,,catalogue p.12
+tf-catalogue,B16.5,1500,16,BL,1300,lb,1300,,,catalogue p.12
+tf-catalogue,B16.5,1500,16,WN,1250,lb,1250,,,catalogue p.12
+tf-catalogue,B16.5,1500,18,SO,1625,lb,1625,,,catalogue p.12
+tf-catalogue,B16.5,1500,18,TH,1625,lb,1625,,,catalogue p.12
+tf-catalogue,B16.5,1500,18,SW,1625,lb,1625,,,catalogue p.12
+tf-catalogue,B16.5,1500,18,LJ,1475,lb,1475,,,catalogue p.12
+tf-catalogue,B16.5,1500,18,BL,1750,lb,1750,,,catalogue p.12
+tf-catalogue,B16.5,1500,18,WN,1625,lb,1625,,,catalogue p.12
+tf-catalogue,B16.5,1500,20,SO,2050,lb,2050,,,catalogue p.12
+tf-catalogue,B16.5,1500,20,TH,2050,lb,2050,,,catalogue p.12
+tf-catalogue,B16.5,1500,20,SW,2050,lb,2050,,,catalogue p.12
+tf-catalogue,B16.5,1500,20,LJ,1775,lb,1775,,,catalogue p.12
+tf-catalogue,B16.5,1500,20,BL,2225,lb,2225,,,catalogue p.12
+tf-catalogue,B16.5,1500,20,WN,2050,lb,2050,,,catalogue p.12
+tf-catalogue,B16.5,1500,24,SO,2825,lb,2825,,,catalogue p.12
+tf-catalogue,B16.5,1500,24,TH,2825,lb,2825,,,catalogue p.12
+tf-catalogue,B16.5,1500,24,SW,2825,lb,2825,,,catalogue p.12
+tf-catalogue,B16.5,1500,24,LJ,2825,lb,2825,,,catalogue p.12
+tf-catalogue,B16.5,1500,24,BL,3625,lb,3625,,,catalogue p.12
+tf-catalogue,B16.5,1500,24,WN,3325,lb,3325,,,catalogue p.12
+tf-catalogue,B16.5,2500,1/2,TH,7,lb,7,,,catalogue p.12
+tf-catalogue,B16.5,2500,1/2,LJ,7,lb,7,,,catalogue p.12
+tf-catalogue,B16.5,2500,1/2,BL,7,lb,7,,,catalogue p.12
+tf-catalogue,B16.5,2500,1/2,WN,8,lb,8,,,catalogue p.12
+tf-catalogue,B16.5,2500,3/4,TH,9,lb,9,,,catalogue p.12
+tf-catalogue,B16.5,2500,3/4,LJ,8,lb,8,,,catalogue p.12
+tf-catalogue,B16.5,2500,3/4,BL,10,lb,10,,,catalogue p.12
+tf-catalogue,B16.5,2500,3/4,WN,9,lb,9,,,catalogue p.12
+tf-catalogue,B16.5,2500,1,TH,12,lb,12,,,catalogue p.12
+tf-catalogue,B16.5,2500,1,LJ,12,lb,12,,,catalogue p.12
+tf-catalogue,B16.5,2500,1,BL,12,lb,12,,,catalogue p.12
+tf-catalogue,B16.5,2500,1,WN,13,lb,13,,,catalogue p.12
+tf-catalogue,B16.5,2500,1-1/4,TH,18,lb,18,,,catalogue p.12
+tf-catalogue,B16.5,2500,1-1/4,LJ,17,lb,17,,,catalogue p.12
+tf-catalogue,B16.5,2500,1-1/4,BL,18,lb,18,,,catalogue p.12
+tf-catalogue,B16.5,2500,1-1/4,WN,20,lb,20,,,catalogue p.12
+tf-catalogue,B16.5,2500,1-1/2,TH,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,2500,1-1/2,LJ,24,lb,24,,,catalogue p.12
+tf-catalogue,B16.5,2500,1-1/2,BL,25,lb,25,,,catalogue p.12
+tf-catalogue,B16.5,2500,1-1/2,WN,28,lb,28,,,catalogue p.12
+tf-catalogue,B16.5,2500,2,TH,38,lb,38,,,catalogue p.12
+tf-catalogue,B16.5,2500,2,LJ,37,lb,37,,,catalogue p.12
+tf-catalogue,B16.5,2500,2,BL,39,lb,39,,,catalogue p.12
+tf-catalogue,B16.5,2500,2,WN,42,lb,42,,,catalogue p.12
+tf-catalogue,B16.5,2500,2-1/2,TH,55,lb,55,,,catalogue p.12
+tf-catalogue,B16.5,2500,2-1/2,LJ,53,lb,53,,,catalogue p.12
+tf-catalogue,B16.5,2500,2-1/2,BL,56,lb,56,,,catalogue p.12
+tf-catalogue,B16.5,2500,2-1/2,WN,52,lb,52,,,catalogue p.12
+tf-catalogue,B16.5,2500,3,TH,83,lb,83,,,catalogue p.12
+tf-catalogue,B16.5,2500,3,LJ,80,lb,80,,,catalogue p.12
+tf-catalogue,B16.5,2500,3,BL,86,lb,86,,,catalogue p.12
+tf-catalogue,B16.5,2500,3,WN,94,lb,94,,,catalogue p.12
+tf-catalogue,B16.5,2500,4,TH,127,lb,127,,,catalogue p.12
+tf-catalogue,B16.5,2500,4,LJ,122,lb,122,,,catalogue p.12
+tf-catalogue,B16.5,2500,4,BL,133,lb,133,,,catalogue p.12
+tf-catalogue,B16.5,2500,4,WN,146,lb,146,,,catalogue p.12
+tf-catalogue,B16.5,2500,5,TH,210,lb,210,,,catalogue p.12
+tf-catalogue,B16.5,2500,5,LJ,204,lb,204,,,catalogue p.12
+tf-catalogue,B16.5,2500,5,BL,223,lb,223,,,catalogue p.12
+tf-catalogue,B16.5,2500,5,WN,244,lb,244,,,catalogue p.12
+tf-catalogue,B16.5,2500,6,TH,323,lb,323,,,catalogue p.12
+tf-catalogue,B16.5,2500,6,LJ,314,lb,314,,,catalogue p.12
+tf-catalogue,B16.5,2500,6,BL,345,lb,345,,,catalogue p.12
+tf-catalogue,B16.5,2500,6,WN,378,lb,378,,,catalogue p.12
+tf-catalogue,B16.5,2500,8,TH,485,lb,485,,,catalogue p.12
+tf-catalogue,B16.5,2500,8,LJ,471,lb,471,,,catalogue p.12
+tf-catalogue,B16.5,2500,8,BL,533,lb,533,,,catalogue p.12
+tf-catalogue,B16.5,2500,8,WN,576,lb,576,,,catalogue p.12
+tf-catalogue,B16.5,2500,10,TH,925,lb,925,,,catalogue p.12
+tf-catalogue,B16.5,2500,10,LJ,897,lb,897,,,catalogue p.12
+tf-catalogue,B16.5,2500,10,BL,1025,lb,1025,,,catalogue p.12
+tf-catalogue,B16.5,2500,10,WN,1068,lb,1068,,,catalogue p.12
+tf-catalogue,B16.5,2500,12,TH,1300,lb,1300,,,catalogue p.12
+tf-catalogue,B16.5,2500,12,LJ,1262,lb,1262,,,catalogue p.12
+tf-catalogue,B16.5,2500,12,BL,1464,lb,1464,,,catalogue p.12
+tf-catalogue,B16.5,2500,12,WN,1608,lb,1608,,,catalogue p.12
+tf-catalogue,B16.47A,150,26,WN,300,lb,300,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,26,BL,702,lb,702,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,28,WN,345,lb,345,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,28,BL,833,lb,833,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,30,WN,400,lb,400,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,30,BL,982,lb,982,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,32,WN,505,lb,505,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,32,BL,1237,lb,1237,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,34,WN,540,lb,540,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,34,BL,1384,lb,1384,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,36,WN,640,lb,640,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,36,BL,1676,lb,1676,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,38,WN,,lb,,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,38,BL,,lb,,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,40,WN,775,lb,775,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,40,BL,,lb,=2040,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,42,WN,890,lb,890,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,42,BL,2381,lb,2381,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,44,WN,990,lb,990,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,44,BL,,lb,27i?,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,46,WN,1060,lb,1060,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,46,BL,2961,lb,2961,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,48,WN,1185,lb,1185,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,48,BL,3348,lb,3348,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,50,WN,1270,lb,1270,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,50,BL,3716,lb,3716,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,52,WN,1410,lb,1410,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,52,BL,4156,lb,4156,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,54,WN,1585,lb,1585,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,54,BL,4639,lb,4639,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,56,WN,1760,lb,1760,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,56,BL,5132,lb,5132,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,58,WN,1915,lb,1915,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,58,BL,5675,lb,5675,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,60,WN,2045,lb,2045,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,150,60,BL,6154,lb,6154,,,catalogue p.17 (scan text layer)
+tf-catalogue,B16.47A,300,26,WN,605,lb,605,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,26,BL,1078,lb,1078,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,28,WN,745,lb,745,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,28,BL,1315,lb,1315,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,30,WN,870,lb,870,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,30,BL,1543,lb,1543,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,32,WN,1005,lb,1005,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,32,BL,1795,lb,1795,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,34,WN,1145,lb,1145,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,34,BL,2068,lb,2068,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,36,WN,1275,lb,1275,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,36,BL,2436,lb,2436,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,38,WN,695,lb,695,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,38,BL,2001,lb,2001,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,40,WN,840,lb,840,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,40,BL,2380,lb,2380,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,42,WN,950,lb,950,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,42,BL,2688,lb,2688,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,44,WN,1055,lb,1055,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,44,BL,3079,lb,3079,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,46,WN,1235,lb,1235,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,46,BL,3499,lb,3499,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,48,WN,1380,lb,1380,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,48,BL,3896,lb,3896,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,50,WN,1530,lb,1530,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,50,BL,4442,lb,4442,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,52,WN,1660,lb,1660,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,52,BL,4906,lb,4906,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,54,WN,2050,lb,2050,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,54,BL,5684,lb,5684,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,56,WN,2155,lb,2155,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,56,BL,6098,lb,6098,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,58,WN,2270,lb,2270,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,58,BL,6669,lb,6669,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,60,WN,2470,lb,2470,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,300,60,BL,,lb,,,,catalogue p.18 (scan text layer)
+tf-catalogue,B16.47A,400,26,WN,650,lb,650,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,26,BL,1263,lb,1263,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,28,WN,785,lb,785,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,28,BL,1522,lb,1522,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,30,WN,905,lb,905,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,30,BL,1802,lb,1802,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,32,WN,1065,lb,1065,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,32,BL,2077,lb,2077,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,34,WN,1200,lb,1200,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,34,BL,2415,lb,2415,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,36,WN,1340,lb,1340,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,36,BL,2815,lb,2815,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,38,WN,935,lb,935,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,38,BL,2450,lb,2450,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,40,WN,1090,lb,1090,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,40,BL,2848,lb,2848,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,42,WN,1190,lb,1190,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,42,BL,3159,lb,3159,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,44,WN,1375,lb,1375,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,44,BL,3635,lb,3635,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,46,WN,1525,lb,1525,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,46,BL,4120,lb,4120,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,48,WN,1790,lb,1790,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,48,BL,4726,lb,4726,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,50,WN,1950,lb,1950,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,50,BL,5303,lb,5303,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,52,WN,2125,lb,2125,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,52,BL,5823,lb,5823,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,54,WN,2565,lb,2565,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,54,BL,6742,lb,6742,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,56,WN,2710,lb,2710,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,56,BL,7352,lb,7352,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,58,WN,3230,lb,3230,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,58,BL,7986,lb,7986,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,60,WN,3820,lb,3820,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,400,60,BL,9126,lb,9126,,,catalogue p.19 (scan text layer)
+tf-catalogue,B16.47A,600,26,WN,940,lb,940,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,26,BL,1759,lb,1759,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,28,WN,1060,lb,1060,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,28,BL,2061,lb,2061,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,30,WN,1210,lb,1210,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,30,BL,2423,lb,2423,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,32,WN,1375,lb,1375,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,32,BL,2856,lb,2856,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,34,WN,1540,lb,1540,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,34,BL,3237,lb,3237,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,36,WN,1705,lb,1705,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,36,BL,3802,lb,3802,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,38,WN,1470,lb,1470,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,38,BL,3404,lb,3404,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,40,WN,1630,lb,1630,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,40,BL,3838,lb,3838,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,42,WN,2030,lb,2030,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,42,BL,4585,lb,4585,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,44,WN,2160,lb,2160,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,44,BL,5105,lb,5105,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,46,WN,2410,lb,2410,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,46,BL,5758,lb,5758,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,48,WN,2855,lb,2855,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,48,BL,6737,lb,6737,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,50,WN,3330,lb,3330,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,50,BL,7695,lb,7695,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,52,WN,3560,lb,3560,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,52,BL,8426,lb,8426,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,54,WN,3920,lb,3920,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,54,BL,9333,lb,9333,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,56,WN,4280,lb,4280,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,56,BL,10529,lb,10529,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,58,WN,4640,lb,4640,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,58,BL,11414,lb,11414,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,60,WN,5000,lb,5000,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,600,60,BL,13108,lb,13108,,,catalogue p.20 (scan text layer)
+tf-catalogue,B16.47A,900,26,WN,1525,lb,1525,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,26,BL,2566,lb,2566,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,28,WN,1810,lb,1810,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,28,BL,3178,lb,3178,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,30,WN,2120,lb,2120,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,30,BL,3758,lb,3758,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,32,WN,2545,lb,2545,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,32,BL,4541,lb,4541,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,34,WN,2970,lb,2970,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,34,BL,5425,lb,5425,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,36,WN,3395,lb,3395,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,36,BL,6209,lb,6209,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,38,WN,3385,lb,3385,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,38,BL,6253,lb,6253,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,40,WN,3620,lb,3620,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,40,BL,6940,lb,6940,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,42,WN,3960,lb,3960,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,42,BL,7675,lb,7675,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,44,WN,4300,lb,4300,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,44,BL,8954,lb,8954,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,46,WN,4640,lb,4640,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,46,BL,10426,lb,10426,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,48,WN,4980,lb,4980,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47A,900,48,BL,11398,lb,11398,,,catalogue p.21 (scan text layer)
+tf-catalogue,B16.47B,75,26,WN-B,80,lb,80,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,26,BL-B,255,lb,255,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,28,WN-B,85,lb,85,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,28,BL-B,290,lb,290,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,30,WN-B,90,lb,90,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,30,BL-B,330,lb,330,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,32,WN-B,105,lb,105,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,32,BL-B,390,lb,390,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,34,WN-B,110,lb,110,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,34,BL-B,430,lb,430,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,36,WN-B,145,lb,145,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,36,BL-B,518,lb,518,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,38,WN-B,160,lb,160,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,38,BL-B,595,lb,595,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,40,WN-B,170,lb,170,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,40,BL-B,760,lb,760,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,42,WN-B,185,lb,185,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,42,BL-B,895,lb,895,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,44,WN-B,230,lb,230,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,44,BL-B,1065,lb,1065,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,46,WN-B,245,lb,245,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,46,BL-B,1185,lb,1185,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,48,WN-B,270,lb,270,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,48,BL-B,1315,lb,1315,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,50,WN-B,290,lb,290,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,50,BL-B,1505,lb,1505,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,52,WN-B,310,lb,310,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,52,BL-B,1665,lb,1665,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,54,WN-B,340,lb,340,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,54,BL-B,1840,lb,1840,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,56,WN-B,400,lb,400,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,56,BL-B,2110,lb,2110,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,58,WN-B,430,lb,430,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,58,BL-B,2300,lb,2300,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,60,WN-B,475,lb,475,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,75,60,BL-B,2500,lb,2500,,,catalogue p.22 (scan text layer)
+tf-catalogue,B16.47B,150,26,WN-B,120,lb,120,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,26,BL-B,86373,lb,86373,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,28,WN-B,140,lb,140,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,28,BL-B,454,lb,454,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,30,WN-B,150,lb,150,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,30,BL-B,543,lb,543,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,32,WN-B,170,lb,170,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,32,BL-B,648,lb,648,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,34,WN-B,210,lb,210,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,34,BL-B,783,lb,783,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,36,WN-B,240,lb,240,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,36,BL-B,8890,lb,8890,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,38,WN-B,290,lb,290,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,38,BL-B,861089,lb,861089,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,40,WN-B,310,lb,310,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,40,BL-B,,lb,124?,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,42,WN-B,345,lb,345,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,42,BL-B,1393,lb,1393,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,44,WN-B,370,lb,370,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,44,BL-B,,lb,,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,46,WN-B,435,lb,435,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,46,BL-B,1824,lb,1824,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,48,WN-B,480,lb,480,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,48,BL-B,2045,lb,2045,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,50,WN-B,520,lb,520,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,50,BL-B,2284,lb,2284,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,52,WN-B,550,lb,550,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,52,BL-B,2547,lb,2547,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,54,WN-B,620,lb,620,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,54,BL-B,2848,lb,2848,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,56,WN-B,650,lb,650,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,56,BL-B,3144,lb,3144,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,58,WN-B,780,lb,780,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,58,BL-B,3560,lb,3560,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,60,WN-B,850,lb,850,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,150,60,BL-B,3913,lb,3913,,,catalogue p.23 (scan text layer)
+tf-catalogue,B16.47B,300,26,WN-B,400,lb,400,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,26,BL-B,907,lb,907,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,28,WN-B,450,lb,450,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,28,BL-B,1023,lb,1023,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,30,WN-B,550,lb,550,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,30,BL-B,1249,lb,1249,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,32,WN-B,685,lb,685,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,32,BL-B,1556,lb,1556,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,34,WN-B,750,lb,750,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,34,BL-B,1719,lb,1719,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,36,WN-B,840,lb,840,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,36,BL-B,1921,lb,1921,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,38,WN-B,915,lb,915,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,38,BL-B,2257,lb,2257,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,40,WN-B,990,lb,990,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,40,BL-B,2549,lb,2549,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,42,WN-B,1135,lb,1135,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,42,BL-B,2876,lb,2876,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,44,WN-B,1235,lb,1235,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,44,BL-B,3304,lb,3304,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,46,WN-B,1470,lb,1470,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,46,BL-B,3766,lb,3766,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,48,WN-B,1575,lb,1575,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,48,BL-B,4183,lb,4183,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,50,WN-B,1710,lb,1710,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,50,BL-B,4629,lb,4629,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,52,WN-B,1840,lb,1840,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,52,BL-B,5096,lb,5096,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,54,WN-B,1980,lb,1980,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,54,BL-B,5678,lb,5678,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,56,WN-B,2595,lb,2595,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,56,BL-B,6642,lb,6642,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,58,WN-B,2770,lb,2770,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,58,BL-B,7347,lb,7347,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,60,WN-B,2870,lb,2870,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,300,60,BL-B,7980,lb,7980,,,catalogue p.24 (scan text layer)
+tf-catalogue,B16.47B,400,26,WN-B,360,lb,360,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,26,BL-B,874,lb,874,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,28,WN-B,450,lb,450,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,28,BL-B,1081,lb,1081,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,30,WN-B,530,lb,530,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,30,BL-B,1302,lb,1302,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,32,WN-B,635,lb,635,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,32,BL-B,1570,lb,1570,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,34,WN-B,690,lb,690,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,34,BL-B,1781,lb,1781,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,36,WN-B,855,lb,855,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,36,BL-B,2160,lb,2160,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,38,WN-B,935,lb,935,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,38,BL-B,2450,lb,2450,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,40,WN-B,1090,lb,1090,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,40,BL-B,2848,lb,2848,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,42,WN-B,1190,lb,1190,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,42,BL-B,,lb,,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,44,WN-B,1375,lb,1375,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,44,BL-B,3635,lb,3635,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,46,WN-B,1525,lb,1525,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,46,BL-B,4120,lb,4120,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,48,WN-B,1790,lb,1790,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,48,BL-B,4726,lb,4726,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,50,WN-B,1950,lb,1950,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,50,BL-B,,lb,,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,52,WN-B,2125,lb,2125,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,52,BL-B,5823,lb,5823,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,54,WN-B,2565,lb,2565,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,54,BL-B,6742,lb,6742,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,56,WN-B,2710,lb,2710,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,56,BL-B,,lb,,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,58,WN-B,3230,lb,3230,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,58,BL-B,,lb,,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,60,WN-B,3820,lb,3820,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,400,60,BL-B,9126,lb,9126,,,catalogue p.25 (scan text layer)
+tf-catalogue,B16.47B,600,26,WN-B,550,lb,550,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,26,BL-B,1194,lb,1194,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,28,WN-B,650,lb,650,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,28,BL-B,1427,lb,1427,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,30,WN-B,810,lb,810,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,30,BL-B,1802,lb,1802,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,32,WN-B,950,lb,950,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,32,BL-B,2159,lb,2159,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,34,WN-B,1205,lb,1205,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,34,BL-B,2645,lb,2645,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,36,WN-B,1340,lb,1340,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,36,BL-B,3013,lb,3013,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,38,WN-B,1470,lb,1470,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,38,BL-B,3404,lb,3404,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,40,WN-B,1630,lb,1630,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,40,BL-B,3838,lb,3838,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,42,WN-B,2030,lb,2030,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,42,BL-B,4585,lb,4585,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,44,WN-B,2160,lb,2160,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,44,BL-B,5105,lb,5105,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,46,WN-B,2410,lb,2410,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,46,BL-B,5758,lb,5758,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,48,WN-B,2855,lb,2855,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,48,BL-B,6737,lb,6737,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,50,WN-B,3330,lb,3330,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,50,BL-B,7695,lb,7695,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,52,WN-B,3560,lb,3560,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,52,BL-B,8426,lb,8426,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,54,WN-B,3920,lb,3920,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,54,BL-B,9333,lb,9333,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,56,WN-B,4280,lb,4280,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,56,BL-B,10529,lb,"10,529",,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,58,WN-B,4640,lb,4640,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,58,BL-B,11414,lb,"11,414",,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,60,WN-B,5000,lb,5000,,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,600,60,BL-B,13108,lb,"13,108",,,catalogue p.26 (scan text layer)
+tf-catalogue,B16.47B,900,26,WN-B,1050,lb,1050,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,26,BL-B,2184,lb,2184,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,28,WN-B,1520,lb,1520,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,28,BL-B,2762,lb,2762,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,30,WN-B,1820,lb,1820,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,30,BL-B,3334,lb,3334,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,32,WN-B,2065,lb,2065,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,32,BL-B,3865,lb,3865,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,34,WN-B,2450,lb,2450,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,34,BL-B,4576,lb,4576,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,36,WN-B,2520,lb,2520,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,36,BL-B,4963,lb,4963,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,38,WN-B,3385,lb,3385,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,38,BL-B,6253,lb,6253,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,40,WN-B,3620,lb,3620,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,40,BL-B,6940,lb,6940,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,42,WN-B,3960,lb,3960,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,42,BL-B,7675,lb,7675,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,44,WN-B,4300,lb,4300,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,44,BL-B,8954,lb,8954,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,46,WN-B,4640,lb,4640,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,46,BL-B,10426,lb,"10,426",,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,48,WN-B,4980,lb,4980,,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.47B,900,48,BL-B,11398,lb,"11,398",,,catalogue p.27 (scan text layer)
+tf-catalogue,B16.5,150,1/2,LWN,3,lb,3,9,0.3,catalogue p.56
+tf-catalogue,B16.5,150,3/4,LWN,5,lb,5,9,0.5,catalogue p.56
+tf-catalogue,B16.5,150,1,LWN,7,lb,7,9,0.7,catalogue p.56
+tf-catalogue,B16.5,150,1-1/4,LWN,10,lb,10,9,0.9,catalogue p.56
+tf-catalogue,B16.5,150,1-1/2,LWN,12,lb,12,9,1,catalogue p.56
+tf-catalogue,B16.5,150,2,LWN,15,lb,15,9,1.2,catalogue p.56
+tf-catalogue,B16.5,150,2-1/2,LWN,22,lb,22,9,1.7,catalogue p.56
+tf-catalogue,B16.5,150,3,LWN,25,lb,25,9,2,catalogue p.56
+tf-catalogue,B16.5,150,3-1/2,LWN,32,lb,32,9,2.6,catalogue p.56
+tf-catalogue,B16.5,150,4,LWN,47,lb,47,12,3.2,catalogue p.56
+tf-catalogue,B16.5,150,5,LWN,57,lb,57,12,3.8,catalogue p.56
+tf-catalogue,B16.5,150,6,LWN,75,lb,75,12,5.4,catalogue p.56
+tf-catalogue,B16.5,150,8,LWN,102,lb,102,12,6.9,catalogue p.56
+tf-catalogue,B16.5,150,10,LWN,143,lb,143,12,9.8,catalogue p.56
+tf-catalogue,B16.5,150,12,LWN,205,lb,205,12,14,catalogue p.56
+tf-catalogue,B16.5,150,14,LWN,211,lb,211,12,13,catalogue p.56
+tf-catalogue,B16.5,150,16,LWN,246,lb,246,12,15,catalogue p.56
+tf-catalogue,B16.5,150,18,LWN,270,lb,270,12,17,catalogue p.56
+tf-catalogue,B16.5,150,20,LWN,311,lb,311,12,19,catalogue p.56
+tf-catalogue,B16.5,150,24,LWN,423,lb,423,12,25,catalogue p.56
+tf-catalogue,B16.5,300,1/2,LWN,5,lb,5,9,0.4,catalogue p.57
+tf-catalogue,B16.5,300,3/4,LWN,9,lb,9,9,0.7,catalogue p.57
+tf-catalogue,B16.5,300,1,LWN,9,lb,9,9,0.8,catalogue p.57
+tf-catalogue,B16.5,300,1-1/4,LWN,13,lb,13,9,1,catalogue p.57
+tf-catalogue,B16.5,300,1-1/2,LWN,15,lb,15,9,1.2,catalogue p.57
+tf-catalogue,B16.5,300,2,LWN,20,lb,20,9,1.5,catalogue p.57
+tf-catalogue,B16.5,300,2-1/2,LWN,25,lb,25,9,2.1,catalogue p.57
+tf-catalogue,B16.5,300,3,LWN,35,lb,35,9,2.7,catalogue p.57
+tf-catalogue,B16.5,300,3-1/2,LWN,42,lb,42,9,3.4,catalogue p.57
+tf-catalogue,B16.5,300,4,LWN,62,lb,62,12,3.8,catalogue p.57
+tf-catalogue,B16.5,300,5,LWN,84,lb,84,12,5.3,catalogue p.57
+tf-catalogue,B16.5,300,6,LWN,105,lb,105,12,6.7,catalogue p.57
+tf-catalogue,B16.5,300,8,LWN,148,lb,148,12,9.1,catalogue p.57
+tf-catalogue,B16.5,300,10,LWN,210,lb,210,12,13,catalogue p.57
+tf-catalogue,B16.5,300,12,LWN,275,lb,275,12,16,catalogue p.57
+tf-catalogue,B16.5,300,14,LWN,324,lb,324,12,19,catalogue p.57
+tf-catalogue,B16.5,300,16,LWN,404,lb,404,12,23,catalogue p.57
+tf-catalogue,B16.5,300,18,LWN,465,lb,465,12,26,catalogue p.57
+tf-catalogue,B16.5,300,20,LWN,549,lb,549,12,30,catalogue p.57
+tf-catalogue,B16.5,300,24,LWN,778,lb,778,12,42,catalogue p.57
+tf-catalogue,B16.5,400,1/2,LWN,5,lb,5,9,0.4,catalogue p.58
+tf-catalogue,B16.5,400,3/4,LWN,8,lb,8,9,0.7,catalogue p.58
+tf-catalogue,B16.5,400,1,LWN,9,lb,9,9,0.8,catalogue p.58
+tf-catalogue,B16.5,400,1-1/4,LWN,13,lb,13,9,1,catalogue p.58
+tf-catalogue,B16.5,400,1-1/2,LWN,16,lb,16,9,1.2,catalogue p.58
+tf-catalogue,B16.5,400,2,LWN,20,lb,20,9,1.5,catalogue p.58
+tf-catalogue,B16.5,400,2-1/2,LWN,27,lb,27,9,2.1,catalogue p.58
+tf-catalogue,B16.5,400,3,LWN,36,lb,36,9,2.7,catalogue p.58
+tf-catalogue,B16.5,400,3-1/2,LWN,45,lb,45,9,3.4,catalogue p.58
+tf-catalogue,B16.5,400,4,LWN,65,lb,65,12,3.8,catalogue p.58
+tf-catalogue,B16.5,400,5,LWN,88,lb,88,12,5.3,catalogue p.58
+tf-catalogue,B16.5,400,6,LWN,110,lb,110,12,6.7,catalogue p.58
+tf-catalogue,B16.5,400,8,LWN,154,lb,154,12,9.1,catalogue p.58
+tf-catalogue,B16.5,400,10,LWN,218,lb,218,12,13,catalogue p.58
+tf-catalogue,B16.5,400,12,LWN,285,lb,285,12,16,catalogue p.58
+tf-catalogue,B16.5,400,14,LWN,336,lb,336,12,19,catalogue p.58
+tf-catalogue,B16.5,400,16,LWN,418,lb,418,12,23,catalogue p.58
+tf-catalogue,B16.5,400,18,LWN,482,lb,482,12,26,catalogue p.58
+tf-catalogue,B16.5,400,20,LWN,568,lb,568,12,30,catalogue p.58
+tf-catalogue,B16.5,400,24,LWN,804,lb,804,12,42,catalogue p.58
+tf-catalogue,B16.5,600,1/2,LWN,5,lb,5,9,0.4,catalogue p.59
+tf-catalogue,B16.5,600,3/4,LWN,8,lb,8,9,0.7,catalogue p.59
+tf-catalogue,B16.5,600,1,LWN,9,lb,9,9,0.8,catalogue p.59
+tf-catalogue,B16.5,600,1-1/4,LWN,13,lb,13,9,1,catalogue p.59
+tf-catalogue,B16.5,600,1-1/2,LWN,16,lb,16,9,1.2,catalogue p.59
+tf-catalogue,B16.5,600,2,LWN,20,lb,20,9,1.5,catalogue p.59
+tf-catalogue,B16.5,600,2-1/2,LWN,27,lb,27,9,2.1,catalogue p.59
+tf-catalogue,B16.5,600,3,LWN,36,lb,36,9,2.7,catalogue p.59
+tf-catalogue,B16.5,600,3-1/2,LWN,45,lb,45,9,3.4,catalogue p.59
+tf-catalogue,B16.5,600,4,LWN,77,lb,77,12,4.5,catalogue p.59
+tf-catalogue,B16.5,600,5,LWN,123,lb,123,12,7,catalogue p.59
+tf-catalogue,B16.5,600,6,LWN,152,lb,152,12,9,catalogue p.59
+tf-catalogue,B16.5,600,8,LWN,207,lb,207,12,11,catalogue p.59
+tf-catalogue,B16.5,600,10,LWN,324,lb,324,12,18,catalogue p.59
+tf-catalogue,B16.5,600,12,LWN,393,lb,393,12,23,catalogue p.59
+tf-catalogue,B16.5,600,14,LWN,471,lb,471,16,21,catalogue p.59
+tf-catalogue,B16.5,600,16,LWN,638,lb,638,16,28,catalogue p.59
+tf-catalogue,B16.5,600,18,LWN,731,lb,731,16,31,catalogue p.59
+tf-catalogue,B16.5,600,20,LWN,916,lb,916,16,39,catalogue p.59
+tf-catalogue,B16.5,600,24,LWN,1210,lb,1210,16,49,catalogue p.59
+tf-catalogue,B16.5,900,1/2,LWN,8,lb,8,9,0.5,catalogue p.60
+tf-catalogue,B16.5,900,3/4,LWN,10,lb,10,9,0.6,catalogue p.60
+tf-catalogue,B16.5,900,1,LWN,13,lb,13,9,0.8,catalogue p.60
+tf-catalogue,B16.5,900,1-1/4,LWN,17,lb,17,9,1,catalogue p.60
+tf-catalogue,B16.5,900,1-1/2,LWN,21,lb,21,9,1.2,catalogue p.60
+tf-catalogue,B16.5,900,2,LWN,42,lb,42,9,2.9,catalogue p.60
+tf-catalogue,B16.5,900,2-1/2,LWN,56,lb,56,9,3.9,catalogue p.60
+tf-catalogue,B16.5,900,3,LWN,51,lb,51,9,3.6,catalogue p.60
+tf-catalogue,B16.5,900,4,LWN,93,lb,93,12,5.1,catalogue p.60
+tf-catalogue,B16.5,900,5,LWN,135,lb,135,12,7,catalogue p.60
+tf-catalogue,B16.5,900,6,LWN,191,lb,191,12,11,catalogue p.60
+tf-catalogue,B16.5,900,8,LWN,297,lb,297,12,16,catalogue p.60
+tf-catalogue,B16.5,900,10,LWN,422,lb,422,12,25,catalogue p.60
+tf-catalogue,B16.5,900,12,LWN,518,lb,518,12,29,catalogue p.60
+tf-catalogue,B16.5,900,14,LWN,624,lb,624,16,26,catalogue p.60
+tf-catalogue,B16.5,900,16,LWN,750,lb,750,16,32,catalogue p.60
+tf-catalogue,B16.5,900,18,LWN,950,lb,950,16,38,catalogue p.60
+tf-catalogue,B16.5,900,20,LWN,1121,lb,1121,16,43,catalogue p.60
+tf-catalogue,B16.5,900,24,LWN,1865,lb,1865,16,65,catalogue p.60
+tf-catalogue,B16.5,1500,1/2,LWN,8,lb,8,9,0.5,catalogue p.61
+tf-catalogue,B16.5,1500,3/4,LWN,10,lb,10,9,0.6,catalogue p.61
+tf-catalogue,B16.5,1500,1,LWN,13,lb,13,9,0.8,catalogue p.61
+tf-catalogue,B16.5,1500,1-1/4,LWN,17,lb,17,9,1,catalogue p.61
+tf-catalogue,B16.5,1500,1-1/2,LWN,21,lb,21,9,1.2,catalogue p.61
+tf-catalogue,B16.5,1500,2,LWN,42,lb,42,9,2.9,catalogue p.61
+tf-catalogue,B16.5,1500,2-1/2,LWN,56,lb,56,9,3.9,catalogue p.61
+tf-catalogue,B16.5,1500,3,LWN,67,lb,67,9,4.1,catalogue p.61
+tf-catalogue,B16.5,1500,4,LWN,110,lb,110,12,5.5,catalogue p.61
+tf-catalogue,B16.5,1500,5,LWN,181,lb,181,12,7.8,catalogue p.61
+tf-catalogue,B16.5,1500,6,LWN,215,lb,215,12,10,catalogue p.61
+tf-catalogue,B16.5,1500,8,LWN,337,lb,337,12,15,catalogue p.61
+tf-catalogue,B16.5,1500,10,LWN,546,lb,546,12,25,catalogue p.61
+tf-catalogue,B16.5,1500,12,LWN,946,lb,946,16,38,catalogue p.61
+tf-catalogue,B16.5,1500,14,LWN,1116,lb,1116,16,41,catalogue p.61
+tf-catalogue,B16.5,1500,16,LWN,1371,lb,1371,16,48,catalogue p.61
+tf-catalogue,B16.5,1500,18,LWN,1674,lb,1674,16,51,catalogue p.61
+tf-catalogue,B16.5,1500,20,LWN,1943,lb,1943,16,53,catalogue p.61
+tf-catalogue,B16.5,1500,24,LWN,2936,lb,2936,16,72,catalogue p.61
+tf-catalogue,B16.5,2500,1/2,LWN,11,lb,11,9,0.7,catalogue p.62
+tf-catalogue,B16.5,2500,3/4,LWN,13,lb,13,9,0.8,catalogue p.62
+tf-catalogue,B16.5,2500,1,LWN,18,lb,18,9,0.9,catalogue p.62
+tf-catalogue,B16.5,2500,1-1/4,LWN,27,lb,27,9,1.5,catalogue p.62
+tf-catalogue,B16.5,2500,1-1/2,LWN,33,lb,33,9,1.7,catalogue p.62
+tf-catalogue,B16.5,2500,2,LWN,48,lb,48,9,2.2,catalogue p.62
+tf-catalogue,B16.5,2500,2-1/2,LWN,66,lb,66,9,3.1,catalogue p.62
+tf-catalogue,B16.5,2500,3,LWN,97,lb,97,9,4.1,catalogue p.62
+tf-catalogue,B16.5,2500,4,LWN,159,lb,159,12,5.8,catalogue p.62
+tf-catalogue,B16.5,2500,5,LWN,248,lb,248,12,8.7,catalogue p.62
+tf-catalogue,B16.5,2500,6,LWN,358,lb,358,12,11,catalogue p.62
+tf-catalogue,B16.5,2500,8,LWN,589,lb,589,16,18,catalogue p.62
+tf-catalogue,B16.5,2500,10,LWN,997,lb,997,16,26,catalogue p.62
+tf-catalogue,B16.5,2500,12,LWN,1363,lb,1363,16,35,catalogue p.62
+tf-website,B16.47A,150,26,WN,300,lb,300,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,26,BL,702,lb,702,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,28,WN,345,lb,345,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,28,BL,833,lb,833,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,30,WN,400,lb,400,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,30,BL,982,lb,982,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,32,WN,505,lb,505,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,32,BL,1237,lb,1237,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,34,WN,540,lb,540,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,34,BL,1384,lb,1384,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,36,WN,640,lb,640,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,36,BL,1676,lb,1676,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,38,WN,720,lb,720,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,38,BL,1819,lb,1819,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,40,WN,775,lb,775,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,40,BL,2040,lb,2040,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,42,WN,890,lb,890,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,42,BL,2381,lb,2381,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,44,WN,990,lb,990,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,44,BL,2717,lb,2717,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,46,WN,1060,lb,1060,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,46,BL,2961,lb,2961,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,48,WN,1185,lb,1185,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,48,BL,3348,lb,3348,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,50,WN,1270,lb,1270,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,50,BL,3716,lb,3716,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,52,WN,1410,lb,1410,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,52,BL,4156,lb,4156,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,54,WN,1585,lb,1585,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,54,BL,4639,lb,4639,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,56,WN,1760,lb,1760,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,56,BL,5132,lb,5132,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,58,WN,1915,lb,1915,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,58,BL,5675,lb,5675,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,60,WN,2045,lb,2045,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,150,60,BL,6154,lb,6154,,,tf-web-class-150-ser-a.html
+tf-website,B16.47A,300,26,WN,605,lb,605,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,26,BL,1078,lb,1078,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,28,WN,745,lb,745,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,28,BL,1315,lb,1315,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,30,WN,870,lb,870,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,30,BL,1543,lb,1543,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,32,WN,1005,lb,1005,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,32,BL,1795,lb,1795,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,34,WN,1145,lb,1145,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,34,BL,2068,lb,2068,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,36,WN,1275,lb,1275,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,36,BL,2436,lb,2436,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,38,WN,695,lb,695,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,38,BL,2001,lb,2001,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,40,WN,840,lb,840,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,40,BL,2380,lb,2380,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,42,WN,950,lb,950,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,42,BL,2688,lb,2688,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,44,WN,1055,lb,1055,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,44,BL,3079,lb,3079,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,46,WN,1235,lb,1235,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,46,BL,3499,lb,3499,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,48,WN,1380,lb,1380,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,48,BL,3896,lb,3896,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,50,WN,1530,lb,1530,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,50,BL,4442,lb,4442,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,52,WN,1660,lb,1660,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,52,BL,4906,lb,4906,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,54,WN,2050,lb,2050,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,54,BL,5684,lb,5684,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,56,WN,2155,lb,2155,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,56,BL,6098,lb,6098,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,58,WN,2270,lb,2270,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,58,BL,6669,lb,6669,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,60,WN,2470,lb,2470,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,300,60,BL,7274,lb,7274,,,tf-web-class-300-ser-a.html
+tf-website,B16.47A,400,26,WN,650,lb,650,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,26,BL,1263,lb,1263,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,28,WN,785,lb,785,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,28,BL,1522,lb,1522,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,30,WN,905,lb,905,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,30,BL,1802,lb,1802,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,32,WN,1065,lb,1065,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,32,BL,2077,lb,2077,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,34,WN,1200,lb,1200,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,34,BL,2415,lb,2415,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,36,WN,1340,lb,1340,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,36,BL,2815,lb,2815,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,38,WN,935,lb,935,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,38,BL,2450,lb,2450,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,40,WN,1090,lb,1090,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,40,BL,2848,lb,2848,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,42,WN,1190,lb,1190,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,42,BL,3159,lb,3159,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,44,WN,1375,lb,1375,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,44,BL,3635,lb,3635,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,46,WN,1525,lb,1525,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,46,BL,4120,lb,4120,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,48,WN,1790,lb,1790,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,48,BL,4726,lb,4726,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,50,WN,1950,lb,1950,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,50,BL,5303,lb,5303,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,52,WN,2125,lb,2125,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,52,BL,5823,lb,5823,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,54,WN,2565,lb,2565,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,54,BL,6742,lb,6742,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,56,WN,2710,lb,2710,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,56,BL,7352,lb,7352,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,58,WN,3230,lb,3230,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,58,BL,7986,lb,7986,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,60,WN,3820,lb,3820,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,400,60,BL,9126,lb,9126,,,tf-web-class-400-ser-a.html
+tf-website,B16.47A,600,26,WN,940,lb,940,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,26,BL,1759,lb,1759,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,28,WN,1060,lb,1060,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,28,BL,2061,lb,2061,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,30,WN,1210,lb,1210,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,30,BL,2423,lb,2423,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,32,WN,1375,lb,1375,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,32,BL,2856,lb,2856,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,34,WN,1540,lb,1540,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,34,BL,3237,lb,3237,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,36,WN,1705,lb,1705,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,36,BL,3802,lb,3802,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,38,WN,1470,lb,1470,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,38,BL,3404,lb,3404,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,40,WN,1630,lb,1630,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,40,BL,3838,lb,3838,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,42,WN,2030,lb,2030,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,42,BL,4585,lb,4585,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,44,WN,2160,lb,2160,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,44,BL,5105,lb,5105,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,46,WN,2410,lb,2410,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,46,BL,5758,lb,5758,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,48,WN,2855,lb,2855,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,48,BL,6737,lb,6737,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,50,WN,3330,lb,3330,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,50,BL,7695,lb,7695,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,52,WN,3560,lb,3560,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,52,BL,8426,lb,8426,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,54,WN,3920,lb,3920,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,54,BL,9333,lb,9333,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,56,WN,4280,lb,4280,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,56,BL,10529,lb,10529,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,58,WN,4640,lb,4640,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,58,BL,11414,lb,11414,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,60,WN,5000,lb,5000,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,600,60,BL,13108,lb,13108,,,tf-web-class-600-ser-a.html
+tf-website,B16.47A,900,26,WN,1525,lb,1525,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,26,BL,2566,lb,2566,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,28,WN,1810,lb,1810,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,28,BL,3178,lb,3178,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,30,WN,2120,lb,2120,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,30,BL,3758,lb,3758,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,32,WN,2545,lb,2545,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,32,BL,4541,lb,4541,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,34,WN,2970,lb,2970,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,34,BL,5425,lb,5425,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,36,WN,3395,lb,3395,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,36,BL,6209,lb,6209,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,38,WN,3385,lb,3385,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,38,BL,6253,lb,6253,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,40,WN,3620,lb,3620,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,40,BL,6940,lb,6940,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,42,WN,3960,lb,3960,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,42,BL,7675,lb,7675,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,44,WN,4300,lb,4300,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,44,BL,8954,lb,8954,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,46,WN,4640,lb,4640,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,46,BL,10426,lb,10426,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,48,WN,4980,lb,4980,,,tf-web-class-900-ser-a.html
+tf-website,B16.47A,900,48,BL,11398,lb,11398,,,tf-web-class-900-ser-a.html
+tf-website,B16.47B,75,26,WN-B,80,lb,80,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,26,BL-B,255,lb,255,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,28,WN-B,85,lb,85,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,28,BL-B,290,lb,290,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,30,WN-B,90,lb,90,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,30,BL-B,330,lb,330,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,32,WN-B,105,lb,105,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,32,BL-B,390,lb,390,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,34,WN-B,110,lb,110,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,34,BL-B,430,lb,430,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,36,WN-B,145,lb,145,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,36,BL-B,518,lb,518,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,38,WN-B,160,lb,160,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,38,BL-B,595,lb,595,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,40,WN-B,170,lb,170,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,40,BL-B,760,lb,760,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,42,WN-B,185,lb,185,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,42,BL-B,895,lb,895,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,44,WN-B,230,lb,230,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,44,BL-B,1065,lb,1065,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,46,WN-B,245,lb,245,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,46,BL-B,1185,lb,1185,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,48,WN-B,270,lb,270,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,48,BL-B,1315,lb,1315,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,50,WN-B,290,lb,290,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,50,BL-B,1505,lb,1505,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,52,WN-B,310,lb,310,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,52,BL-B,1665,lb,1665,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,54,WN-B,340,lb,340,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,54,BL-B,1840,lb,1840,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,56,WN-B,400,lb,400,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,56,BL-B,2110,lb,2110,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,58,WN-B,430,lb,430,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,58,BL-B,2300,lb,2300,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,60,WN-B,475,lb,475,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,75,60,BL-B,2500,lb,2500,,,tf-web-class-75-ser-b.html
+tf-website,B16.47B,150,26,WN-B,120,lb,120,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,26,BL-B,373,lb,373,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,28,WN-B,140,lb,140,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,28,BL-B,454,lb,454,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,30,WN-B,150,lb,150,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,30,BL-B,543,lb,543,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,32,WN-B,170,lb,170,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,32,BL-B,648,lb,648,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,34,WN-B,210,lb,210,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,34,BL-B,783,lb,783,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,36,WN-B,240,lb,240,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,36,BL-B,890,lb,890,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,38,WN-B,290,lb,290,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,38,BL-B,1089,lb,1089,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,40,WN-B,310,lb,310,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,40,BL-B,1247,lb,1247,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,42,WN-B,345,lb,345,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,42,BL-B,1393,lb,1393,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,44,WN-B,370,lb,370,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,44,BL-B,1579,lb,1579,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,46,WN-B,435,lb,435,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,46,BL-B,1824,lb,1824,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,48,WN-B,480,lb,480,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,48,BL-B,2045,lb,2045,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,50,WN-B,520,lb,520,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,50,BL-B,2284,lb,2284,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,52,WN-B,550,lb,550,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,52,BL-B,2547,lb,2547,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,54,WN-B,620,lb,620,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,54,BL-B,2848,lb,2848,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,56,WN-B,650,lb,650,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,56,BL-B,3144,lb,3144,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,58,WN-B,780,lb,780,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,58,BL-B,3560,lb,3560,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,60,WN-B,850,lb,850,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,150,60,BL-B,3913,lb,3913,,,tf-web-class-150-ser-b.html
+tf-website,B16.47B,300,26,WN-B,400,lb,400,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,26,BL-B,907,lb,907,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,28,WN-B,450,lb,450,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,28,BL-B,1023,lb,1023,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,30,WN-B,550,lb,550,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,30,BL-B,1249,lb,1249,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,32,WN-B,685,lb,685,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,32,BL-B,1556,lb,1556,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,34,WN-B,750,lb,750,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,34,BL-B,1719,lb,1719,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,36,WN-B,840,lb,840,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,36,BL-B,1921,lb,1921,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,38,WN-B,915,lb,915,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,38,BL-B,2257,lb,2257,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,40,WN-B,990,lb,990,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,40,BL-B,2549,lb,2549,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,42,WN-B,1135,lb,1135,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,42,BL-B,2876,lb,2876,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,44,WN-B,1235,lb,1235,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,44,BL-B,3304,lb,3304,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,46,WN-B,1470,lb,1470,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,46,BL-B,3766,lb,3766,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,48,WN-B,1575,lb,1575,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,48,BL-B,4183,lb,4183,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,50,WN-B,1710,lb,1710,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,50,BL-B,4629,lb,4629,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,52,WN-B,1840,lb,1840,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,52,BL-B,5096,lb,5096,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,54,WN-B,1980,lb,1980,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,54,BL-B,5678,lb,5678,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,56,WN-B,2595,lb,2595,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,56,BL-B,6642,lb,6642,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,58,WN-B,2770,lb,2770,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,58,BL-B,7347,lb,7347,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,60,WN-B,2870,lb,2870,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,300,60,BL-B,7980,lb,7980,,,tf-web-class-300-ser-b.html
+tf-website,B16.47B,400,26,WN-B,360,lb,360,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,26,BL-B,874,lb,874,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,28,WN-B,450,lb,450,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,28,BL-B,1081,lb,1081,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,30,WN-B,530,lb,530,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,30,BL-B,1302,lb,1302,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,32,WN-B,635,lb,635,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,32,BL-B,1570,lb,1570,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,34,WN-B,690,lb,690,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,34,BL-B,1781,lb,1781,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,36,WN-B,855,lb,855,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,36,BL-B,2160,lb,2160,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,38,WN-B,935,lb,935,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,38,BL-B,2450,lb,2450,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,40,WN-B,1090,lb,1090,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,40,BL-B,2848,lb,2848,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,42,WN-B,1190,lb,1190,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,42,BL-B,3159,lb,3159,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,44,WN-B,1375,lb,1375,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,44,BL-B,3635,lb,3635,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,46,WN-B,1525,lb,1525,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,46,BL-B,4120,lb,4120,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,48,WN-B,1790,lb,1790,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,48,BL-B,4726,lb,4726,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,50,WN-B,1950,lb,1950,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,50,BL-B,5303,lb,5303,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,52,WN-B,2125,lb,2125,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,52,BL-B,5823,lb,5823,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,54,WN-B,2565,lb,2565,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,54,BL-B,6742,lb,6742,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,56,WN-B,2710,lb,2710,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,56,BL-B,7352,lb,7352,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,58,WN-B,3230,lb,3230,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,58,BL-B,7986,lb,7986,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,60,WN-B,3820,lb,3820,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,400,60,BL-B,9126,lb,9126,,,tf-web-class-400-ser-b.html
+tf-website,B16.47B,600,26,WN-B,550,lb,550,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,26,BL-B,1194,lb,1194,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,28,WN-B,650,lb,650,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,28,BL-B,1427,lb,1427,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,30,WN-B,810,lb,810,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,30,BL-B,1802,lb,1802,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,32,WN-B,950,lb,950,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,32,BL-B,2159,lb,2159,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,34,WN-B,1205,lb,1205,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,34,BL-B,2645,lb,2645,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,36,WN-B,1340,lb,1340,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,36,BL-B,3013,lb,3013,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,38,WN-B,1470,lb,1470,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,38,BL-B,3404,lb,3404,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,40,WN-B,1630,lb,1630,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,40,BL-B,3838,lb,3838,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,42,WN-B,2030,lb,2030,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,42,BL-B,4585,lb,4585,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,44,WN-B,2160,lb,2160,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,44,BL-B,5105,lb,5105,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,46,WN-B,2410,lb,2410,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,46,BL-B,5758,lb,5758,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,48,WN-B,2855,lb,2855,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,48,BL-B,6737,lb,6737,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,50,WN-B,3330,lb,3330,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,50,BL-B,7695,lb,7695,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,52,WN-B,3560,lb,3560,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,52,BL-B,8426,lb,8426,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,54,WN-B,3920,lb,3920,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,54,BL-B,9333,lb,9333,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,56,WN-B,4280,lb,4280,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,56,BL-B,10529,lb,"10,529",,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,58,WN-B,4640,lb,4640,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,58,BL-B,11414,lb,"11,414",,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,60,WN-B,5000,lb,5000,,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,600,60,BL-B,13108,lb,"13,108",,,tf-web-class-600-ser-b.html
+tf-website,B16.47B,900,26,WN-B,1050,lb,1050,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,26,BL-B,2184,lb,2184,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,28,WN-B,1520,lb,1520,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,28,BL-B,2762,lb,2762,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,30,WN-B,1820,lb,1820,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,30,BL-B,3334,lb,3334,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,32,WN-B,2065,lb,2065,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,32,BL-B,3865,lb,3865,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,34,WN-B,2450,lb,2450,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,34,BL-B,4576,lb,4576,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,36,WN-B,2520,lb,2520,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,36,BL-B,4963,lb,4963,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,38,WN-B,3385,lb,3385,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,38,BL-B,6253,lb,6253,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,40,WN-B,3620,lb,3620,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,40,BL-B,6940,lb,6940,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,42,WN-B,3960,lb,3960,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,42,BL-B,7675,lb,7675,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,44,WN-B,4300,lb,4300,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,44,BL-B,8954,lb,8954,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,46,WN-B,4640,lb,4640,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,46,BL-B,10426,lb,"10,426",,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,48,WN-B,4980,lb,4980,,,tf-web-class-900-ser-b.html
+tf-website,B16.47B,900,48,BL-B,11398,lb,"11,398",,,tf-web-class-900-ser-b.html
+tf-website,B16.5,150,1/2,LWN,3,lb,3,9,0.3,tf-web-class-150-lwn.html
+tf-website,B16.5,150,3/4,LWN,5,lb,5,9,0.5,tf-web-class-150-lwn.html
+tf-website,B16.5,150,1,LWN,7,lb,7,9,0.7,tf-web-class-150-lwn.html
+tf-website,B16.5,150,1-1/4,LWN,10,lb,10,9,0.9,tf-web-class-150-lwn.html
+tf-website,B16.5,150,1-1/2,LWN,12,lb,12,9,1,tf-web-class-150-lwn.html
+tf-website,B16.5,150,2,LWN,15,lb,15,9,1.2,tf-web-class-150-lwn.html
+tf-website,B16.5,150,2-1/2,LWN,22,lb,22,9,1.7,tf-web-class-150-lwn.html
+tf-website,B16.5,150,3,LWN,25,lb,25,9,2,tf-web-class-150-lwn.html
+tf-website,B16.5,150,3-1/2,LWN,32,lb,32,9,2.6,tf-web-class-150-lwn.html
+tf-website,B16.5,150,4,LWN,47,lb,47,12,3.2,tf-web-class-150-lwn.html
+tf-website,B16.5,150,5,LWN,57,lb,57,12,3.8,tf-web-class-150-lwn.html
+tf-website,B16.5,150,6,LWN,75,lb,75,12,5.4,tf-web-class-150-lwn.html
+tf-website,B16.5,150,8,LWN,102,lb,102,12,6.9,tf-web-class-150-lwn.html
+tf-website,B16.5,150,10,LWN,143,lb,143,12,9.8,tf-web-class-150-lwn.html
+tf-website,B16.5,150,12,LWN,205,lb,205,12,14,tf-web-class-150-lwn.html
+tf-website,B16.5,150,14,LWN,211,lb,211,12,13,tf-web-class-150-lwn.html
+tf-website,B16.5,150,16,LWN,246,lb,246,12,15,tf-web-class-150-lwn.html
+tf-website,B16.5,150,18,LWN,270,lb,270,12,17,tf-web-class-150-lwn.html
+tf-website,B16.5,150,20,LWN,311,lb,311,12,19,tf-web-class-150-lwn.html
+tf-website,B16.5,150,24,LWN,423,lb,423,12,25,tf-web-class-150-lwn.html
+tf-website,B16.5,300,1/2,LWN,5,lb,5,9,0.4,tf-web-class-300-lwn.html
+tf-website,B16.5,300,3/4,LWN,9,lb,9,9,0.7,tf-web-class-300-lwn.html
+tf-website,B16.5,300,1,LWN,9,lb,9,9,0.8,tf-web-class-300-lwn.html
+tf-website,B16.5,300,1-1/4,LWN,13,lb,13,9,1,tf-web-class-300-lwn.html
+tf-website,B16.5,300,1-1/2,LWN,15,lb,15,9,1.2,tf-web-class-300-lwn.html
+tf-website,B16.5,300,2,LWN,20,lb,20,9,1.5,tf-web-class-300-lwn.html
+tf-website,B16.5,300,2-1/2,LWN,25,lb,25,9,2.1,tf-web-class-300-lwn.html
+tf-website,B16.5,300,3,LWN,35,lb,35,9,2.7,tf-web-class-300-lwn.html
+tf-website,B16.5,300,3-1/2,LWN,42,lb,42,9,3.4,tf-web-class-300-lwn.html
+tf-website,B16.5,300,4,LWN,62,lb,62,12,3.8,tf-web-class-300-lwn.html
+tf-website,B16.5,300,5,LWN,84,lb,84,12,5.3,tf-web-class-300-lwn.html
+tf-website,B16.5,300,6,LWN,105,lb,105,12,6.7,tf-web-class-300-lwn.html
+tf-website,B16.5,300,8,LWN,148,lb,148,12,9.1,tf-web-class-300-lwn.html
+tf-website,B16.5,300,10,LWN,210,lb,210,12,13,tf-web-class-300-lwn.html
+tf-website,B16.5,300,12,LWN,275,lb,275,12,16,tf-web-class-300-lwn.html
+tf-website,B16.5,300,14,LWN,324,lb,324,12,19,tf-web-class-300-lwn.html
+tf-website,B16.5,300,16,LWN,404,lb,404,12,23,tf-web-class-300-lwn.html
+tf-website,B16.5,300,18,LWN,465,lb,465,12,26,tf-web-class-300-lwn.html
+tf-website,B16.5,300,20,LWN,549,lb,549,12,30,tf-web-class-300-lwn.html
+tf-website,B16.5,300,24,LWN,778,lb,778,12,42,tf-web-class-300-lwn.html
+tf-website,B16.5,400,1/2,LWN,5,lb,5,9,0.4,tf-web-class-400-lwn.html
+tf-website,B16.5,400,3/4,LWN,8,lb,8,9,0.7,tf-web-class-400-lwn.html
+tf-website,B16.5,400,1,LWN,9,lb,9,9,0.8,tf-web-class-400-lwn.html
+tf-website,B16.5,400,1-1/4,LWN,13,lb,13,9,1,tf-web-class-400-lwn.html
+tf-website,B16.5,400,1-1/2,LWN,16,lb,16,9,1.2,tf-web-class-400-lwn.html
+tf-website,B16.5,400,2,LWN,20,lb,20,9,1.5,tf-web-class-400-lwn.html
+tf-website,B16.5,400,2-1/2,LWN,27,lb,27,9,2.1,tf-web-class-400-lwn.html
+tf-website,B16.5,400,3,LWN,36,lb,36,9,2.7,tf-web-class-400-lwn.html
+tf-website,B16.5,400,3-1/2,LWN,45,lb,45,9,3.4,tf-web-class-400-lwn.html
+tf-website,B16.5,400,4,LWN,65,lb,65,12,3.8,tf-web-class-400-lwn.html
+tf-website,B16.5,400,5,LWN,88,lb,88,12,5.3,tf-web-class-400-lwn.html
+tf-website,B16.5,400,6,LWN,110,lb,110,12,6.7,tf-web-class-400-lwn.html
+tf-website,B16.5,400,8,LWN,154,lb,154,12,9.1,tf-web-class-400-lwn.html
+tf-website,B16.5,400,10,LWN,218,lb,218,12,13,tf-web-class-400-lwn.html
+tf-website,B16.5,400,12,LWN,285,lb,285,12,16,tf-web-class-400-lwn.html
+tf-website,B16.5,400,14,LWN,336,lb,336,12,19,tf-web-class-400-lwn.html
+tf-website,B16.5,400,16,LWN,418,lb,418,12,23,tf-web-class-400-lwn.html
+tf-website,B16.5,400,18,LWN,482,lb,482,12,26,tf-web-class-400-lwn.html
+tf-website,B16.5,400,20,LWN,568,lb,568,12,30,tf-web-class-400-lwn.html
+tf-website,B16.5,400,24,LWN,804,lb,804,12,42,tf-web-class-400-lwn.html
+tf-website,B16.5,600,1/2,LWN,5,lb,5,9,0.4,tf-web-class-600-lwn.html
+tf-website,B16.5,600,3/4,LWN,8,lb,8,9,0.7,tf-web-class-600-lwn.html
+tf-website,B16.5,600,1,LWN,9,lb,9,9,0.8,tf-web-class-600-lwn.html
+tf-website,B16.5,600,1-1/4,LWN,13,lb,13,9,1,tf-web-class-600-lwn.html
+tf-website,B16.5,600,1-1/2,LWN,16,lb,16,9,1.2,tf-web-class-600-lwn.html
+tf-website,B16.5,600,2,LWN,20,lb,20,9,1.5,tf-web-class-600-lwn.html
+tf-website,B16.5,600,2-1/2,LWN,27,lb,27,9,2.1,tf-web-class-600-lwn.html
+tf-website,B16.5,600,3,LWN,36,lb,36,9,2.7,tf-web-class-600-lwn.html
+tf-website,B16.5,600,3-1/2,LWN,45,lb,45,9,3.4,tf-web-class-600-lwn.html
+tf-website,B16.5,600,4,LWN,77,lb,77,12,4.5,tf-web-class-600-lwn.html
+tf-website,B16.5,600,5,LWN,123,lb,123,12,7,tf-web-class-600-lwn.html
+tf-website,B16.5,600,6,LWN,152,lb,152,12,9,tf-web-class-600-lwn.html
+tf-website,B16.5,600,8,LWN,207,lb,207,12,11,tf-web-class-600-lwn.html
+tf-website,B16.5,600,10,LWN,324,lb,324,12,18,tf-web-class-600-lwn.html
+tf-website,B16.5,600,12,LWN,393,lb,393,12,23,tf-web-class-600-lwn.html
+tf-website,B16.5,600,14,LWN,471,lb,471,16,21,tf-web-class-600-lwn.html
+tf-website,B16.5,600,16,LWN,638,lb,638,16,28,tf-web-class-600-lwn.html
+tf-website,B16.5,600,18,LWN,731,lb,731,16,31,tf-web-class-600-lwn.html
+tf-website,B16.5,600,20,LWN,916,lb,916,16,39,tf-web-class-600-lwn.html
+tf-website,B16.5,600,24,LWN,1210,lb,1210,16,49,tf-web-class-600-lwn.html
+tf-website,B16.5,900,1/2,LWN,8,lb,8,9,0.5,tf-web-class-900-lwn.html
+tf-website,B16.5,900,3/4,LWN,10,lb,10,9,0.6,tf-web-class-900-lwn.html
+tf-website,B16.5,900,1,LWN,13,lb,13,9,0.8,tf-web-class-900-lwn.html
+tf-website,B16.5,900,1-1/4,LWN,17,lb,17,9,1,tf-web-class-900-lwn.html
+tf-website,B16.5,900,1-1/2,LWN,21,lb,21,9,1.2,tf-web-class-900-lwn.html
+tf-website,B16.5,900,2,LWN,42,lb,42,9,2.9,tf-web-class-900-lwn.html
+tf-website,B16.5,900,2-1/2,LWN,56,lb,56,9,3.9,tf-web-class-900-lwn.html
+tf-website,B16.5,900,3,LWN,51,lb,51,9,3.6,tf-web-class-900-lwn.html
+tf-website,B16.5,900,4,LWN,93,lb,93,12,5.1,tf-web-class-900-lwn.html
+tf-website,B16.5,900,5,LWN,135,lb,135,12,7,tf-web-class-900-lwn.html
+tf-website,B16.5,900,6,LWN,191,lb,191,12,11,tf-web-class-900-lwn.html
+tf-website,B16.5,900,8,LWN,297,lb,297,12,16,tf-web-class-900-lwn.html
+tf-website,B16.5,900,10,LWN,422,lb,422,12,25,tf-web-class-900-lwn.html
+tf-website,B16.5,900,12,LWN,518,lb,518,12,29,tf-web-class-900-lwn.html
+tf-website,B16.5,900,14,LWN,624,lb,624,16,26,tf-web-class-900-lwn.html
+tf-website,B16.5,900,16,LWN,750,lb,750,16,32,tf-web-class-900-lwn.html
+tf-website,B16.5,900,18,LWN,950,lb,950,16,38,tf-web-class-900-lwn.html
+tf-website,B16.5,900,20,LWN,1121,lb,1121,16,43,tf-web-class-900-lwn.html
+tf-website,B16.5,900,24,LWN,1865,lb,1865,16,65,tf-web-class-900-lwn.html
+tf-website,B16.5,1500,1/2,LWN,8,lb,8,9,0.5,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,3/4,LWN,10,lb,10,9,0.6,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,1,LWN,13,lb,13,9,0.8,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,1-1/4,LWN,17,lb,17,9,1,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,1-1/2,LWN,21,lb,21,9,1.2,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,2,LWN,42,lb,42,9,2.9,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,2-1/2,LWN,56,lb,56,9,3.9,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,3,LWN,67,lb,67,9,4.1,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,4,LWN,110,lb,110,12,5.5,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,5,LWN,181,lb,181,12,7.8,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,6,LWN,215,lb,215,12,10,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,8,LWN,337,lb,337,12,15,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,10,LWN,546,lb,546,12,25,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,12,LWN,946,lb,946,16,38,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,14,LWN,1116,lb,1116,16,41,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,16,LWN,1371,lb,1371,16,48,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,18,LWN,1674,lb,1674,16,51,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,20,LWN,1943,lb,1943,16,53,tf-web-class-1500-lwn.html
+tf-website,B16.5,1500,24,LWN,2936,lb,2936,16,72,tf-web-class-1500-lwn.html
+tf-website,B16.5,2500,1/2,LWN,11,lb,11,9,0.7,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,3/4,LWN,13,lb,13,9,0.8,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,1,LWN,18,lb,18,9,0.9,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,1-1/4,LWN,27,lb,27,9,1.5,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,1-1/2,LWN,33,lb,33,9,1.7,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,2,LWN,48,lb,48,9,2.2,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,2-1/2,LWN,66,lb,66,9,3.1,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,3,LWN,97,lb,97,9,4.1,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,4,LWN,159,lb,159,12,5.8,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,5,LWN,248,lb,248,12,8.7,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,6,LWN,358,lb,358,12,11,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,8,LWN,589,lb,589,16,18,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,10,LWN,997,lb,997,16,26,tf-web-class-2500-lwn.html
+tf-website,B16.5,2500,12,LWN,1363,lb,1363,16,35,tf-web-class-2500-lwn.html
+wermac,B16.5,150,1/2,SO,0.5,kg,0.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1/2,TH,0.5,kg,0.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1/2,SW,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1/2,LJ,0.5,kg,0.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1/2,BL,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1/2,WN,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3/4,SO,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3/4,TH,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3/4,SW,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3/4,LJ,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3/4,BL,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3/4,WN,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1,SO,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1,TH,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1,SW,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1,LJ,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1,BL,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1,WN,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/4,SO,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/4,TH,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/4,SW,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/4,LJ,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/4,BL,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/4,WN,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/2,SO,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/2,TH,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/2,SW,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/2,LJ,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/2,BL,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,1-1/2,WN,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2,SO,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2,TH,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2,SW,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2,LJ,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2,BL,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2,WN,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2-1/2,SO,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2-1/2,TH,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2-1/2,SW,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2-1/2,LJ,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2-1/2,BL,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,2-1/2,WN,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3,SO,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3,TH,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3,SW,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3,LJ,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3,BL,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3,WN,5.2,kg,5.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3-1/2,SO,4,kg,4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3-1/2,TH,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3-1/2,SW,4,kg,4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3-1/2,LJ,4,kg,4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3-1/2,BL,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,3-1/2,WN,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,4,SO,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,4,TH,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,4,SW,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,4,LJ,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,4,BL,7.7,kg,7.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,4,WN,7.4,kg,7.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,5,SO,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,5,TH,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,5,SW,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,5,LJ,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,5,BL,9,kg,9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,5,WN,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,6,SO,8.6,kg,8.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,6,TH,8.6,kg,8.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,6,SW,8.6,kg,8.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,6,LJ,8.6,kg,8.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,6,BL,12.2,kg,12.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,6,WN,11.7,kg,11.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,8,SO,13.5,kg,13.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,8,TH,13.5,kg,13.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,8,SW,13.5,kg,13.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,8,LJ,13.5,kg,13.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,8,BL,21.2,kg,21.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,8,WN,18.9,kg,18.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,10,SO,19.4,kg,19.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,10,TH,19.4,kg,19.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,10,SW,19.4,kg,19.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,10,LJ,19.4,kg,19.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,10,BL,31.5,kg,31.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,10,WN,24.3,kg,24.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,12,SO,28.8,kg,28.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,12,TH,28.8,kg,28.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,12,SW,28.8,kg,28.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,12,LJ,28.8,kg,28.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,12,BL,55.4,kg,55.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,12,WN,39.6,kg,39.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,14,SO,40.5,kg,40.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,14,TH,40.5,kg,40.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,14,SW,40.5,kg,40.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,14,LJ,47.3,kg,47.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,14,BL,63,kg,63,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,14,WN,51.3,kg,51.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,16,SO,47.7,kg,47.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,16,TH,44.1,kg,44.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,16,SW,44.1,kg,44.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,16,LJ,63,kg,63,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,16,BL,81,kg,81,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,16,WN,63,kg,63,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,18,SO,58.5,kg,58.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,18,TH,58.5,kg,58.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,18,SW,58.5,kg,58.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,18,LJ,72,kg,72,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,18,BL,99,kg,99,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,18,WN,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,20,SO,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,20,TH,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,20,SW,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,20,LJ,87.8,kg,87.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,20,BL,128.3,kg,128.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,20,WN,88.7,kg,88.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,22,SO,83.3,kg,83.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,22,TH,83.3,kg,83.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,22,SW,83.3,kg,83.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,22,LJ,110.3,kg,110.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,22,BL,159.8,kg,159.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,22,WN,101.3,kg,101.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,24,SO,99,kg,99,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,24,TH,99,kg,99,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,24,SW,99,kg,99,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,24,LJ,123.8,kg,123.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,24,BL,193.5,kg,193.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,150,24,WN,120.6,kg,120.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1/2,SO,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1/2,TH,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1/2,SW,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1/2,LJ,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1/2,BL,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1/2,WN,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3/4,SO,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3/4,TH,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3/4,SW,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3/4,LJ,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3/4,BL,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3/4,WN,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1,SO,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1,TH,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1,SW,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1,LJ,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1,BL,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1,WN,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/4,SO,2,kg,2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/4,TH,2,kg,2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/4,SW,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/4,LJ,2.1,kg,2.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/4,BL,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/4,WN,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/2,SO,2.9,kg,2.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/2,TH,2.9,kg,2.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/2,SW,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/2,LJ,2.9,kg,2.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/2,BL,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,1-1/2,WN,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2,SO,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2,TH,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2,SW,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2,LJ,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2,BL,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2,WN,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2-1/2,SO,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2-1/2,TH,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2-1/2,SW,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2-1/2,LJ,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2-1/2,BL,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,2-1/2,WN,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3,SO,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3,TH,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3,SW,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3,LJ,6.5,kg,6.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3,BL,7.2,kg,7.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3,WN,8.1,kg,8.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3-1/2,SO,7.7,kg,7.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3-1/2,TH,7.7,kg,7.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3-1/2,SW,7.7,kg,7.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3-1/2,LJ,7.7,kg,7.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3-1/2,BL,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,3-1/2,WN,9,kg,9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,4,SO,10.6,kg,10.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,4,TH,10.8,kg,10.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,4,SW,9.9,kg,9.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,4,LJ,10.8,kg,10.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,4,BL,12.6,kg,12.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,4,WN,11.9,kg,11.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,5,SO,13,kg,13.0,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,5,TH,13.9,kg,13.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,5,SW,12.6,kg,12.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,5,LJ,12.6,kg,12.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,5,BL,16.7,kg,16.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,5,WN,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,6,SO,17.6,kg,17.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,6,TH,17.6,kg,17.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,6,SW,17.6,kg,17.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,6,LJ,17.6,kg,17.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,6,BL,22.5,kg,22.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,6,WN,20.3,kg,20.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,8,SO,26.1,kg,26.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,8,TH,26.1,kg,26.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,8,SW,26.1,kg,26.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,8,LJ,26.1,kg,26.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,8,BL,36.5,kg,36.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,8,WN,31.1,kg,31.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,10,SO,36.5,kg,36.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,10,TH,36.5,kg,36.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,10,SW,36.5,kg,36.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,10,LJ,40,kg,40,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,10,BL,55.8,kg,55.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,10,WN,45,kg,45,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,12,SO,51.8,kg,51.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,12,TH,51.8,kg,51.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,12,SW,51.8,kg,51.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,12,LJ,63,kg,63,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,12,BL,83.3,kg,83.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,12,WN,63.9,kg,63.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,14,SO,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,14,TH,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,14,SW,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,14,LJ,85.5,kg,85.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,14,BL,112.5,kg,112.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,14,WN,92.7,kg,92.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,16,SO,94.5,kg,94.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,16,TH,99,kg,99,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,16,SW,85.5,kg,85.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,16,LJ,105.3,kg,105.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,16,BL,141.8,kg,141.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,16,WN,112.5,kg,112.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,18,SO,113.9,kg,113.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,18,TH,126,kg,126,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,18,SW,112.5,kg,112.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,18,LJ,137.3,kg,137.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,18,BL,186.3,kg,186.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,18,WN,144,kg,144,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,20,SO,141.8,kg,141.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,20,TH,146.3,kg,146.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,20,SW,141.8,kg,141.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,20,LJ,168.8,kg,168.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,20,BL,231.8,kg,231.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,20,WN,180,kg,180,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,22,SO,166.5,kg,166.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,22,TH,166.5,kg,166.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,22,SW,166.5,kg,166.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,22,LJ,195.8,kg,195.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,22,BL,288,kg,288,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,22,WN,209.3,kg,209.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,24,SO,220.5,kg,220.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,24,TH,220.5,kg,220.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,24,SW,213.8,kg,213.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,24,LJ,247.5,kg,247.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,24,BL,360,kg,360,,,wermac-weightchart-b16.5.html
+wermac,B16.5,300,24,WN,261,kg,261,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1/2,SO,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1/2,TH,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1/2,SW,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1/2,LJ,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1/2,BL,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1/2,WN,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3/4,SO,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3/4,TH,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3/4,SW,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3/4,LJ,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3/4,BL,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3/4,WN,1.6,kg,1.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1,SO,1.6,kg,1.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1,TH,1.6,kg,1.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1,SW,1.6,kg,1.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1,LJ,1.6,kg,1.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1,BL,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1,WN,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/4,SO,2,kg,2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/4,TH,2,kg,2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/4,SW,2,kg,2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/4,LJ,2,kg,2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/4,BL,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/4,WN,2,kg,2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/2,SO,2.9,kg,2.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/2,TH,2.9,kg,2.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/2,SW,2.9,kg,2.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/2,LJ,2.9,kg,2.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/2,BL,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,1-1/2,WN,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2,SO,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2,TH,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2,SW,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2,LJ,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2,BL,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2,WN,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2-1/2,SO,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2-1/2,TH,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2-1/2,SW,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2-1/2,LJ,4,kg,4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2-1/2,BL,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,2-1/2,WN,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3,SO,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3,TH,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3,SW,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3,LJ,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3,BL,9,kg,9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3,WN,8.1,kg,8.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3-1/2,SO,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3-1/2,TH,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3-1/2,SW,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3-1/2,LJ,9,kg,9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3-1/2,BL,13,kg,13,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,3-1/2,WN,11.7,kg,11.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,4,SO,11.7,kg,11.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,4,TH,11.7,kg,11.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,4,SW,11.7,kg,11.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,4,LJ,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,4,BL,14.9,kg,14.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,4,WN,15.8,kg,15.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,5,SO,13.9,kg,13.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,5,TH,13.9,kg,13.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,5,SW,13.9,kg,13.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,5,LJ,13,kg,13.0,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,5,BL,19.8,kg,19.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,5,WN,19.4,kg,19.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,6,SO,19.8,kg,19.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,6,TH,19.8,kg,19.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,6,SW,19.8,kg,19.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,6,LJ,18.9,kg,18.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,6,BL,27.5,kg,27.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,6,WN,25.7,kg,25.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,8,SO,30.2,kg,30.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,8,TH,30.2,kg,30.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,8,SW,30.2,kg,30.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,8,LJ,28.8,kg,28.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,8,BL,45,kg,45,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,8,WN,40.1,kg,40.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,10,SO,40,kg,40,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,10,TH,40,kg,40,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,10,SW,40,kg,40,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,10,LJ,49.5,kg,49.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,10,BL,69.8,kg,69.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,10,WN,56.3,kg,56.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,12,SO,58.5,kg,58.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,12,TH,58.5,kg,58.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,12,SW,58.5,kg,58.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,12,LJ,68.4,kg,68.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,12,BL,101.7,kg,101.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,12,WN,78.8,kg,78.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,14,SO,85,kg,85,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,14,TH,85,kg,85,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,14,SW,85,kg,85,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,14,LJ,94.5,kg,94.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,14,BL,139.5,kg,139.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,14,WN,104.9,kg,104.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,16,SO,113.9,kg,113.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,16,TH,113.9,kg,113.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,16,SW,113.9,kg,113.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,16,LJ,126,kg,126,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,16,BL,179.1,kg,179.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,16,WN,132.8,kg,132.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,18,SO,139.5,kg,139.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,18,TH,139.5,kg,139.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,18,SW,139.5,kg,139.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,18,LJ,155.3,kg,155.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,18,BL,225.9,kg,225.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,18,WN,162,kg,162,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,20,SO,170.1,kg,170.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,20,TH,170.1,kg,170.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,20,SW,170.1,kg,170.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,20,LJ,189,kg,189,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,20,BL,279.5,kg,279.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,20,WN,200.3,kg,200.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,22,SO,182.3,kg,182.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,22,TH,182.3,kg,182.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,22,SW,182.3,kg,182.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,22,LJ,204.8,kg,204.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,22,BL,324,kg,324,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,22,WN,227.3,kg,227.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,24,SO,242.6,kg,242.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,24,TH,242.6,kg,242.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,24,SW,242.6,kg,242.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,24,LJ,276.8,kg,276.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,24,BL,421.2,kg,421.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,400,24,WN,288,kg,288,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1/2,SO,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1/2,TH,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1/2,SW,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1/2,LJ,0.9,kg,0.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1/2,BL,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1/2,WN,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3/4,SO,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3/4,TH,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3/4,SW,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3/4,LJ,1.4,kg,1.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3/4,BL,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3/4,WN,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1,SO,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1,TH,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1,SW,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1,LJ,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1,BL,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1,WN,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/4,SO,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/4,TH,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/4,SW,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/4,LJ,2.3,kg,2.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/4,BL,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/4,WN,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/2,SO,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/2,TH,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/2,SW,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/2,LJ,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/2,BL,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,1-1/2,WN,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2,SO,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2,TH,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2,SW,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2,LJ,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2,BL,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2,WN,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2-1/2,SO,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2-1/2,TH,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2-1/2,SW,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2-1/2,LJ,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2-1/2,BL,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,2-1/2,WN,8.1,kg,8.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3,SO,7.2,kg,7.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3,TH,7.2,kg,7.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3,SW,7.2,kg,7.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3,LJ,6.8,kg,6.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3,BL,9,kg,9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3,WN,10.4,kg,10.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3-1/2,SO,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3-1/2,TH,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3-1/2,SW,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3-1/2,LJ,9,kg,9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3-1/2,BL,13,kg,13,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,3-1/2,WN,11.7,kg,11.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,4,SO,16.7,kg,16.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,4,TH,16.7,kg,16.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,4,SW,16.7,kg,16.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,4,LJ,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,4,BL,18.5,kg,18.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,4,WN,18.9,kg,18.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,5,SO,28.4,kg,28.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,5,TH,28.4,kg,28.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,5,SW,28.4,kg,28.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,5,LJ,28.4,kg,28.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,5,BL,30.6,kg,30.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,5,WN,30.6,kg,30.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,6,SO,36,kg,36,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,6,TH,36,kg,36,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,6,SW,36,kg,36,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,6,LJ,35.1,kg,35.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,6,BL,38.7,kg,38.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,6,WN,36.5,kg,36.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,8,SO,51.8,kg,51.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,8,TH,51.8,kg,51.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,8,SW,51.8,kg,51.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,8,LJ,50.4,kg,50.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,8,BL,63,kg,63,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,8,WN,54,kg,54,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,10,SO,79.7,kg,79.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,10,TH,79.7,kg,79.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,10,SW,79.7,kg,79.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,10,LJ,87.8,kg,87.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,10,BL,103,kg,103,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,10,WN,85.5,kg,85.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,12,SO,96.8,kg,96.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,12,TH,96.8,kg,96.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,12,SW,96.8,kg,96.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,12,LJ,108,kg,108,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,12,BL,132.8,kg,132.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,12,WN,101.7,kg,101.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,14,SO,116.6,kg,116.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,14,TH,116.6,kg,116.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,14,SW,116.6,kg,116.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,14,LJ,130.5,kg,130.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,14,BL,170.1,kg,170.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,14,WN,156.2,kg,156.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,16,SO,164.7,kg,164.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,16,TH,164.7,kg,164.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,16,SW,164.7,kg,164.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,16,LJ,180,kg,180,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,16,BL,237.2,kg,237.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,16,WN,216.5,kg,216.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,18,SO,214.2,kg,214.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,18,TH,214.2,kg,214.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,18,SW,214.2,kg,214.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,18,LJ,211.1,kg,211.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,18,BL,299.3,kg,299.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,18,WN,249.8,kg,249.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,20,SO,275.4,kg,275.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,20,TH,275.4,kg,275.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,20,SW,275.4,kg,275.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,20,LJ,271.8,kg,271.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,20,BL,384.8,kg,384.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,20,WN,310.5,kg,310.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,22,SO,265.5,kg,265.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,22,TH,265.5,kg,265.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,22,SW,265.5,kg,265.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,22,LJ,301.5,kg,301.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,22,BL,450,kg,450,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,22,WN,324,kg,324,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,24,SO,394.2,kg,394.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,24,TH,394.2,kg,394.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,24,SW,394.2,kg,394.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,24,LJ,389.7,kg,389.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,24,BL,562.5,kg,562.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,600,24,WN,439.7,kg,439.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1/2,SO,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1/2,TH,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1/2,SW,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1/2,LJ,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1/2,BL,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1/2,WN,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3/4,SO,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3/4,TH,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3/4,SW,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3/4,LJ,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3/4,BL,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3/4,WN,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1,SO,3.4,kg,3.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1,TH,3.4,kg,3.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1,SW,3.4,kg,3.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1,LJ,3.4,kg,3.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1,BL,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1,WN,3.8,kg,3.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/4,SO,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/4,TH,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/4,SW,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/4,LJ,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/4,BL,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/4,WN,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/2,SO,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/2,TH,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/2,SW,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/2,LJ,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/2,BL,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,1-1/2,WN,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2,SO,9.9,kg,9.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2,TH,9.9,kg,9.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2,SW,9.9,kg,9.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2,LJ,9.5,kg,9.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2,BL,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2,WN,10.8,kg,10.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2-1/2,SO,13.9,kg,13.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2-1/2,TH,13.9,kg,13.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2-1/2,SW,13.9,kg,13.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2-1/2,LJ,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2-1/2,BL,14.4,kg,14.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,2-1/2,WN,13.9,kg,13.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3,SO,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3,TH,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3,SW,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3,LJ,13,kg,13.0,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3,BL,15.8,kg,15.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,3,WN,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,4,SO,23.9,kg,23.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,4,TH,23.9,kg,23.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,4,SW,23.9,kg,23.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,4,LJ,22,kg,22,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,4,BL,24.3,kg,24.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,4,WN,23.9,kg,23.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,5,SO,37.4,kg,37.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,5,TH,37.4,kg,37.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,5,SW,37.4,kg,37.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,5,LJ,36.5,kg,36.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,5,BL,39.2,kg,39.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,5,WN,38.7,kg,38.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,6,SO,49.5,kg,49.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,6,TH,49.5,kg,49.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,6,SW,49.5,kg,49.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,6,LJ,47.3,kg,47.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,6,BL,51.8,kg,51.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,6,WN,49.5,kg,49.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,8,SO,77.4,kg,77.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,8,TH,77.4,kg,77.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,8,SW,77.4,kg,77.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,8,LJ,85.5,kg,85.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,8,BL,90,kg,90,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,8,WN,84.2,kg,84.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,10,SO,110.3,kg,110.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,10,TH,110.3,kg,110.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,10,SW,110.3,kg,110.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,10,LJ,124.7,kg,124.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,10,BL,130.5,kg,130.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,10,WN,120.6,kg,120.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,12,SO,146.7,kg,146.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,12,TH,146.7,kg,146.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,12,SW,146.7,kg,146.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,12,LJ,166,kg,166,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,12,BL,186.8,kg,186.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,12,WN,167.4,kg,167.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,14,SO,180,kg,180,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,14,TH,180,kg,180,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,14,SW,180,kg,180,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,14,LJ,186.8,kg,186.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,14,BL,234,kg,234,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,14,WN,252.9,kg,252.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,16,SO,206.6,kg,206.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,16,TH,206.6,kg,206.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,16,SW,206.6,kg,206.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,16,LJ,219.6,kg,219.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,16,BL,278.6,kg,278.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,16,WN,308.3,kg,308.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,18,SO,291.2,kg,291.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,18,TH,291.2,kg,291.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,18,SW,291.2,kg,291.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,18,LJ,301.5,kg,301.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,18,BL,396,kg,396,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,18,WN,415.8,kg,415.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,20,SO,356.4,kg,356.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,20,TH,356.4,kg,356.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,20,SW,356.4,kg,356.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,20,LJ,390.6,kg,390.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,20,BL,498.2,kg,498.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,20,WN,523.8,kg,523.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,24,SO,666,kg,666,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,24,TH,666,kg,666,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,24,SW,666,kg,666,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,24,LJ,746.6,kg,746.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,24,BL,944.6,kg,944.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,900,24,WN,948.2,kg,948.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1/2,SO,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1/2,TH,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1/2,SW,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1/2,LJ,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1/2,BL,1.8,kg,1.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1/2,WN,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3/4,SO,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3/4,TH,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3/4,SW,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3/4,LJ,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3/4,BL,2.7,kg,2.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3/4,WN,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1,SO,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1,TH,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1,SW,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1,LJ,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1,BL,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1,WN,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/4,SO,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/4,TH,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/4,SW,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/4,LJ,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/4,BL,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/4,WN,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/2,SO,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/2,TH,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/2,SW,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/2,LJ,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/2,BL,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,1-1/2,WN,6.3,kg,6.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2,SO,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2,TH,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2,SW,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2,LJ,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2,BL,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2,WN,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2-1/2,SO,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2-1/2,TH,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2-1/2,SW,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2-1/2,LJ,15.8,kg,15.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2-1/2,BL,15.8,kg,15.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,2-1/2,WN,16.2,kg,16.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3,SO,21.6,kg,21.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3,TH,21.6,kg,21.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3,SW,21.6,kg,21.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3,LJ,21.2,kg,21.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3,BL,21.6,kg,21.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,3,WN,21.6,kg,21.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,4,SO,32.9,kg,32.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,4,TH,32.9,kg,32.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,4,SW,32.9,kg,32.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,4,LJ,33.8,kg,33.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,4,BL,32.9,kg,32.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,4,WN,32.9,kg,32.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,5,SO,59.4,kg,59.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,5,TH,59.4,kg,59.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,5,SW,59.4,kg,59.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,5,LJ,63,kg,63,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,5,BL,63,kg,63,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,5,WN,59.4,kg,59.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,6,SO,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,6,TH,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,6,SW,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,6,LJ,76.5,kg,76.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,6,BL,72,kg,72,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,6,WN,74.3,kg,74.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,8,SO,117,kg,117,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,8,TH,117,kg,117,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,8,SW,117,kg,117,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,8,LJ,128.7,kg,128.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,8,BL,135.9,kg,135.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,8,WN,123.8,kg,123.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,10,SO,196.2,kg,196.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,10,TH,196.2,kg,196.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,10,SW,196.2,kg,196.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,10,LJ,218.3,kg,218.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,10,BL,229.5,kg,229.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,10,WN,204.8,kg,204.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,12,SO,300.2,kg,300.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,12,TH,300.2,kg,300.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,12,SW,300.2,kg,300.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,12,LJ,337.1,kg,337.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,12,BL,348.8,kg,348.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,12,WN,310.5,kg,310.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,14,SO,423,kg,423,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,14,TH,423,kg,423,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,14,SW,423,kg,423,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,14,LJ,400.5,kg,400.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,14,BL,438.8,kg,438.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,14,WN,423,kg,423,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,16,SO,562.5,kg,562.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,16,TH,562.5,kg,562.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,16,SW,562.5,kg,562.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,16,LJ,562.5,kg,562.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,16,BL,585,kg,585,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,16,WN,562.5,kg,562.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,18,SO,731.3,kg,731.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,18,TH,731.3,kg,731.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,18,SW,731.3,kg,731.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,18,LJ,663.8,kg,663.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,18,BL,787.5,kg,787.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,18,WN,731.3,kg,731.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,20,SO,922.5,kg,922.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,20,TH,922.5,kg,922.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,20,SW,922.5,kg,922.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,20,LJ,798.8,kg,798.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,20,BL,1001,kg,1001,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,20,WN,922.5,kg,922.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,24,SO,1271,kg,1271,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,24,TH,1271,kg,1271,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,24,SW,1271,kg,1271,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,24,LJ,1271,kg,1271,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,24,BL,1631,kg,1631,,,wermac-weightchart-b16.5.html
+wermac,B16.5,1500,24,WN,1496,kg,1496,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1/2,TH,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1/2,LJ,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1/2,BL,3.2,kg,3.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1/2,WN,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,3/4,TH,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,3/4,LJ,3.6,kg,3.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,3/4,BL,4.5,kg,4.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,3/4,WN,4.1,kg,4.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1,TH,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1,LJ,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1,BL,5.4,kg,5.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1,WN,5.9,kg,5.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1-1/4,TH,8.1,kg,8.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1-1/4,LJ,7.7,kg,7.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1-1/4,BL,8.1,kg,8.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1-1/4,WN,9,kg,9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1-1/2,TH,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1-1/2,LJ,10.8,kg,10.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1-1/2,BL,11.3,kg,11.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,1-1/2,WN,12.6,kg,12.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,2,TH,17.1,kg,17.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,2,LJ,16.7,kg,16.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,2,BL,17.6,kg,17.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,2,WN,18.9,kg,18.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,2-1/2,TH,24.8,kg,24.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,2-1/2,LJ,23.9,kg,23.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,2-1/2,BL,25.2,kg,25.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,2-1/2,WN,23.4,kg,23.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,3,TH,37.4,kg,37.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,3,LJ,36,kg,36,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,3,BL,38.7,kg,38.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,3,WN,42.3,kg,42.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,4,TH,57.2,kg,57.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,4,LJ,54.9,kg,54.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,4,BL,59.9,kg,59.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,4,WN,65.7,kg,65.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,5,TH,94.5,kg,94.5,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,5,LJ,91.8,kg,91.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,5,BL,100.4,kg,100.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,5,WN,109.8,kg,109.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,6,TH,145.4,kg,145.4,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,6,LJ,141.3,kg,141.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,6,BL,155.3,kg,155.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,6,WN,170.1,kg,170.1,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,8,TH,218.3,kg,218.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,8,LJ,211.9,kg,211.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,8,BL,239.8,kg,239.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,8,WN,259.2,kg,259.2,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,10,TH,416.3,kg,416.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,10,LJ,403.7,kg,403.7,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,10,BL,461.3,kg,461.3,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,10,WN,480.6,kg,480.6,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,12,TH,585,kg,585,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,12,LJ,567.9,kg,567.9,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,12,BL,658.8,kg,658.8,,,wermac-weightchart-b16.5.html
+wermac,B16.5,2500,12,WN,723.6,kg,723.6,,,wermac-weightchart-b16.5.html
