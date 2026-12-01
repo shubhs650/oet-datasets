@@ -1,0 +1,25 @@
+kind,subject,id,aliases,form,density,note
+family,Carbon steel,cs,CS,,prd:0,
+family,LTCS,ltcs,LTCS; Low-temperature carbon steel,,prd:0,
+family,Low-alloy Cr-Mo,crmo,Cr-Mo; CrMo,,prd:0,
+family,Stainless 304 type,ss304,SS304; SS304L; SS 304/304L,,prd:0,
+family,Stainless 316 type,ss316,SS316; SS316L; SS 316/316L,,prd:0,
+family,Stainless 321/347,ss321-347,SS321; SS347,,prd:0,
+family,Duplex / super-duplex,duplex,Duplex; Super duplex; DSS; SDSS,,prd:0,
+family,Nickel alloys,nickel,,,,PRD gives a range per spec; each spec carries its own density
+family,Titanium,titanium,Ti,,prd:0,
+family,Copper alloys,copper,,,,PRD gives a range; each spec carries its own density
+family,Aluminium,aluminium,Aluminum; Al,,prd:0,
+family,Cast iron / castings,castings,,,prd:0,PRD prints '7850 / 7200': 7850 is the cast-steel family default; 7200 goes to the Cast iron spec
+expand,Nickel alloys,,,plate; forging; pipe; tube,,PRD: 'SB specs by form' without naming them; one spec per alloy and vessel form until a source lists the SB numbers
+spec,IS 2062|section,is-2062,,,,Two forms share the name; the section spec keeps the bare id Tonnage's reference catalogue uses
+spec,IS 2062|plate,is-2062-plate,,,,
+spec,Admiralty brass,,,tube,measured,Reading of the PRD cell 'Admiralty brass, 90/10 Cu-Ni tubes': 'tubes' covers both alloys
+spec,90/10 Cu-Ni,,,,measured,
+spec,Cast iron,,,casting,prd:1,
+spec,Monel 400,,,,measured,
+spec,Inconel 600,,,,measured,
+spec,Inconel 625,,,,measured,
+spec,Incoloy 800,,,,measured,
+spec,Incoloy 825,,,,measured,
+spec,Hastelloy C-276,,,,measured,
