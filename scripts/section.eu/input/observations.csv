@@ -1,0 +1,897 @@
+source,designation,series,massText,unit,kgPerM,halfKg,areaText,where
+am,HE 1000X249,HE,249,kg/m,249.000000,0.500000,"316,8",page 62
+am,HE 1000X393,HE,393,kg/m,393.000000,0.500000,"500,2",page 62
+am,HE 1000X415,HE,415,kg/m,415.000000,0.500000,"528,7",page 62
+am,HE 1000X438,HE,438,kg/m,438.000000,0.500000,"556,0",page 62
+am,HE 1000X494,HE,494,kg/m,494.000000,0.500000,"629,1",page 62
+am,HE 1000X584,HE,584,kg/m,584.000000,0.500000,"743,7",page 62
+am,HE 600X337,HE,337,kg/m,337.000000,0.500000,"429,2",page 64
+am,HE 600X399,HE,399,kg/m,399.000000,0.500000,"508,5",page 64
+am,HE 650X343,HE,343,kg/m,343.000000,0.500000,"437,5",page 64
+am,HE 650X407,HE,407,kg/m,407.000000,0.500000,"518,8",page 64
+am,HE 700X352,HE,352,kg/m,352.000000,0.500000,"448,6",page 62
+am,HE 700X418,HE,418,kg/m,418.000000,0.500000,"531,9",page 62
+am,HE 800X373,HE,373,kg/m,373.000000,0.500000,"474,6",page 62
+am,HE 800X444,HE,444,kg/m,444.000000,0.500000,"566,0",page 62
+am,HE 900X391,HE,391,kg/m,391.000000,0.500000,"497,7",page 62
+am,HE 900X466,HE,466,kg/m,466.000000,0.500000,"593,7",page 62
+am,HEA 100,HEA,"16,7",kg/m,16.700000,0.050000,"21,2",page 68
+am,HEA 1000,HEA,272,kg/m,272.000000,0.500000,"346,8",page 62
+am,HEA 120,HEA,"19,9",kg/m,19.900000,0.050000,"25,3",page 68
+am,HEA 140,HEA,"24,7",kg/m,24.700000,0.050000,"31,4",page 68
+am,HEA 160,HEA,"30,4",kg/m,30.400000,0.050000,"38,8",page 68
+am,HEA 180,HEA,"35,5",kg/m,35.500000,0.050000,"45,3",page 68
+am,HEA 200,HEA,"42,3",kg/m,42.300000,0.050000,"53,8",page 68
+am,HEA 220,HEA,"50,5",kg/m,50.500000,0.050000,"64,3",page 66
+am,HEA 240,HEA,"60,3",kg/m,60.300000,0.050000,"76,8",page 66
+am,HEA 260,HEA,"68,2",kg/m,68.200000,0.050000,"86,8",page 66
+am,HEA 280,HEA,"76,4",kg/m,76.400000,0.050000,"97,3",page 66
+am,HEA 300,HEA,"88,3",kg/m,88.300000,0.050000,"112,5",page 66
+am,HEA 320,HEA,"97,6",kg/m,97.600000,0.050000,"124,4",page 66
+am,HEA 340,HEA,105,kg/m,105.000000,0.500000,"133,5",page 66
+am,HEA 340,HEA,105,kg/m,105.000000,0.500000,"131,4",page 67
+am,HEA 360,HEA,112,kg/m,112.000000,0.500000,"142,8",page 64
+am,HEA 400,HEA,125,kg/m,125.000000,0.500000,"159,0",page 64
+am,HEA 450,HEA,140,kg/m,140.000000,0.500000,"178,0",page 64
+am,HEA 500,HEA,155,kg/m,155.000000,0.500000,"197,5",page 64
+am,HEA 550,HEA,166,kg/m,166.000000,0.500000,"211,8",page 64
+am,HEA 600,HEA,178,kg/m,178.000000,0.500000,"226,5",page 64
+am,HEA 650,HEA,190,kg/m,190.000000,0.500000,"241,6",page 64
+am,HEA 700,HEA,204,kg/m,204.000000,0.500000,"260,5",page 62
+am,HEA 800,HEA,224,kg/m,224.000000,0.500000,"285,8",page 62
+am,HEA 900,HEA,252,kg/m,252.000000,0.500000,"320,5",page 62
+am,HEAA 100,HEAA,"12,2",kg/m,12.200000,0.050000,"15,6",page 68
+am,HEAA 1000,HEAA,222,kg/m,222.000000,0.500000,"282,2",page 62
+am,HEAA 120,HEAA,"14,6",kg/m,14.600000,0.050000,"18,6",page 68
+am,HEAA 140,HEAA,"18,1",kg/m,18.100000,0.050000,"23,0",page 68
+am,HEAA 160,HEAA,"23,8",kg/m,23.800000,0.050000,"30,4",page 68
+am,HEAA 180,HEAA,"28,7",kg/m,28.700000,0.050000,"36,5",page 68
+am,HEAA 200,HEAA,"34,6",kg/m,34.600000,0.050000,"44,1",page 68
+am,HEAA 240,HEAA,"47,4",kg/m,47.400000,0.050000,"60,4",page 66
+am,HEAA 260,HEAA,"54,1",kg/m,54.100000,0.050000,"69,0",page 66
+am,HEAA 280,HEAA,"61,2",kg/m,61.200000,0.050000,"78,0",page 66
+am,HEAA 300,HEAA,"69,8",kg/m,69.800000,0.050000,"88,9",page 66
+am,HEAA 320,HEAA,"74,2",kg/m,74.200000,0.050000,"94,6",page 66
+am,HEAA 340,HEAA,"78,9",kg/m,78.900000,0.050000,"100,5",page 66
+am,HEAA 360,HEAA,"83,7",kg/m,83.700000,0.050000,"106,6",page 64
+am,HEAA 400,HEAA,"92,4",kg/m,92.400000,0.050000,"117,7",page 64
+am,HEAA 450,HEAA,"99,7",kg/m,99.700000,0.050000,"127,1",page 64
+am,HEAA 500,HEAA,107,kg/m,107.000000,0.500000,"136,9",page 64
+am,HEAA 550,HEAA,120,kg/m,120.000000,0.500000,"152,8",page 64
+am,HEAA 600,HEAA,129,kg/m,129.000000,0.500000,"164,1",page 64
+am,HEAA 650,HEAA,138,kg/m,138.000000,0.500000,"175,8",page 64
+am,HEAA 700,HEAA,150,kg/m,150.000000,0.500000,"190,9",page 62
+am,HEAA 800,HEAA,172,kg/m,172.000000,0.500000,"218,5",page 62
+am,HEAA 900,HEAA,198,kg/m,198.000000,0.500000,"252,2",page 62
+am,HEB 100,HEB,"20,4",kg/m,20.400000,0.050000,"26,0",page 68
+am,HEB 1000,HEB,314,kg/m,314.000000,0.500000,"400,0",page 62
+am,HEB 120,HEB,"26,7",kg/m,26.700000,0.050000,"34,0",page 68
+am,HEB 140,HEB,"33,7",kg/m,33.700000,0.050000,"43,0",page 68
+am,HEB 160,HEB,"42,6",kg/m,42.600000,0.050000,"54,3",page 68
+am,HEB 180,HEB,"51,2",kg/m,51.200000,0.050000,"65,3",page 68
+am,HEB 200,HEB,"61,3",kg/m,61.300000,0.050000,"78,1",page 68
+am,HEB 220,HEB,"71,5",kg/m,71.500000,0.050000,"91,0",page 66
+am,HEB 240,HEB,"83,2",kg/m,83.200000,0.050000,"106,0",page 66
+am,HEB 260,HEB,"93,0",kg/m,93.000000,0.050000,"118,4",page 66
+am,HEB 280,HEB,103,kg/m,103.000000,0.500000,"131,4",page 66
+am,HEB 300,HEB,117,kg/m,117.000000,0.500000,"149,1",page 66
+am,HEB 320,HEB,127,kg/m,127.000000,0.500000,"161,3",page 66
+am,HEB 340,HEB,134,kg/m,134.000000,0.500000,"170,9",page 66
+am,HEB 360,HEB,142,kg/m,142.000000,0.500000,"180,6",page 64
+am,HEB 400,HEB,155,kg/m,155.000000,0.500000,"197,8",page 64
+am,HEB 450,HEB,171,kg/m,171.000000,0.500000,"218,0",page 64
+am,HEB 500,HEB,187,kg/m,187.000000,0.500000,"238,6",page 64
+am,HEB 550,HEB,199,kg/m,199.000000,0.500000,"254,1",page 64
+am,HEB 600,HEB,212,kg/m,212.000000,0.500000,"270,0",page 64
+am,HEB 650,HEB,225,kg/m,225.000000,0.500000,"286,3",page 64
+am,HEB 700,HEB,241,kg/m,241.000000,0.500000,"306,4",page 62
+am,HEB 800,HEB,262,kg/m,262.000000,0.500000,"334,2",page 62
+am,HEB 900,HEB,291,kg/m,291.000000,0.500000,"371,3",page 62
+am,HEM 100,HEM,"41,8",kg/m,41.800000,0.050000,"53,2",page 68
+am,HEM 1000,HEM,349,kg/m,349.000000,0.500000,"444,2",page 62
+am,HEM 120,HEM,"52,1",kg/m,52.100000,0.050000,"66,4",page 68
+am,HEM 140,HEM,"63,2",kg/m,63.200000,0.050000,"80,6",page 68
+am,HEM 160,HEM,"76,2",kg/m,76.200000,0.050000,"97,1",page 68
+am,HEM 180,HEM,"88,9",kg/m,88.900000,0.050000,"113,3",page 68
+am,HEM 200,HEM,103,kg/m,103.000000,0.500000,"131,3",page 68
+am,HEM 220,HEM,117,kg/m,117.000000,0.500000,"152,0",page 66
+am,HEM 240,HEM,157,kg/m,157.000000,0.500000,"199,6",page 66
+am,HEM 260,HEM,172,kg/m,172.000000,0.500000,"219,6",page 66
+am,HEM 280,HEM,189,kg/m,189.000000,0.500000,"244,0",page 66
+am,HEM 300,HEM,238,kg/m,238.000000,0.500000,"303,1",page 66
+am,HEM 320,HEM,245,kg/m,245.000000,0.500000,"309,0",page 66
+am,HEM 340,HEM,248,kg/m,248.000000,0.500000,"315,8",page 66
+am,HEM 360,HEM,250,kg/m,250.000000,0.500000,"315,0",page 64
+am,HEM 400,HEM,256,kg/m,256.000000,0.500000,"325,8",page 64
+am,HEM 450,HEM,263,kg/m,263.000000,0.500000,"335,4",page 64
+am,HEM 500,HEM,270,kg/m,270.000000,0.500000,"344,3",page 64
+am,HEM 550,HEM,278,kg/m,278.000000,0.500000,"354,4",page 64
+am,HEM 600,HEM,285,kg/m,285.000000,0.500000,"363,7",page 64
+am,HEM 650,HEM,293,kg/m,293.000000,0.500000,"373,7",page 64
+am,HEM 700,HEM,301,kg/m,301.000000,0.500000,"383,0",page 62
+am,HEM 800,HEM,317,kg/m,317.000000,0.500000,"404,3",page 62
+am,HEM 900,HEM,333,kg/m,333.000000,0.500000,"423,6",page 62
+am,IPE 100,IPE,"8,1",kg/m,8.100000,0.050000,"10,3",page 60
+am,IPE 120,IPE,"10,4",kg/m,10.400000,0.050000,"13,2",page 60
+am,IPE 140,IPE,"12,9",kg/m,12.900000,0.050000,"16,4",page 60
+am,IPE 160,IPE,"15,8",kg/m,15.800000,0.050000,"20,1",page 60
+am,IPE 180,IPE,"18,8",kg/m,18.800000,0.050000,"23,9",page 58
+am,IPE 200,IPE,"22,4",kg/m,22.400000,0.050000,"28,5",page 58
+am,IPE 200,IPE,"22,4",kg/m,22.400000,0.050000,"28,47",page 59
+am,IPE 220,IPE,"26,2",kg/m,26.200000,0.050000,"33,4",page 58
+am,IPE 240,IPE,"30,7",kg/m,30.700000,0.050000,"39,1",page 58
+am,IPE 270,IPE,"36,1",kg/m,36.100000,0.050000,"45,9",page 58
+am,IPE 300,IPE,"42,2",kg/m,42.200000,0.050000,"53,8",page 58
+am,IPE 330,IPE,"49,1",kg/m,49.100000,0.050000,"62,6",page 58
+am,IPE 360,IPE,"57,1",kg/m,57.100000,0.050000,"72,7",page 56
+am,IPE 400,IPE,"66,3",kg/m,66.300000,0.050000,"84,5",page 56
+am,IPE 450,IPE,"77,6",kg/m,77.600000,0.050000,"98,8",page 56
+am,IPE 500,IPE,"90,7",kg/m,90.700000,0.050000,"115,5",page 56
+am,IPE 550,IPE,106,kg/m,106.000000,0.500000,"134,4",page 56
+am,IPE 600,IPE,122,kg/m,122.000000,0.500000,"156,0",page 56
+am,IPE 750X134,IPE,134,kg/m,134.000000,0.500000,"170,6",page 56
+am,IPE 750X147,IPE,147,kg/m,147.000000,0.500000,"187,5",page 56
+am,IPE 750X173,IPE,173,kg/m,173.000000,0.500000,"221,3",page 56
+am,IPE 750X196,IPE,196,kg/m,196.000000,0.500000,"250,8",page 56
+am,IPE 750X220,IPE,220,kg/m,220.000000,0.500000,"280,7",page 56
+am,IPE 80,IPE,"6,0",kg/m,6.000000,0.050000,"7,6",page 60
+am,IPE A 100,IPE A,"6,9",kg/m,6.900000,0.050000,"8,8",page 60
+am,IPE A 120,IPE A,"8,7",kg/m,8.700000,0.050000,"11,0",page 60
+am,IPE A 120,IPE A,"8,7",kg/m,8.700000,0.050000,"10,97",page 61
+am,IPE A 140,IPE A,"10,5",kg/m,10.500000,0.050000,"13,4",page 60
+am,IPE A 160,IPE A,"12,7",kg/m,12.700000,0.050000,"16,2",page 60
+am,IPE A 180,IPE A,"15,4",kg/m,15.400000,0.050000,"19,6",page 58
+am,IPE A 200,IPE A,"18,4",kg/m,18.400000,0.050000,"23,5",page 58
+am,IPE A 200,IPE A,"18,4",kg/m,18.400000,0.050000,"23,43",page 59
+am,IPE A 220,IPE A,"22,2",kg/m,22.200000,0.050000,"28,3",page 58
+am,IPE A 240,IPE A,"26,2",kg/m,26.200000,0.050000,"33,3",page 58
+am,IPE A 270,IPE A,"30,7",kg/m,30.700000,0.050000,"39,2",page 58
+am,IPE A 300,IPE A,"36,5",kg/m,36.500000,0.050000,"46,5",page 58
+am,IPE A 330,IPE A,"43,0",kg/m,43.000000,0.050000,"54,7",page 58
+am,IPE A 360,IPE A,"50,2",kg/m,50.200000,0.050000,"64,0",page 56
+am,IPE A 400,IPE A,"57,4",kg/m,57.400000,0.050000,"73,1",page 56
+am,IPE A 450,IPE A,"67,2",kg/m,67.200000,0.050000,"85,6",page 56
+am,IPE A 500,IPE A,"79,4",kg/m,79.400000,0.050000,"101,1",page 56
+am,IPE A 550,IPE A,"92,1",kg/m,92.100000,0.050000,"117,3",page 56
+am,IPE A 600,IPE A,108,kg/m,108.000000,0.500000,"137,0",page 56
+am,IPE A 80,IPE A,"5,0",kg/m,5.000000,0.050000,"6,4",page 60
+am,IPE AA 100,IPE AA,"6,7",kg/m,6.700000,0.050000,"8,6",page 60
+am,IPE AA 120,IPE AA,"8,4",kg/m,8.400000,0.050000,"10,7",page 60
+am,IPE AA 140,IPE AA,"10,1",kg/m,10.100000,0.050000,"12,8",page 60
+am,IPE AA 160,IPE AA,"12,3",kg/m,12.300000,0.050000,"15,7",page 60
+am,IPE AA 180,IPE AA,"14,9",kg/m,14.900000,0.050000,"19,0",page 58
+am,IPE AA 200,IPE AA,"18,0",kg/m,18.000000,0.050000,"22,9",page 58
+am,IPE AA 220,IPE AA,"21,2",kg/m,21.200000,0.050000,"27,0",page 58
+am,IPE AA 240,IPE AA,"24,9",kg/m,24.900000,0.050000,"31,7",page 58
+am,IPE AA 550,IPE AA,"79,5",kg/m,79.500000,0.050000,"101,3",page 56
+am,IPE AA 80,IPE AA,"4,9",kg/m,4.900000,0.050000,"6,3",page 60
+am,IPE O 180,IPE O,"21,3",kg/m,21.300000,0.050000,"27,1",page 58
+am,IPE O 200,IPE O,"25,1",kg/m,25.100000,0.050000,"32,0",page 58
+am,IPE O 220,IPE O,"29,4",kg/m,29.400000,0.050000,"37,4",page 58
+am,IPE O 240,IPE O,"34,3",kg/m,34.300000,0.050000,"43,7",page 58
+am,IPE O 240,IPE O,"34,3",kg/m,34.300000,0.050000,"43,67",page 59
+am,IPE O 270,IPE O,"42,3",kg/m,42.300000,0.050000,"53,8",page 58
+am,IPE O 300,IPE O,"49,3",kg/m,49.300000,0.050000,"62,8",page 58
+am,IPE O 330,IPE O,"57,0",kg/m,57.000000,0.050000,"72,6",page 58
+am,IPE O 360,IPE O,"66,0",kg/m,66.000000,0.050000,"84,1",page 56
+am,IPE O 400,IPE O,"75,7",kg/m,75.700000,0.050000,"96,4",page 56
+am,IPE O 450,IPE O,"92,4",kg/m,92.400000,0.050000,"117,7",page 56
+am,IPE O 500,IPE O,107,kg/m,107.000000,0.500000,"136,7",page 56
+am,IPE O 550,IPE O,123,kg/m,123.000000,0.500000,"156,1",page 56
+am,IPE O 600,IPE O,154,kg/m,154.000000,0.500000,"196,8",page 56
+am,IPE V 400,IPE V,"84,0",kg/m,84.000000,0.050000,"107,0",page 56
+am,IPE V 500,IPE V,129,kg/m,129.000000,0.500000,"164,1",page 56
+am,IPE V 600,IPE V,184,kg/m,184.000000,0.500000,"233,8",page 56
+am,L 130X130X10,L equal,"19,8",kg/m,19.800000,0.050000,"25,2",page 114
+am,L 130X130X11,L equal,"21,7",kg/m,21.700000,0.050000,"27,6",page 114
+am,L 130X130X12,L equal,"23,6",kg/m,23.600000,0.050000,"30,0",page 114
+am,L 130X130X13,L equal,"25,4",kg/m,25.400000,0.050000,"32,3",page 114
+am,L 130X130X14,L equal,"27,2",kg/m,27.200000,0.050000,"34,7",page 114
+am,L 150X150X10,L equal,23,kg/m,23.000000,0.500000,"29,3",page 114
+am,L 150X150X12,L equal,"27,3",kg/m,27.300000,0.050000,"34,8",page 114
+am,L 150X150X13,L equal,"29,5",kg/m,29.500000,0.050000,"37,6",page 114
+am,L 150X150X14,L equal,"31,6",kg/m,31.600000,0.050000,"40,3",page 114
+am,L 150X150X15,L equal,"33,8",kg/m,33.800000,0.050000,"43,0",page 114
+am,L 150X150X16,L equal,"35,9",kg/m,35.900000,0.050000,"45,7",page 114
+am,L 150X150X18,L equal,"40,1",kg/m,40.100000,0.050000,"51,0",page 114
+am,L 150X150X20,L equal,"44,2",kg/m,44.200000,0.050000,"56,3",page 114
+am,L 160X160X14,L equal,"33,9",kg/m,33.900000,0.050000,"43,2",page 112
+am,L 160X160X15,L equal,"36,2",kg/m,36.200000,0.050000,"46,1",page 112
+am,L 160X160X16,L equal,"38,4",kg/m,38.400000,0.050000,"49,0",page 112
+am,L 160X160X17,L equal,"40,7",kg/m,40.700000,0.050000,"51,8",page 112
+am,L 160X160X18,L equal,"42,9",kg/m,42.900000,0.050000,"54,7",page 112
+am,L 160X160X19,L equal,"45,1",kg/m,45.100000,0.050000,"57,5",page 112
+am,L 160X160X20,L equal,"47,3",kg/m,47.300000,0.050000,"60,3",page 112
+am,L 180X180X13,L equal,"35,7",kg/m,35.700000,0.050000,"45,5",page 112
+am,L 180X180X14,L equal,"38,3",kg/m,38.300000,0.050000,"48,8",page 112
+am,L 180X180X15,L equal,"40,9",kg/m,40.900000,0.050000,"52,1",page 112
+am,L 180X180X16,L equal,"43,5",kg/m,43.500000,0.050000,"55,4",page 112
+am,L 180X180X17,L equal,46,kg/m,46.000000,0.500000,"58,7",page 112
+am,L 180X180X18,L equal,"48,6",kg/m,48.600000,0.050000,"61,9",page 112
+am,L 180X180X19,L equal,"51,1",kg/m,51.100000,0.050000,"65,1",page 112
+am,L 180X180X20,L equal,"53,7",kg/m,53.700000,0.050000,"68,3",page 112
+am,L 180X180X22,L equal,"58,6",kg/m,58.600000,0.050000,"74,9",page 112
+am,L 200X200X15,L equal,"45,6",kg/m,45.600000,0.050000,"58,1",page 112
+am,L 200X200X16,L equal,"48,5",kg/m,48.500000,0.050000,"61,8",page 112
+am,L 200X200X17,L equal,"51,4",kg/m,51.400000,0.050000,"65,5",page 112
+am,L 200X200X18,L equal,"54,2",kg/m,54.200000,0.050000,"69,1",page 112
+am,L 200X200X19,L equal,"57,1",kg/m,57.100000,0.050000,"72,7",page 112
+am,L 200X200X20,L equal,"59,9",kg/m,59.900000,0.050000,"76,3",page 112
+am,L 200X200X21,L equal,"62,8",kg/m,62.800000,0.050000,"79,9",page 112
+am,L 200X200X22,L equal,"65,6",kg/m,65.600000,0.050000,"83,5",page 112
+am,L 200X200X23,L equal,"68,3",kg/m,68.300000,0.050000,"87,1",page 112
+am,L 200X200X24,L equal,"71,1",kg/m,71.100000,0.050000,"90,6",page 112
+am,L 200X200X25,L equal,"73,9",kg/m,73.900000,0.050000,"94,1",page 112
+am,L 200X200X26,L equal,"76,6",kg/m,76.600000,0.050000,"97,6",page 112
+am,L 250X250X17,L equal,"64,4",kg/m,64.400000,0.050000,"82,1",page 110
+am,L 250X250X18,L equal,"68,1",kg/m,68.100000,0.050000,"86,7",page 110
+am,L 250X250X19,L equal,"71,7",kg/m,71.700000,0.050000,"91,4",page 110
+am,L 250X250X20,L equal,"75,3",kg/m,75.300000,0.050000,"96,0",page 110
+am,L 250X250X21,L equal,"78,9",kg/m,78.900000,0.050000,"101,0",page 110
+am,L 250X250X22,L equal,"82,5",kg/m,82.500000,0.050000,"105,0",page 110
+am,L 250X250X23,L equal,"86,1",kg/m,86.100000,0.050000,"110,0",page 110
+am,L 250X250X24,L equal,"89,7",kg/m,89.700000,0.050000,"114,0",page 110
+am,L 250X250X25,L equal,"93,2",kg/m,93.200000,0.050000,"119,0",page 110
+am,L 250X250X26,L equal,"96,7",kg/m,96.700000,0.050000,"123,0",page 110
+am,L 250X250X27,L equal,101,kg/m,101.000000,0.500000,"128,0",page 110
+am,L 250X250X28,L equal,104,kg/m,104.000000,0.500000,"133,0",page 110
+am,L 250X250X29,L equal,107,kg/m,107.000000,0.500000,"137,0",page 110
+am,L 250X250X30,L equal,111,kg/m,111.000000,0.500000,"141,0",page 110
+am,L 250X250X31,L equal,114,kg/m,114.000000,0.500000,"145,0",page 110
+am,L 250X250X32,L equal,118,kg/m,118.000000,0.500000,"150,0",page 110
+am,L 250X250X33,L equal,121,kg/m,121.000000,0.500000,"154,0",page 110
+am,L 250X250X34,L equal,124,kg/m,124.000000,0.500000,"158,0",page 110
+am,L 250X250X35,L equal,128,kg/m,128.000000,0.500000,"163,0",page 110
+am,L 300X300X27,L equal,121,kg/m,121.000000,0.500000,"154,0",page 110
+am,L 300X300X28,L equal,125,kg/m,125.000000,0.500000,"159,0",page 110
+am,L 300X300X29,L equal,129,kg/m,129.000000,0.500000,"165,0",page 110
+am,L 300X300X30,L equal,133,kg/m,133.000000,0.500000,"170,0",page 110
+am,L 300X300X31,L equal,138,kg/m,138.000000,0.500000,"175,0",page 110
+am,L 300X300X32,L equal,142,kg/m,142.000000,0.500000,"181,0",page 110
+am,L 300X300X33,L equal,146,kg/m,146.000000,0.500000,"186,0",page 110
+am,L 300X300X34,L equal,150,kg/m,150.000000,0.500000,"191,0",page 110
+am,L 300X300X35,L equal,154,kg/m,154.000000,0.500000,"197,0",page 110
+am,L 80X80X8,L equal,"9,63",kg/m,9.630000,0.005000,"12,3",page 114
+am,L 90X90X6,L equal,"8,3",kg/m,8.300000,0.050000,"10,6",page 114
+am,L 200X100X10,L unequal,23,kg/m,23.000000,0.500000,"29,2",page 116
+am,L 200X100X12,L unequal,"27,3",kg/m,27.300000,0.050000,"34,8",page 116
+am,L 200X100X14,L unequal,"31,6",kg/m,31.600000,0.050000,"40,3",page 116
+am,L 200X100X15,L unequal,"33,7",kg/m,33.700000,0.050000,"43,0",page 116
+am,L 200X100X16,L unequal,"35,9",kg/m,35.900000,0.050000,"45,7",page 116
+bs,HEA 100,HEA,16.7,kg/m,16.700000,0.050000,,bs-he.pdf page 1
+bs,HEA 1000,HEA,272.0,kg/m,272.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 120,HEA,19.9,kg/m,19.900000,0.050000,,bs-he.pdf page 1
+bs,HEA 140,HEA,24.7,kg/m,24.700000,0.050000,,bs-he.pdf page 1
+bs,HEA 160,HEA,30.4,kg/m,30.400000,0.050000,,bs-he.pdf page 1
+bs,HEA 180,HEA,35.5,kg/m,35.500000,0.050000,,bs-he.pdf page 1
+bs,HEA 200,HEA,42.3,kg/m,42.300000,0.050000,,bs-he.pdf page 1
+bs,HEA 220,HEA,50.5,kg/m,50.500000,0.050000,,bs-he.pdf page 1
+bs,HEA 240,HEA,60.3,kg/m,60.300000,0.050000,,bs-he.pdf page 1
+bs,HEA 260,HEA,68.2,kg/m,68.200000,0.050000,,bs-he.pdf page 1
+bs,HEA 280,HEA,76.4,kg/m,76.400000,0.050000,,bs-he.pdf page 1
+bs,HEA 300,HEA,88.3,kg/m,88.300000,0.050000,,bs-he.pdf page 1
+bs,HEA 320,HEA,97.6,kg/m,97.600000,0.050000,,bs-he.pdf page 1
+bs,HEA 340,HEA,105.0,kg/m,105.000000,0.050000,,bs-he.pdf page 1
+bs,HEA 360,HEA,112.0,kg/m,112.000000,0.050000,,bs-he.pdf page 1
+bs,HEA 400,HEA,125.0,kg/m,125.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 450,HEA,140.0,kg/m,140.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 500,HEA,155.0,kg/m,155.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 550,HEA,166.0,kg/m,166.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 600,HEA,178.0,kg/m,178.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 650,HEA,190.0,kg/m,190.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 700,HEA,204.0,kg/m,204.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 800,HEA,224.0,kg/m,224.000000,0.050000,,bs-he.pdf page 3
+bs,HEA 900,HEA,252.0,kg/m,252.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 100,HEB,20.4,kg/m,20.400000,0.050000,,bs-he.pdf page 1
+bs,HEB 1000,HEB,314.0,kg/m,314.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 120,HEB,26.7,kg/m,26.700000,0.050000,,bs-he.pdf page 1
+bs,HEB 140,HEB,33.7,kg/m,33.700000,0.050000,,bs-he.pdf page 1
+bs,HEB 160,HEB,42.6,kg/m,42.600000,0.050000,,bs-he.pdf page 1
+bs,HEB 180,HEB,51.2,kg/m,51.200000,0.050000,,bs-he.pdf page 1
+bs,HEB 200,HEB,61.3,kg/m,61.300000,0.050000,,bs-he.pdf page 1
+bs,HEB 220,HEB,71.5,kg/m,71.500000,0.050000,,bs-he.pdf page 1
+bs,HEB 240,HEB,83.2,kg/m,83.200000,0.050000,,bs-he.pdf page 1
+bs,HEB 260,HEB,93.0,kg/m,93.000000,0.050000,,bs-he.pdf page 1
+bs,HEB 280,HEB,103.0,kg/m,103.000000,0.050000,,bs-he.pdf page 1
+bs,HEB 300,HEB,117.0,kg/m,117.000000,0.050000,,bs-he.pdf page 1
+bs,HEB 320,HEB,127.0,kg/m,127.000000,0.050000,,bs-he.pdf page 1
+bs,HEB 340,HEB,134.0,kg/m,134.000000,0.050000,,bs-he.pdf page 1
+bs,HEB 360,HEB,142.0,kg/m,142.000000,0.050000,,bs-he.pdf page 1
+bs,HEB 400,HEB,155.0,kg/m,155.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 450,HEB,171.0,kg/m,171.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 500,HEB,187.0,kg/m,187.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 550,HEB,199.0,kg/m,199.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 600,HEB,212.0,kg/m,212.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 650,HEB,225.0,kg/m,225.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 700,HEB,241.0,kg/m,241.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 800,HEB,262.0,kg/m,262.000000,0.050000,,bs-he.pdf page 3
+bs,HEB 900,HEB,291.0,kg/m,291.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 100,HEM,41.8,kg/m,41.800000,0.050000,,bs-he.pdf page 1
+bs,HEM 1000,HEM,349.0,kg/m,349.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 120,HEM,52.1,kg/m,52.100000,0.050000,,bs-he.pdf page 1
+bs,HEM 140,HEM,63.2,kg/m,63.200000,0.050000,,bs-he.pdf page 1
+bs,HEM 160,HEM,76.2,kg/m,76.200000,0.050000,,bs-he.pdf page 1
+bs,HEM 180,HEM,88.9,kg/m,88.900000,0.050000,,bs-he.pdf page 1
+bs,HEM 200,HEM,103.0,kg/m,103.000000,0.050000,,bs-he.pdf page 1
+bs,HEM 220,HEM,117.0,kg/m,117.000000,0.050000,,bs-he.pdf page 1
+bs,HEM 240,HEM,157.0,kg/m,157.000000,0.050000,,bs-he.pdf page 1
+bs,HEM 260,HEM,172.0,kg/m,172.000000,0.050000,,bs-he.pdf page 1
+bs,HEM 280,HEM,189.0,kg/m,189.000000,0.050000,,bs-he.pdf page 1
+bs,HEM 300,HEM,238.0,kg/m,238.000000,0.050000,,bs-he.pdf page 1
+bs,HEM 320,HEM,245.0,kg/m,245.000000,0.050000,,bs-he.pdf page 1
+bs,HEM 340,HEM,248.0,kg/m,248.000000,0.050000,,bs-he.pdf page 1
+bs,HEM 360,HEM,250.0,kg/m,250.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 400,HEM,256.0,kg/m,256.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 450,HEM,263.0,kg/m,263.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 500,HEM,270.0,kg/m,270.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 550,HEM,278.0,kg/m,278.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 600,HEM,285.0,kg/m,285.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 650,HEM,293.0,kg/m,293.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 700,HEM,301.0,kg/m,301.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 800,HEM,317.0,kg/m,317.000000,0.050000,,bs-he.pdf page 3
+bs,HEM 900,HEM,333.0,kg/m,333.000000,0.050000,,bs-he.pdf page 3
+bs,IPE 100,IPE,8.1,kg/m,8.100000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 120,IPE,10.4,kg/m,10.400000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 140,IPE,12.9,kg/m,12.900000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 160,IPE,15.8,kg/m,15.800000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 180,IPE,18.8,kg/m,18.800000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 200,IPE,22.4,kg/m,22.400000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 220,IPE,26.2,kg/m,26.200000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 240,IPE,30.7,kg/m,30.700000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 270,IPE,36.1,kg/m,36.100000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 300,IPE,42.2,kg/m,42.200000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 330,IPE,49.1,kg/m,49.100000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 360,IPE,57.1,kg/m,57.100000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 400,IPE,66.3,kg/m,66.300000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 450,IPE,77.6,kg/m,77.600000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 500,IPE,90.7,kg/m,90.700000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 550,IPE,106.0,kg/m,106.000000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 600,IPE,122.0,kg/m,122.000000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 750X134,IPE,133.9,kg/m,133.900000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 750X147,IPE,147.2,kg/m,147.200000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 750X173,IPE,173.7,kg/m,173.700000,0.050000,,bs-ipe.pdf page 1
+bs,IPE 750X196,IPE,196.9,kg/m,196.900000,0.050000,,bs-ipe.pdf page 1
+bs,L 120X120X10,L equal,18.2,kg/m,18.200000,0.050000,23.2,bs-ea.pdf page 1
+bs,L 120X120X12,L equal,21.6,kg/m,21.600000,0.050000,27.5,bs-ea.pdf page 1
+bs,L 120X120X15,L equal,26.6,kg/m,26.600000,0.050000,33.9,bs-ea.pdf page 1
+bs,L 120X120X8,L equal,14.7,kg/m,14.700000,0.050000,18.7,bs-ea.pdf page 1
+bs,L 150X150X10,L equal,23.0,kg/m,23.000000,0.050000,29.3,bs-ea.pdf page 1
+bs,L 150X150X12,L equal,27.3,kg/m,27.300000,0.050000,34.8,bs-ea.pdf page 1
+bs,L 150X150X15,L equal,33.8,kg/m,33.800000,0.050000,43.0,bs-ea.pdf page 1
+bs,L 150X150X18,L equal,40.1,kg/m,40.100000,0.050000,51.0,bs-ea.pdf page 1
+bs,L 200X200X16,L equal,48.5,kg/m,48.500000,0.050000,61.8,bs-ea.pdf page 1
+bs,L 200X200X18,L equal,54.2,kg/m,54.200000,0.050000,69.1,bs-ea.pdf page 1
+bs,L 200X200X20,L equal,59.9,kg/m,59.900000,0.050000,76.3,bs-ea.pdf page 1
+bs,L 200X200X24,L equal,71.1,kg/m,71.100000,0.050000,90.6,bs-ea.pdf page 1
+bs,L 200X100X10,L unequal,23.0,kg/m,23.000000,0.050000,29.2,bs-ua.pdf page 1
+bs,L 200X100X12,L unequal,27.3,kg/m,27.300000,0.050000,34.8,bs-ua.pdf page 1
+bs,L 200X100X15,L unequal,33.7,kg/m,33.700000,0.050000,43.0,bs-ua.pdf page 1
+bs,L 200X150X12,L unequal,32.0,kg/m,32.000000,0.050000,40.8,bs-ua.pdf page 1
+bs,L 200X150X15,L unequal,39.6,kg/m,39.600000,0.050000,50.5,bs-ua.pdf page 1
+bs,L 200X150X18,L unequal,47.1,kg/m,47.100000,0.050000,60.0,bs-ua.pdf page 1
+etb,HEA 100,HEA,16.7,kg/m,16.700000,0.050000,21.2,etb-hea.html table 0 row 3
+etb,HEA 120,HEA,19.9,kg/m,19.900000,0.050000,25.3,etb-hea.html table 0 row 4
+etb,HEA 140,HEA,24.7,kg/m,24.700000,0.050000,31.4,etb-hea.html table 0 row 5
+etb,HEA 160,HEA,30.4,kg/m,30.400000,0.050000,38.8,etb-hea.html table 0 row 6
+etb,HEA 180,HEA,35.5,kg/m,35.500000,0.050000,45.3,etb-hea.html table 0 row 7
+etb,HEA 200,HEA,42.3,kg/m,42.300000,0.050000,53.8,etb-hea.html table 0 row 8
+etb,HEA 220,HEA,50.5,kg/m,50.500000,0.050000,64.3,etb-hea.html table 0 row 9
+etb,HEA 240,HEA,60.3,kg/m,60.300000,0.050000,76.8,etb-hea.html table 0 row 10
+etb,HEA 260,HEA,68.2,kg/m,68.200000,0.050000,86.8,etb-hea.html table 0 row 11
+etb,HEA 280,HEA,76.4,kg/m,76.400000,0.050000,97.3,etb-hea.html table 0 row 12
+etb,HEA 300,HEA,88.3,kg/m,88.300000,0.050000,112,etb-hea.html table 0 row 13
+etb,HEA 320,HEA,97.6,kg/m,97.600000,0.050000,124,etb-hea.html table 0 row 14
+etb,HEA 340,HEA,105,kg/m,105.000000,0.500000,133,etb-hea.html table 0 row 15
+etb,HEB 100,HEB,20.4,kg/m,20.400000,0.050000,26,etb-heb.html table 0 row 3
+etb,HEB 120,HEB,26.7,kg/m,26.700000,0.050000,34,etb-heb.html table 0 row 4
+etb,HEB 140,HEB,33.7,kg/m,33.700000,0.050000,43,etb-heb.html table 0 row 5
+etb,HEB 160,HEB,42.6,kg/m,42.600000,0.050000,54.3,etb-heb.html table 0 row 6
+etb,HEB 180,HEB,51.2,kg/m,51.200000,0.050000,65.3,etb-heb.html table 0 row 7
+etb,HEB 200,HEB,61.3,kg/m,61.300000,0.050000,78.1,etb-heb.html table 0 row 8
+etb,HEB 220,HEB,71.5,kg/m,71.500000,0.050000,91,etb-heb.html table 0 row 9
+etb,HEB 240,HEB,83.2,kg/m,83.200000,0.050000,106,etb-heb.html table 0 row 10
+etb,HEB 260,HEB,93,kg/m,93.000000,0.500000,118,etb-heb.html table 0 row 11
+etb,HEB 280,HEB,103,kg/m,103.000000,0.500000,131,etb-heb.html table 0 row 12
+etb,HEB 300,HEB,117,kg/m,117.000000,0.500000,149,etb-heb.html table 0 row 13
+etb,HEB 320,HEB,127,kg/m,127.000000,0.500000,161,etb-heb.html table 0 row 14
+etb,HEB 340,HEB,134,kg/m,134.000000,0.500000,171,etb-heb.html table 0 row 15
+etb,HEM 100,HEM,41.8,kg/m,41.800000,0.050000,53.2,etb-hem.html table 0 row 3
+etb,HEM 120,HEM,52.1,kg/m,52.100000,0.050000,66.4,etb-hem.html table 0 row 4
+etb,HEM 140,HEM,63.2,kg/m,63.200000,0.050000,80.6,etb-hem.html table 0 row 5
+etb,HEM 160,HEM,76.2,kg/m,76.200000,0.050000,97.1,etb-hem.html table 0 row 6
+etb,HEM 180,HEM,88.9,kg/m,88.900000,0.050000,113,etb-hem.html table 0 row 7
+etb,HEM 200,HEM,103,kg/m,103.000000,0.500000,131,etb-hem.html table 0 row 8
+etb,HEM 220,HEM,117,kg/m,117.000000,0.500000,149,etb-hem.html table 0 row 9
+etb,HEM 240,HEM,157,kg/m,157.000000,0.500000,200,etb-hem.html table 0 row 10
+etb,HEM 260,HEM,172,kg/m,172.000000,0.500000,220,etb-hem.html table 0 row 11
+etb,HEM 280,HEM,189,kg/m,189.000000,0.500000,240,etb-hem.html table 0 row 12
+etb,HEM 300,HEM,238,kg/m,238.000000,0.500000,303,etb-hem.html table 0 row 13
+etb,HEM 320,HEM,245,kg/m,245.000000,0.500000,312,etb-hem.html table 0 row 14
+etb,HEM 340,HEM,248,kg/m,248.000000,0.500000,316,etb-hem.html table 0 row 15
+etb,L 100X100X10,L equal,15.0,kg/m,15.000000,0.050000,19.2,etb-l-equal.html table 0 row 32
+etb,L 100X100X12,L equal,17.8,kg/m,17.800000,0.050000,22.7,etb-l-equal.html table 0 row 31
+etb,L 100X100X15,L equal,21.9,kg/m,21.900000,0.050000,27.9,etb-l-equal.html table 0 row 30
+etb,L 100X100X8,L equal,12.2,kg/m,12.200000,0.050000,15.5,etb-l-equal.html table 0 row 33
+etb,L 120X120X10,L equal,18.2,kg/m,18.200000,0.050000,23.2,etb-l-equal.html table 0 row 36
+etb,L 120X120X12,L equal,21.6,kg/m,21.600000,0.050000,27.5,etb-l-equal.html table 0 row 35
+etb,L 120X120X15,L equal,26.6,kg/m,26.600000,0.050000,33.9,etb-l-equal.html table 0 row 34
+etb,L 120X120X8,L equal,14.7,kg/m,14.700000,0.050000,18.7,etb-l-equal.html table 0 row 37
+etb,L 150X150X10,L equal,23.0,kg/m,23.000000,0.050000,29.3,etb-l-equal.html table 0 row 41
+etb,L 150X150X12,L equal,27.3,kg/m,27.300000,0.050000,34.8,etb-l-equal.html table 0 row 40
+etb,L 150X150X15,L equal,33.8,kg/m,33.800000,0.050000,43.0,etb-l-equal.html table 0 row 39
+etb,L 150X150X18,L equal,40.1,kg/m,40.100000,0.050000,51.0,etb-l-equal.html table 0 row 38
+etb,L 200X200X16,L equal,48.5,kg/m,48.500000,0.050000,61.8,etb-l-equal.html table 0 row 45
+etb,L 200X200X18,L equal,54.2,kg/m,54.200000,0.050000,69.1,etb-l-equal.html table 0 row 44
+etb,L 200X200X20,L equal,59.9,kg/m,59.900000,0.050000,76.3,etb-l-equal.html table 0 row 43
+etb,L 200X200X24,L equal,71.1,kg/m,71.100000,0.050000,90.6,etb-l-equal.html table 0 row 42
+etb,L 25X25X3,L equal,1.11,kg/m,1.110000,0.005000,1.42,etb-l-equal.html table 0 row 4
+etb,L 25X25X4,L equal,1.45,kg/m,1.450000,0.005000,1.85,etb-l-equal.html table 0 row 3
+etb,L 25X25X5,L equal,1.77,kg/m,1.770000,0.005000,2.26,etb-l-equal.html table 0 row 2
+etb,L 30X30X5,L equal,2.18,kg/m,2.180000,0.005000,2.78,etb-l-equal.html table 0 row 6
+etb,L 30X30X6,L equal,2.57,kg/m,2.570000,0.005000,3.27,etb-l-equal.html table 0 row 5
+etb,L 40X40X4,L equal,2.42,kg/m,2.420000,0.005000,3.08,etb-l-equal.html table 0 row 9
+etb,L 40X40X5,L equal,3.52,kg/m,3.520000,0.005000,4.48,etb-l-equal.html table 0 row 7
+etb,L 40X40X5,L equal,2.97,kg/m,2.970000,0.005000,3.79,etb-l-equal.html table 0 row 8
+etb,L 45X45X4,L equal,2.74,kg/m,2.740000,0.005000,3.49,etb-l-equal.html table 0 row 12
+etb,L 45X45X5,L equal,3.38,kg/m,3.380000,0.005000,4.30,etb-l-equal.html table 0 row 11
+etb,L 45X45X6,L equal,4.00,kg/m,4.000000,0.005000,5.09,etb-l-equal.html table 0 row 10
+etb,L 50X50X5,L equal,3.77,kg/m,3.770000,0.005000,4.8,etb-l-equal.html table 0 row 15
+etb,L 50X50X6,L equal,4.47,kg/m,4.470000,0.005000,5.69,etb-l-equal.html table 0 row 14
+etb,L 50X50X8,L equal,5.82,kg/m,5.820000,0.005000,7.41,etb-l-equal.html table 0 row 13
+etb,L 60X60X10,L equal,8.69,kg/m,8.690000,0.005000,11.1,etb-l-equal.html table 0 row 16
+etb,L 60X60X5,L equal,4.57,kg/m,4.570000,0.005000,5.82,etb-l-equal.html table 0 row 19
+etb,L 60X60X6,L equal,5.42,kg/m,5.420000,0.005000,6.91,etb-l-equal.html table 0 row 18
+etb,L 60X60X8,L equal,7.09,kg/m,7.090000,0.005000,9.03,etb-l-equal.html table 0 row 17
+etb,L 70X70X10,L equal,10.3,kg/m,10.300000,0.050000,13.1,etb-l-equal.html table 0 row 20
+etb,L 70X70X6,L equal,6.38,kg/m,6.380000,0.005000,8.1,etb-l-equal.html table 0 row 22
+etb,L 70X70X8,L equal,8.36,kg/m,8.360000,0.005000,10.6,etb-l-equal.html table 0 row 21
+etb,L 80X80X10,L equal,11.8,kg/m,11.800000,0.050000,15.1,etb-l-equal.html table 0 row 23
+etb,L 80X80X6,L equal,7.34,kg/m,7.340000,0.005000,9.25,etb-l-equal.html table 0 row 25
+etb,L 80X80X8,L equal,9.63,kg/m,9.630000,0.005000,12.3,etb-l-equal.html table 0 row 24
+etb,L 90X90X10,L equal,13.4,kg/m,13.400000,0.050000,17.1,etb-l-equal.html table 0 row 27
+etb,L 90X90X12,L equal,15.9,kg/m,15.900000,0.050000,20.3,etb-l-equal.html table 0 row 26
+etb,L 90X90X6,L equal,8.3,kg/m,8.300000,0.050000,10.6,etb-l-equal.html table 0 row 29
+etb,L 90X90X8,L equal,10.9,kg/m,10.900000,0.050000,13.9,etb-l-equal.html table 0 row 28
+etb,L 100X65X10,L unequal,15.6,kg/m,15.600000,0.050000,15.6,etb-l-unequal.html table 0 row 16
+etb,L 100X65X7,L unequal,11.2,kg/m,11.200000,0.050000,11.2,etb-l-unequal.html table 0 row 18
+etb,L 100X65X8,L unequal,12.7,kg/m,12.700000,0.050000,12.7,etb-l-unequal.html table 0 row 17
+etb,L 100X75X10,L unequal,16.6,kg/m,16.600000,0.050000,16.6,etb-l-unequal.html table 0 row 20
+etb,L 100X75X12,L unequal,19.7,kg/m,19.700000,0.050000,19.7,etb-l-unequal.html table 0 row 19
+etb,L 100X75X8,L unequal,13.5,kg/m,13.500000,0.050000,13.5,etb-l-unequal.html table 0 row 21
+etb,L 125X75X10,L unequal,19.1,kg/m,19.100000,0.050000,19.1,etb-l-unequal.html table 0 row 23
+etb,L 125X75X12,L unequal,22.7,kg/m,22.700000,0.050000,22.7,etb-l-unequal.html table 0 row 22
+etb,L 125X75X8,L unequal,15.5,kg/m,15.500000,0.050000,15.5,etb-l-unequal.html table 0 row 24
+etb,L 150X75X10,L unequal,21.6,kg/m,21.600000,0.050000,21.6,etb-l-unequal.html table 0 row 27
+etb,L 150X75X12,L unequal,25.7,kg/m,25.700000,0.050000,25.7,etb-l-unequal.html table 0 row 26
+etb,L 150X75X15,L unequal,31.6,kg/m,31.600000,0.050000,31.6,etb-l-unequal.html table 0 row 25
+etb,L 150X90X10,L unequal,23.2,kg/m,23.200000,0.050000,23.2,etb-l-unequal.html table 0 row 30
+etb,L 150X90X12,L unequal,27.5,kg/m,27.500000,0.050000,27.5,etb-l-unequal.html table 0 row 29
+etb,L 150X90X15,L unequal,33.9,kg/m,33.900000,0.050000,33.9,etb-l-unequal.html table 0 row 28
+etb,L 200X100X10,L unequal,29.2,kg/m,29.200000,0.050000,29.2,etb-l-unequal.html table 0 row 33
+etb,L 200X100X12,L unequal,34.8,kg/m,34.800000,0.050000,34.8,etb-l-unequal.html table 0 row 32
+etb,L 200X100X15,L unequal,43,kg/m,43.000000,0.500000,43,etb-l-unequal.html table 0 row 31
+etb,L 200X150X12,L unequal,40.8,kg/m,40.800000,0.050000,40.8,etb-l-unequal.html table 0 row 36
+etb,L 200X150X15,L unequal,50.5,kg/m,50.500000,0.050000,50.5,etb-l-unequal.html table 0 row 35
+etb,L 200X150X18,L unequal,60,kg/m,60.000000,0.500000,60.0,etb-l-unequal.html table 0 row 34
+etb,L 50X40X5,L unequal,3.3,kg/m,3.300000,0.050000,4.3,etb-l-unequal.html table 0 row 4
+etb,L 50X40X6,L unequal,3.9,kg/m,3.900000,0.050000,5.1,etb-l-unequal.html table 0 row 3
+etb,L 60X30X5,L unequal,3.3,kg/m,3.300000,0.050000,4.3,etb-l-unequal.html table 0 row 6
+etb,L 60X30X6,L unequal,4.0,kg/m,4.000000,0.050000,5.1,etb-l-unequal.html table 0 row 5
+etb,L 65X50X5,L unequal,5.5,kg/m,5.500000,0.050000,5.5,etb-l-unequal.html table 0 row 9
+etb,L 65X50X6,L unequal,6.6,kg/m,6.600000,0.050000,6.6,etb-l-unequal.html table 0 row 8
+etb,L 65X50X8,L unequal,8.6,kg/m,8.600000,0.050000,8.6,etb-l-unequal.html table 0 row 7
+etb,L 75X50X10,L unequal,11.6,kg/m,11.600000,0.050000,11.6,etb-l-unequal.html table 0 row 10
+etb,L 75X50X6,L unequal,7.2,kg/m,7.200000,0.050000,7.2,etb-l-unequal.html table 0 row 12
+etb,L 75X50X8,L unequal,9.4,kg/m,9.400000,0.050000,9.4,etb-l-unequal.html table 0 row 11
+etb,L 80X60X6,L unequal,8.1,kg/m,8.100000,0.050000,8.1,etb-l-unequal.html table 0 row 15
+etb,L 80X60X7,L unequal,9.4,kg/m,9.400000,0.050000,9.4,etb-l-unequal.html table 0 row 14
+etb,L 80X60X8,L unequal,10.6,kg/m,10.600000,0.050000,10.6,etb-l-unequal.html table 0 row 13
+kocaer,UPN 100,UPN,"10,6",kg/m,10.600000,0.050000,"13,5",page 1
+kocaer,UPN 120,UPN,"13,4",kg/m,13.400000,0.050000,17,page 1
+kocaer,UPN 140,UPN,16,kg/m,16.000000,0.500000,"20,4",page 1
+kocaer,UPN 160,UPN,"18,8",kg/m,18.800000,0.050000,24,page 1
+kocaer,UPN 180,UPN,22,kg/m,22.000000,0.500000,28,page 1
+kocaer,UPN 200,UPN,"25,3",kg/m,25.300000,0.050000,"32,2",page 1
+kocaer,UPN 220,UPN,"29,4",kg/m,29.400000,0.050000,"37,4",page 1
+kocaer,UPN 240,UPN,"33,2",kg/m,33.200000,0.050000,"42,3",page 1
+kocaer,UPN 260,UPN,"37,9",kg/m,37.900000,0.050000,"48,3",page 1
+kocaer,UPN 280,UPN,"41,8",kg/m,41.800000,0.050000,"53,3",page 1
+kocaer,UPN 300,UPN,"46,2",kg/m,46.200000,0.050000,"58,8",page 1
+kocaer,UPN 50,UPN,"5,6",kg/m,5.600000,0.050000,"7,1",page 1
+kocaer,UPN 65,UPN,"7,1",kg/m,7.100000,0.050000,9,page 1
+kocaer,UPN 80,UPN,"8,6",kg/m,8.600000,0.050000,11,page 1
+pm,IPE 100,IPE,"8,1",kg/m,8.100000,0.050000,"10,32",pm-ipe.html table 3 row 2
+pm,IPE 120,IPE,"10,4",kg/m,10.400000,0.050000,"13,21",pm-ipe.html table 3 row 3
+pm,IPE 140,IPE,"12,9",kg/m,12.900000,0.050000,"16,43",pm-ipe.html table 3 row 4
+pm,IPE 160,IPE,"15,8",kg/m,15.800000,0.050000,"20,09",pm-ipe.html table 3 row 5
+pm,IPE 180,IPE,"18,8",kg/m,18.800000,0.050000,"23,95",pm-ipe.html table 3 row 6
+pm,IPE 200,IPE,"22,4",kg/m,22.400000,0.050000,"28,48",pm-ipe.html table 3 row 7
+pm,IPE 220,IPE,"26,2",kg/m,26.200000,0.050000,"33,37",pm-ipe.html table 3 row 8
+pm,IPE 240,IPE,"30,7",kg/m,30.700000,0.050000,"39,12",pm-ipe.html table 3 row 9
+pm,IPE 270,IPE,"36,1",kg/m,36.100000,0.050000,"45,95",pm-ipe.html table 3 row 10
+pm,IPE 300,IPE,"42,2",kg/m,42.200000,0.050000,"53,81",pm-ipe.html table 3 row 11
+pm,IPE 330,IPE,"49,1",kg/m,49.100000,0.050000,"62,61",pm-ipe.html table 3 row 12
+pm,IPE 360,IPE,"57,1",kg/m,57.100000,0.050000,"72,73",pm-ipe.html table 3 row 13
+pm,IPE 400,IPE,"66,3",kg/m,66.300000,0.050000,"84,46",pm-ipe.html table 3 row 14
+pm,IPE 450,IPE,"77,6",kg/m,77.600000,0.050000,"98,82",pm-ipe.html table 3 row 15
+pm,IPE 500,IPE,"90,7",kg/m,90.700000,0.050000,"115,5",pm-ipe.html table 3 row 16
+pm,IPE 550,IPE,106,kg/m,106.000000,0.500000,"134,4",pm-ipe.html table 3 row 17
+pm,IPE 600,IPE,122,kg/m,122.000000,0.500000,"156,0",pm-ipe.html table 3 row 18
+pm,IPE 80,IPE,"6,0",kg/m,6.000000,0.050000,"7,64",pm-ipe.html table 3 row 1
+pm,UPN 100,UPN,10.6,kg/m,10.600000,0.050000,13.5,pm-upn.html table 0 row 4
+pm,UPN 120,UPN,13.4,kg/m,13.400000,0.050000,17.0,pm-upn.html table 0 row 5
+pm,UPN 140,UPN,16.0,kg/m,16.000000,0.050000,20.4,pm-upn.html table 0 row 6
+pm,UPN 160,UPN,18.8,kg/m,18.800000,0.050000,24.0,pm-upn.html table 0 row 7
+pm,UPN 180,UPN,22.0,kg/m,22.000000,0.050000,28.0,pm-upn.html table 0 row 8
+pm,UPN 200,UPN,25.3,kg/m,25.300000,0.050000,32.2,pm-upn.html table 0 row 9
+pm,UPN 220,UPN,29.4,kg/m,29.400000,0.050000,37.4,pm-upn.html table 0 row 10
+pm,UPN 240,UPN,33.2,kg/m,33.200000,0.050000,42.3,pm-upn.html table 0 row 11
+pm,UPN 260,UPN,37.9,kg/m,37.900000,0.050000,48.3,pm-upn.html table 0 row 12
+pm,UPN 280,UPN,41.8,kg/m,41.800000,0.050000,53.3,pm-upn.html table 0 row 13
+pm,UPN 300,UPN,46.2,kg/m,46.200000,0.050000,58.8,pm-upn.html table 0 row 14
+pm,UPN 320,UPN,59.5,kg/m,59.500000,0.050000,75.8,pm-upn.html table 0 row 15
+pm,UPN 350,UPN,60.6,kg/m,60.600000,0.050000,77.3,pm-upn.html table 0 row 16
+pm,UPN 380,UPN,63.1,kg/m,63.100000,0.050000,80.4,pm-upn.html table 0 row 17
+pm,UPN 400,UPN,71.8,kg/m,71.800000,0.050000,91.5,pm-upn.html table 0 row 18
+pm,UPN 50,UPN,5.59,kg/m,5.590000,0.005000,7.12,pm-upn.html table 0 row 1
+pm,UPN 65,UPN,7.09,kg/m,7.090000,0.005000,9.03,pm-upn.html table 0 row 2
+pm,UPN 80,UPN,8.64,kg/m,8.640000,0.005000,11.0,pm-upn.html table 0 row 3
+stad,HE 1000X249,HE,248.7,kg/m,248.700000,0.050000,,stad-he.html table 12 row 3
+stad,HE 1000X393,HE,392.7,kg/m,392.700000,0.050000,,stad-he.html table 12 row 7
+stad,HE 1000X409,HE,409.2,kg/m,409.200000,0.050000,,stad-he.html table 12 row 8
+stad,HE 1000X415,HE,415.0,kg/m,415.000000,0.050000,,stad-he.html table 12 row 9
+stad,HE 1000X438,HE,436.7,kg/m,436.700000,0.050000,,stad-he.html table 12 row 10
+stad,HE 1000X488,HE,488.3,kg/m,488.300000,0.050000,,stad-he.html table 12 row 11
+stad,HE 1000X494,HE,493.9,kg/m,493.900000,0.050000,,stad-he.html table 12 row 12
+stad,HE 1000X579,HE,578.6,kg/m,578.600000,0.050000,,stad-he.html table 13 row 3
+stad,HE 1000X584,HE,583.8,kg/m,583.800000,0.050000,,stad-he.html table 13 row 4
+stad,HE 600X136,HE,136.4,kg/m,136.400000,0.050000,,stad-he.html table 8 row 8
+stad,HE 600X151,HE,150.5,kg/m,150.500000,0.050000,,stad-he.html table 8 row 10
+stad,HE 600X158,HE,154.2,kg/m,154.200000,0.050000,,stad-he.html table 8 row 11
+stad,HE 600X195,HE,195.2,kg/m,195.200000,0.050000,,stad-he.html table 8 row 12
+stad,HE 600X337,HE,336.9,kg/m,336.900000,0.050000,,stad-he.html table 9 row 5
+stad,HE 600X399,HE,399.1,kg/m,399.100000,0.050000,,stad-he.html table 9 row 6
+stad,HE 650X258,HE,258.7,kg/m,258.700000,0.050000,,stad-he.html table 9 row 10
+stad,HE 650X343,HE,343.5,kg/m,343.500000,0.050000,,stad-he.html table 9 row 12
+stad,HE 650X407,HE,407.3,kg/m,407.300000,0.050000,,stad-he.html table 10 row 3
+stad,HE 700X352,HE,352.2,kg/m,352.200000,0.050000,,stad-he.html table 10 row 8
+stad,HE 700X418,HE,417.6,kg/m,417.600000,0.050000,,stad-he.html table 10 row 9
+stad,HE 800X373,HE,372.6,kg/m,372.600000,0.050000,,stad-he.html table 11 row 4
+stad,HE 800X444,HE,444.3,kg/m,444.300000,0.050000,,stad-he.html table 11 row 5
+stad,HE 900X391,HE,390.7,kg/m,390.700000,0.050000,,stad-he.html table 11 row 10
+stad,HE 900X466,HE,466.0,kg/m,466.000000,0.050000,,stad-he.html table 11 row 11
+stad,HEA 100,HEA,16.7,kg/m,16.700000,0.050000,,stad-he.html table 0 row 4
+stad,HEA 1000,HEA,272.3,kg/m,272.300000,0.050000,,stad-he.html table 12 row 4
+stad,HEA 120,HEA,19.9,kg/m,19.900000,0.050000,,stad-he.html table 0 row 9
+stad,HEA 140,HEA,24.7,kg/m,24.700000,0.050000,,stad-he.html table 1 row 4
+stad,HEA 160,HEA,30.4,kg/m,30.400000,0.050000,,stad-he.html table 1 row 9
+stad,HEA 180,HEA,35.5,kg/m,35.500000,0.050000,,stad-he.html table 2 row 4
+stad,HEA 200,HEA,42.3,kg/m,42.300000,0.050000,,stad-he.html table 2 row 9
+stad,HEA 220,HEA,50.5,kg/m,50.500000,0.050000,,stad-he.html table 3 row 4
+stad,HEA 240,HEA,60.3,kg/m,60.300000,0.050000,,stad-he.html table 3 row 9
+stad,HEA 260,HEA,68.2,kg/m,68.200000,0.050000,,stad-he.html table 4 row 4
+stad,HEA 280,HEA,76.4,kg/m,76.400000,0.050000,,stad-he.html table 4 row 9
+stad,HEA 300,HEA,88.3,kg/m,88.300000,0.050000,,stad-he.html table 5 row 4
+stad,HEA 320,HEA,97.6,kg/m,97.600000,0.050000,,stad-he.html table 5 row 9
+stad,HEA 340,HEA,104.8,kg/m,104.800000,0.050000,,stad-he.html table 6 row 4
+stad,HEA 360,HEA,112.1,kg/m,112.100000,0.050000,,stad-he.html table 6 row 8
+stad,HEA 400,HEA,124.8,kg/m,124.800000,0.050000,,stad-he.html table 6 row 12
+stad,HEA 450,HEA,139.8,kg/m,139.800000,0.050000,,stad-he.html table 7 row 6
+stad,HEA 500,HEA,155.1,kg/m,155.100000,0.050000,,stad-he.html table 7 row 10
+stad,HEA 550,HEA,166.2,kg/m,166.200000,0.050000,,stad-he.html table 8 row 4
+stad,HEA 600,HEA,177.8,kg/m,177.800000,0.050000,,stad-he.html table 8 row 9
+stad,HEA 650,HEA,189.7,kg/m,189.700000,0.050000,,stad-he.html table 9 row 8
+stad,HEA 700,HEA,204.5,kg/m,204.500000,0.050000,,stad-he.html table 10 row 5
+stad,HEA 800,HEA,224.4,kg/m,224.400000,0.050000,,stad-he.html table 10 row 11
+stad,HEA 900,HEA,251.6,kg/m,251.600000,0.050000,,stad-he.html table 11 row 7
+stad,HEAA 100,HEAA,12.2,kg/m,12.200000,0.050000,,stad-he.html table 0 row 3
+stad,HEAA 1000,HEAA,221.5,kg/m,221.500000,0.050000,,stad-he.html table 11 row 12
+stad,HEAA 120,HEAA,14.6,kg/m,14.600000,0.050000,,stad-he.html table 0 row 8
+stad,HEAA 140,HEAA,18.1,kg/m,18.100000,0.050000,,stad-he.html table 1 row 3
+stad,HEAA 160,HEAA,23.8,kg/m,23.800000,0.050000,,stad-he.html table 1 row 8
+stad,HEAA 180,HEAA,28.7,kg/m,28.700000,0.050000,,stad-he.html table 2 row 3
+stad,HEAA 200,HEAA,34.6,kg/m,34.600000,0.050000,,stad-he.html table 2 row 8
+stad,HEAA 220,HEAA,40.4,kg/m,40.400000,0.050000,,stad-he.html table 3 row 3
+stad,HEAA 240,HEAA,47.4,kg/m,47.400000,0.050000,,stad-he.html table 3 row 8
+stad,HEAA 260,HEAA,54.1,kg/m,54.100000,0.050000,,stad-he.html table 4 row 3
+stad,HEAA 280,HEAA,61.3,kg/m,61.300000,0.050000,,stad-he.html table 4 row 8
+stad,HEAA 300,HEAA,69.8,kg/m,69.800000,0.050000,,stad-he.html table 5 row 3
+stad,HEAA 320,HEAA,74.2,kg/m,74.200000,0.050000,,stad-he.html table 5 row 8
+stad,HEAA 340,HEAA,78.9,kg/m,78.900000,0.050000,,stad-he.html table 6 row 3
+stad,HEAA 360,HEAA,83.7,kg/m,83.700000,0.050000,,stad-he.html table 6 row 7
+stad,HEAA 400,HEAA,92.4,kg/m,92.400000,0.050000,,stad-he.html table 6 row 11
+stad,HEAA 450,HEAA,99.7,kg/m,99.700000,0.050000,,stad-he.html table 7 row 5
+stad,HEAA 500,HEAA,107.5,kg/m,107.500000,0.050000,,stad-he.html table 7 row 9
+stad,HEAA 550,HEAA,120.0,kg/m,120.000000,0.050000,,stad-he.html table 8 row 3
+stad,HEAA 600,HEAA,128.8,kg/m,128.800000,0.050000,,stad-he.html table 8 row 7
+stad,HEAA 650,HEAA,138.0,kg/m,138.000000,0.050000,,stad-he.html table 9 row 7
+stad,HEAA 700,HEAA,149.9,kg/m,149.900000,0.050000,,stad-he.html table 10 row 4
+stad,HEAA 800,HEAA,171.5,kg/m,171.500000,0.050000,,stad-he.html table 10 row 10
+stad,HEAA 900,HEAA,198.0,kg/m,198.000000,0.050000,,stad-he.html table 11 row 6
+stad,HEB 100,HEB,20.4,kg/m,20.400000,0.050000,,stad-he.html table 0 row 5
+stad,HEB 1000,HEB,314.0,kg/m,314.000000,0.050000,,stad-he.html table 12 row 5
+stad,HEB 120,HEB,26.7,kg/m,26.700000,0.050000,,stad-he.html table 0 row 10
+stad,HEB 140,HEB,33.7,kg/m,33.700000,0.050000,,stad-he.html table 1 row 5
+stad,HEB 160,HEB,42.6,kg/m,42.600000,0.050000,,stad-he.html table 1 row 10
+stad,HEB 180,HEB,51.2,kg/m,51.200000,0.050000,,stad-he.html table 2 row 5
+stad,HEB 200,HEB,61.3,kg/m,61.300000,0.050000,,stad-he.html table 2 row 10
+stad,HEB 220,HEB,71.5,kg/m,71.500000,0.050000,,stad-he.html table 3 row 5
+stad,HEB 240,HEB,83.2,kg/m,83.200000,0.050000,,stad-he.html table 3 row 10
+stad,HEB 260,HEB,93.0,kg/m,93.000000,0.050000,,stad-he.html table 4 row 5
+stad,HEB 280,HEB,103.1,kg/m,103.100000,0.050000,,stad-he.html table 4 row 10
+stad,HEB 300,HEB,117.0,kg/m,117.000000,0.050000,,stad-he.html table 5 row 5
+stad,HEB 320,HEB,126.7,kg/m,126.700000,0.050000,,stad-he.html table 5 row 10
+stad,HEB 340,HEB,134.2,kg/m,134.200000,0.050000,,stad-he.html table 6 row 5
+stad,HEB 360,HEB,141.8,kg/m,141.800000,0.050000,,stad-he.html table 6 row 9
+stad,HEB 400,HEB,155.3,kg/m,155.300000,0.050000,,stad-he.html table 7 row 3
+stad,HEB 450,HEB,171.1,kg/m,171.100000,0.050000,,stad-he.html table 7 row 7
+stad,HEB 500,HEB,187.3,kg/m,187.300000,0.050000,,stad-he.html table 7 row 11
+stad,HEB 550,HEB,199.4,kg/m,199.400000,0.050000,,stad-he.html table 8 row 5
+stad,HEB 600,HEB,211.9,kg/m,211.900000,0.050000,,stad-he.html table 9 row 3
+stad,HEB 650,HEB,224.8,kg/m,224.800000,0.050000,,stad-he.html table 9 row 9
+stad,HEB 700,HEB,240.5,kg/m,240.500000,0.050000,,stad-he.html table 10 row 6
+stad,HEB 800,HEB,262.3,kg/m,262.300000,0.050000,,stad-he.html table 10 row 12
+stad,HEB 900,HEB,291.5,kg/m,291.500000,0.050000,,stad-he.html table 11 row 8
+stad,HEM 100,HEM,41.8,kg/m,41.800000,0.050000,,stad-he.html table 0 row 7
+stad,HEM 1000,HEM,348.7,kg/m,348.700000,0.050000,,stad-he.html table 12 row 6
+stad,HEM 120,HEM,52.1,kg/m,52.100000,0.050000,,stad-he.html table 0 row 12
+stad,HEM 140,HEM,63.2,kg/m,63.200000,0.050000,,stad-he.html table 1 row 7
+stad,HEM 160,HEM,76.2,kg/m,76.200000,0.050000,,stad-he.html table 1 row 12
+stad,HEM 180,HEM,88.9,kg/m,88.900000,0.050000,,stad-he.html table 2 row 7
+stad,HEM 200,HEM,103.1,kg/m,103.100000,0.050000,,stad-he.html table 2 row 12
+stad,HEM 220,HEM,117.3,kg/m,117.300000,0.050000,,stad-he.html table 3 row 7
+stad,HEM 240,HEM,156.7,kg/m,156.700000,0.050000,,stad-he.html table 3 row 12
+stad,HEM 260,HEM,172.4,kg/m,172.400000,0.050000,,stad-he.html table 4 row 7
+stad,HEM 280,HEM,188.5,kg/m,188.500000,0.050000,,stad-he.html table 4 row 12
+stad,HEM 300,HEM,237.9,kg/m,237.900000,0.050000,,stad-he.html table 5 row 7
+stad,HEM 320,HEM,245.0,kg/m,245.000000,0.050000,,stad-he.html table 5 row 12
+stad,HEM 340,HEM,247.9,kg/m,247.900000,0.050000,,stad-he.html table 6 row 6
+stad,HEM 360,HEM,250.3,kg/m,250.300000,0.050000,,stad-he.html table 6 row 10
+stad,HEM 400,HEM,255.7,kg/m,255.700000,0.050000,,stad-he.html table 7 row 4
+stad,HEM 450,HEM,263.3,kg/m,263.300000,0.050000,,stad-he.html table 7 row 8
+stad,HEM 500,HEM,270.3,kg/m,270.300000,0.050000,,stad-he.html table 7 row 12
+stad,HEM 550,HEM,278.2,kg/m,278.200000,0.050000,,stad-he.html table 8 row 6
+stad,HEM 600,HEM,285.5,kg/m,285.500000,0.050000,,stad-he.html table 9 row 4
+stad,HEM 650,HEM,293.4,kg/m,293.400000,0.050000,,stad-he.html table 9 row 11
+stad,HEM 700,HEM,300.7,kg/m,300.700000,0.050000,,stad-he.html table 10 row 7
+stad,HEM 800,HEM,317.4,kg/m,317.400000,0.050000,,stad-he.html table 11 row 3
+stad,HEM 900,HEM,332.5,kg/m,332.500000,0.050000,,stad-he.html table 11 row 9
+stad,IPE 100,IPE,8.1,kg/m,8.100000,0.050000,,stad-ipe.html table 0 row 6
+stad,IPE 120,IPE,10.4,kg/m,10.400000,0.050000,,stad-ipe.html table 0 row 8
+stad,IPE 140,IPE,12.9,kg/m,12.900000,0.050000,,stad-ipe.html table 0 row 10
+stad,IPE 160,IPE,15.8,kg/m,15.800000,0.050000,,stad-ipe.html table 0 row 12
+stad,IPE 180,IPE,18.8,kg/m,18.800000,0.050000,,stad-ipe.html table 1 row 4
+stad,IPE 200,IPE,22.4,kg/m,22.400000,0.050000,,stad-ipe.html table 1 row 7
+stad,IPE 220,IPE,26.2,kg/m,26.200000,0.050000,,stad-ipe.html table 1 row 10
+stad,IPE 240,IPE,30.7,kg/m,30.700000,0.050000,,stad-ipe.html table 2 row 3
+stad,IPE 270,IPE,36.1,kg/m,36.100000,0.050000,,stad-ipe.html table 2 row 6
+stad,IPE 300,IPE,42.2,kg/m,42.200000,0.050000,,stad-ipe.html table 2 row 9
+stad,IPE 330,IPE,49.1,kg/m,49.100000,0.050000,,stad-ipe.html table 2 row 12
+stad,IPE 360,IPE,57.1,kg/m,57.100000,0.050000,,stad-ipe.html table 3 row 5
+stad,IPE 400,IPE,66.3,kg/m,66.300000,0.050000,,stad-ipe.html table 3 row 8
+stad,IPE 450,IPE,77.6,kg/m,77.600000,0.050000,,stad-ipe.html table 3 row 11
+stad,IPE 500,IPE,90.7,kg/m,90.700000,0.050000,,stad-ipe.html table 4 row 5
+stad,IPE 500X192,IPE,191.8,kg/m,191.800000,0.050000,,stad-ipe.html table 4 row 7
+stad,IPE 550,IPE,105.5,kg/m,105.500000,0.050000,,stad-ipe.html table 4 row 9
+stad,IPE 600,IPE,122.5,kg/m,122.500000,0.050000,,stad-ipe.html table 5 row 3
+stad,IPE 600X216,IPE,216.3,kg/m,216.300000,0.050000,,stad-ipe.html table 5 row 6
+stad,IPE 600X241,IPE,240.5,kg/m,240.500000,0.050000,,stad-ipe.html table 5 row 7
+stad,IPE 750X134,IPE,133.9,kg/m,133.900000,0.050000,,stad-ipe.html table 5 row 8
+stad,IPE 750X137,IPE,137.1,kg/m,137.100000,0.050000,,stad-ipe.html table 5 row 9
+stad,IPE 750X147,IPE,147.2,kg/m,147.200000,0.050000,,stad-ipe.html table 5 row 10
+stad,IPE 750X173,IPE,173.7,kg/m,173.700000,0.050000,,stad-ipe.html table 5 row 11
+stad,IPE 750X196,IPE,196.9,kg/m,196.900000,0.050000,,stad-ipe.html table 5 row 12
+stad,IPE 750X210,IPE,210.1,kg/m,210.100000,0.050000,,stad-ipe.html table 6 row 3
+stad,IPE 80,IPE,6.0,kg/m,6.000000,0.050000,,stad-ipe.html table 0 row 4
+stad,IPE A 100,IPE A,6.9,kg/m,6.900000,0.050000,,stad-ipe.html table 0 row 5
+stad,IPE A 120,IPE A,8.7,kg/m,8.700000,0.050000,,stad-ipe.html table 0 row 7
+stad,IPE A 140,IPE A,10.5,kg/m,10.500000,0.050000,,stad-ipe.html table 0 row 9
+stad,IPE A 160,IPE A,12.7,kg/m,12.700000,0.050000,,stad-ipe.html table 0 row 11
+stad,IPE A 180,IPE A,15.4,kg/m,15.400000,0.050000,,stad-ipe.html table 1 row 3
+stad,IPE A 200,IPE A,18.4,kg/m,18.400000,0.050000,,stad-ipe.html table 1 row 6
+stad,IPE A 220,IPE A,22.2,kg/m,22.200000,0.050000,,stad-ipe.html table 1 row 9
+stad,IPE A 240,IPE A,26.1,kg/m,26.100000,0.050000,,stad-ipe.html table 1 row 12
+stad,IPE A 270,IPE A,30.7,kg/m,30.700000,0.050000,,stad-ipe.html table 2 row 5
+stad,IPE A 300,IPE A,36.5,kg/m,36.500000,0.050000,,stad-ipe.html table 2 row 8
+stad,IPE A 330,IPE A,43.0,kg/m,43.000000,0.050000,,stad-ipe.html table 2 row 11
+stad,IPE A 360,IPE A,50.2,kg/m,50.200000,0.050000,,stad-ipe.html table 3 row 4
+stad,IPE A 400,IPE A,57.4,kg/m,57.400000,0.050000,,stad-ipe.html table 3 row 7
+stad,IPE A 450,IPE A,67.2,kg/m,67.200000,0.050000,,stad-ipe.html table 3 row 10
+stad,IPE A 500,IPE A,79.4,kg/m,79.400000,0.050000,,stad-ipe.html table 4 row 4
+stad,IPE A 550,IPE A,92.1,kg/m,92.100000,0.050000,,stad-ipe.html table 4 row 8
+stad,IPE A 600,IPE A,107.6,kg/m,107.600000,0.050000,,stad-ipe.html table 4 row 12
+stad,IPE A 80,IPE A,5.0,kg/m,5.000000,0.050000,,stad-ipe.html table 0 row 3
+stad,IPE O 180,IPE O,21.3,kg/m,21.300000,0.050000,,stad-ipe.html table 1 row 5
+stad,IPE O 200,IPE O,25.1,kg/m,25.100000,0.050000,,stad-ipe.html table 1 row 8
+stad,IPE O 220,IPE O,29.4,kg/m,29.400000,0.050000,,stad-ipe.html table 1 row 11
+stad,IPE O 240,IPE O,34.3,kg/m,34.300000,0.050000,,stad-ipe.html table 2 row 4
+stad,IPE O 270,IPE O,42.3,kg/m,42.300000,0.050000,,stad-ipe.html table 2 row 7
+stad,IPE O 300,IPE O,49.3,kg/m,49.300000,0.050000,,stad-ipe.html table 2 row 10
+stad,IPE O 330,IPE O,57.0,kg/m,57.000000,0.050000,,stad-ipe.html table 3 row 3
+stad,IPE O 360,IPE O,66.0,kg/m,66.000000,0.050000,,stad-ipe.html table 3 row 6
+stad,IPE O 400,IPE O,75.7,kg/m,75.700000,0.050000,,stad-ipe.html table 3 row 9
+stad,IPE O 450,IPE O,92.4,kg/m,92.400000,0.050000,,stad-ipe.html table 3 row 12
+stad,IPE O 500,IPE O,107.3,kg/m,107.300000,0.050000,,stad-ipe.html table 4 row 6
+stad,IPE O 550,IPE O,122.5,kg/m,122.500000,0.050000,,stad-ipe.html table 4 row 10
+stad,IPE O 600,IPE O,154.5,kg/m,154.500000,0.050000,,stad-ipe.html table 5 row 5
+stad,IPE V 450,IPE V,103.6,kg/m,103.600000,0.050000,,stad-ipe.html table 4 row 3
+stad,IPE V 550,IPE V,158.6,kg/m,158.600000,0.050000,,stad-ipe.html table 4 row 11
+stad,L 100X100X10,L equal,15.1,kg/m,15.100000,0.050000,,stad-l.html table 3 row 7
+stad,L 100X100X12,L equal,17.8,kg/m,17.800000,0.050000,,stad-l.html table 3 row 8
+stad,L 100X100X7,L equal,10.8,kg/m,10.800000,0.050000,,stad-l.html table 3 row 5
+stad,L 100X100X8,L equal,12.2,kg/m,12.200000,0.050000,,stad-l.html table 3 row 6
+stad,L 110X110X10,L equal,16.6,kg/m,16.600000,0.050000,,stad-l.html table 3 row 11
+stad,L 110X110X12,L equal,19.7,kg/m,19.700000,0.050000,,stad-l.html table 3 row 12
+stad,L 110X110X8,L equal,13.4,kg/m,13.400000,0.050000,,stad-l.html table 3 row 9
+stad,L 110X110X9,L equal,15.0,kg/m,15.000000,0.050000,,stad-l.html table 3 row 10
+stad,L 120X120X10,L equal,18.2,kg/m,18.200000,0.050000,,stad-l.html table 4 row 5
+stad,L 120X120X11,L equal,19.9,kg/m,19.900000,0.050000,,stad-l.html table 4 row 6
+stad,L 120X120X12,L equal,21.6,kg/m,21.600000,0.050000,,stad-l.html table 4 row 7
+stad,L 120X120X13,L equal,23.3,kg/m,23.300000,0.050000,,stad-l.html table 4 row 8
+stad,L 120X120X15,L equal,26.6,kg/m,26.600000,0.050000,,stad-l.html table 4 row 9
+stad,L 120X120X16,L equal,28.3,kg/m,28.300000,0.050000,,stad-l.html table 4 row 10
+stad,L 120X120X8,L equal,14.7,kg/m,14.700000,0.050000,,stad-l.html table 4 row 3
+stad,L 120X120X9,L equal,16.5,kg/m,16.500000,0.050000,,stad-l.html table 4 row 4
+stad,L 130X130X12,L equal,23.6,kg/m,23.600000,0.050000,,stad-l.html table 4 row 11
+stad,L 140X140X10,L equal,21.4,kg/m,21.400000,0.050000,,stad-l.html table 4 row 12
+stad,L 140X140X12,L equal,25.5,kg/m,25.500000,0.050000,,stad-l.html table 5 row 3
+stad,L 140X140X13,L equal,27.4,kg/m,27.400000,0.050000,,stad-l.html table 5 row 4
+stad,L 140X140X14,L equal,29.4,kg/m,29.400000,0.050000,,stad-l.html table 5 row 5
+stad,L 140X140X15,L equal,31.4,kg/m,31.400000,0.050000,,stad-l.html table 5 row 6
+stad,L 150X150X10,L equal,23.0,kg/m,23.000000,0.050000,,stad-l.html table 5 row 7
+stad,L 150X150X11,L equal,25.2,kg/m,25.200000,0.050000,,stad-l.html table 5 row 8
+stad,L 150X150X12,L equal,27.3,kg/m,27.300000,0.050000,,stad-l.html table 5 row 9
+stad,L 150X150X13,L equal,29.5,kg/m,29.500000,0.050000,,stad-l.html table 5 row 10
+stad,L 150X150X14,L equal,31.6,kg/m,31.600000,0.050000,,stad-l.html table 5 row 11
+stad,L 150X150X15,L equal,33.8,kg/m,33.800000,0.050000,,stad-l.html table 5 row 12
+stad,L 150X150X16,L equal,36.0,kg/m,36.000000,0.050000,,stad-l.html table 6 row 3
+stad,L 150X150X18,L equal,40.1,kg/m,40.100000,0.050000,,stad-l.html table 6 row 4
+stad,L 150X150X20,L equal,44.2,kg/m,44.200000,0.050000,,stad-l.html table 6 row 5
+stad,L 152X152X15.9,L equal,36.0,kg/m,36.000000,0.050000,,stad-l.html table 6 row 7
+stad,L 152X152X9.5,L equal,22.1,kg/m,22.100000,0.050000,,stad-l.html table 6 row 6
+stad,L 160X160X14,L equal,33.9,kg/m,33.900000,0.050000,,stad-l.html table 6 row 8
+stad,L 160X160X15,L equal,36.2,kg/m,36.200000,0.050000,,stad-l.html table 6 row 9
+stad,L 160X160X16,L equal,38.4,kg/m,38.400000,0.050000,,stad-l.html table 6 row 10
+stad,L 160X160X17,L equal,40.7,kg/m,40.700000,0.050000,,stad-l.html table 6 row 11
+stad,L 160X160X18,L equal,42.9,kg/m,42.900000,0.050000,,stad-l.html table 6 row 12
+stad,L 160X160X19,L equal,45.1,kg/m,45.100000,0.050000,,stad-l.html table 7 row 3
+stad,L 160X160X20,L equal,47.3,kg/m,47.300000,0.050000,,stad-l.html table 7 row 4
+stad,L 180X180X13,L equal,35.7,kg/m,35.700000,0.050000,,stad-l.html table 7 row 5
+stad,L 180X180X14,L equal,38.3,kg/m,38.300000,0.050000,,stad-l.html table 7 row 6
+stad,L 180X180X15,L equal,40.9,kg/m,40.900000,0.050000,,stad-l.html table 7 row 7
+stad,L 180X180X16,L equal,43.5,kg/m,43.500000,0.050000,,stad-l.html table 7 row 8
+stad,L 180X180X17,L equal,46.1,kg/m,46.100000,0.050000,,stad-l.html table 7 row 9
+stad,L 180X180X18,L equal,48.6,kg/m,48.600000,0.050000,,stad-l.html table 7 row 10
+stad,L 180X180X19,L equal,51.1,kg/m,51.100000,0.050000,,stad-l.html table 7 row 11
+stad,L 180X180X20,L equal,53.7,kg/m,53.700000,0.050000,,stad-l.html table 7 row 12
+stad,L 180X180X22,L equal,58.6,kg/m,58.600000,0.050000,,stad-l.html table 8 row 3
+stad,L 200X200X12,L equal,36.8,kg/m,36.800000,0.050000,,stad-l.html table 8 row 4
+stad,L 200X200X13,L equal,39.8,kg/m,39.800000,0.050000,,stad-l.html table 8 row 5
+stad,L 200X200X14,L equal,42.7,kg/m,42.700000,0.050000,,stad-l.html table 8 row 6
+stad,L 200X200X15,L equal,45.6,kg/m,45.600000,0.050000,,stad-l.html table 8 row 7
+stad,L 200X200X16,L equal,48.5,kg/m,48.500000,0.050000,,stad-l.html table 8 row 8
+stad,L 200X200X17,L equal,51.4,kg/m,51.400000,0.050000,,stad-l.html table 8 row 9
+stad,L 200X200X18,L equal,54.2,kg/m,54.200000,0.050000,,stad-l.html table 8 row 10
+stad,L 200X200X19,L equal,57.1,kg/m,57.100000,0.050000,,stad-l.html table 8 row 11
+stad,L 200X200X20,L equal,59.9,kg/m,59.900000,0.050000,,stad-l.html table 8 row 12
+stad,L 200X200X21,L equal,62.7,kg/m,62.700000,0.050000,,stad-l.html table 9 row 3
+stad,L 200X200X22,L equal,65.5,kg/m,65.500000,0.050000,,stad-l.html table 9 row 4
+stad,L 200X200X23,L equal,68.4,kg/m,68.400000,0.050000,,stad-l.html table 9 row 5
+stad,L 200X200X24,L equal,71.4,kg/m,71.400000,0.050000,,stad-l.html table 9 row 6
+stad,L 200X200X25,L equal,73.9,kg/m,73.900000,0.050000,,stad-l.html table 9 row 7
+stad,L 200X200X26,L equal,76.6,kg/m,76.600000,0.050000,,stad-l.html table 9 row 8
+stad,L 200X200X28,L equal,82.0,kg/m,82.000000,0.050000,,stad-l.html table 9 row 9
+stad,L 203X203X12.7,L equal,39.3,kg/m,39.300000,0.050000,,stad-l.html table 9 row 10
+stad,L 203X203X14.3,L equal,44.0,kg/m,44.000000,0.050000,,stad-l.html table 9 row 11
+stad,L 203X203X15.9,L equal,48.7,kg/m,48.700000,0.050000,,stad-l.html table 9 row 12
+stad,L 203X203X19.0,L equal,57.8,kg/m,57.800000,0.050000,,stad-l.html table 10 row 3
+stad,L 203X203X22.2,L equal,66.7,kg/m,66.700000,0.050000,,stad-l.html table 10 row 4
+stad,L 203X203X25.4,L equal,76.0,kg/m,76.000000,0.050000,,stad-l.html table 10 row 5
+stad,L 203X203X28.6,L equal,84.8,kg/m,84.800000,0.050000,,stad-l.html table 10 row 6
+stad,L 20X20X3,L equal,0.9,kg/m,0.900000,0.050000,,stad-l.html table 0 row 3
+stad,L 250X250X17,L equal,64.4,kg/m,64.400000,0.050000,,stad-l.html table 10 row 7
+stad,L 250X250X18,L equal,67.8,kg/m,67.800000,0.050000,,stad-l.html table 10 row 8
+stad,L 250X250X19,L equal,71.7,kg/m,71.700000,0.050000,,stad-l.html table 10 row 9
+stad,L 250X250X20,L equal,75.7,kg/m,75.700000,0.050000,,stad-l.html table 10 row 10
+stad,L 250X250X21,L equal,79.3,kg/m,79.300000,0.050000,,stad-l.html table 10 row 11
+stad,L 250X250X22,L equal,83.2,kg/m,83.200000,0.050000,,stad-l.html table 10 row 12
+stad,L 250X250X23,L equal,86.4,kg/m,86.400000,0.050000,,stad-l.html table 11 row 3
+stad,L 250X250X24,L equal,90.3,kg/m,90.300000,0.050000,,stad-l.html table 11 row 4
+stad,L 250X250X25,L equal,93.4,kg/m,93.400000,0.050000,,stad-l.html table 11 row 5
+stad,L 250X250X26,L equal,97.3,kg/m,97.300000,0.050000,,stad-l.html table 11 row 6
+stad,L 250X250X27,L equal,100.5,kg/m,100.500000,0.050000,,stad-l.html table 11 row 7
+stad,L 250X250X28,L equal,104.4,kg/m,104.400000,0.050000,,stad-l.html table 11 row 8
+stad,L 250X250X30,L equal,110.7,kg/m,110.700000,0.050000,,stad-l.html table 11 row 10
+stad,L 250X250X31,L equal,114.1,kg/m,114.100000,0.050000,,stad-l.html table 11 row 11
+stad,L 250X250X33,L equal,121.0,kg/m,121.000000,0.050000,,stad-l.html table 12 row 3
+stad,L 250X250X34,L equal,124.3,kg/m,124.300000,0.050000,,stad-l.html table 12 row 4
+stad,L 250X250X35,L equal,128.0,kg/m,128.000000,0.050000,,stad-l.html table 12 row 5
+stad,L 254X254X19.0,L equal,73.1,kg/m,73.100000,0.050000,,stad-l.html table 12 row 6
+stad,L 254X254X22.2,L equal,84.7,kg/m,84.700000,0.050000,,stad-l.html table 12 row 7
+stad,L 254X254X25.4,L equal,96.2,kg/m,96.200000,0.050000,,stad-l.html table 12 row 8
+stad,L 254X254X28.6,L equal,107.7,kg/m,107.700000,0.050000,,stad-l.html table 12 row 9
+stad,L 254X254X31.2,L equal,118.8,kg/m,118.800000,0.050000,,stad-l.html table 12 row 10
+stad,L 25X25X3,L equal,1.1,kg/m,1.100000,0.050000,,stad-l.html table 0 row 4
+stad,L 25X25X4,L equal,1.5,kg/m,1.500000,0.050000,,stad-l.html table 0 row 5
+stad,L 300X300X25,L equal,112.0,kg/m,112.000000,0.050000,,stad-l.html table 12 row 11
+stad,L 300X300X26,L equal,116.3,kg/m,116.300000,0.050000,,stad-l.html table 12 row 12
+stad,L 300X300X27,L equal,120.7,kg/m,120.700000,0.050000,,stad-l.html table 13 row 3
+stad,L 300X300X28,L equal,124.9,kg/m,124.900000,0.050000,,stad-l.html table 13 row 4
+stad,L 300X300X29,L equal,129.2,kg/m,129.200000,0.050000,,stad-l.html table 13 row 5
+stad,L 300X300X30,L equal,133.5,kg/m,133.500000,0.050000,,stad-l.html table 13 row 6
+stad,L 300X300X31,L equal,137.7,kg/m,137.700000,0.050000,,stad-l.html table 13 row 7
+stad,L 300X300X32,L equal,141.8,kg/m,141.800000,0.050000,,stad-l.html table 13 row 8
+stad,L 300X300X33,L equal,146.1,kg/m,146.100000,0.050000,,stad-l.html table 13 row 9
+stad,L 300X300X34,L equal,150.2,kg/m,150.200000,0.050000,,stad-l.html table 13 row 10
+stad,L 300X300X35,L equal,154.4,kg/m,154.400000,0.050000,,stad-l.html table 13 row 11
+stad,L 305X305X25.4,L equal,115.6,kg/m,115.600000,0.050000,,stad-l.html table 13 row 12
+stad,L 305X305X31.2,L equal,143.2,kg/m,143.200000,0.050000,,stad-l.html table 14 row 3
+stad,L 30X30X3,L equal,1.4,kg/m,1.400000,0.050000,,stad-l.html table 0 row 6
+stad,L 30X30X4,L equal,1.8,kg/m,1.800000,0.050000,,stad-l.html table 0 row 7
+stad,L 35X35X4,L equal,2.1,kg/m,2.100000,0.050000,,stad-l.html table 0 row 8
+stad,L 40X40X4,L equal,2.4,kg/m,2.400000,0.050000,,stad-l.html table 0 row 9
+stad,L 40X40X5,L equal,3.0,kg/m,3.000000,0.050000,,stad-l.html table 0 row 10
+stad,L 45X45X4.5,L equal,3.1,kg/m,3.100000,0.050000,,stad-l.html table 0 row 11
+stad,L 50X50X4,L equal,3.1,kg/m,3.100000,0.050000,,stad-l.html table 0 row 12
+stad,L 50X50X5,L equal,3.8,kg/m,3.800000,0.050000,,stad-l.html table 1 row 3
+stad,L 50X50X6,L equal,4.5,kg/m,4.500000,0.050000,,stad-l.html table 1 row 4
+stad,L 55X55X5,L equal,4.2,kg/m,4.200000,0.050000,,stad-l.html table 1 row 5
+stad,L 60X60X5,L equal,4.6,kg/m,4.600000,0.050000,,stad-l.html table 1 row 6
+stad,L 60X60X6,L equal,5.4,kg/m,5.400000,0.050000,,stad-l.html table 1 row 7
+stad,L 60X60X8,L equal,7.1,kg/m,7.100000,0.050000,,stad-l.html table 1 row 8
+stad,L 65X65X5,L equal,5.0,kg/m,5.000000,0.050000,,stad-l.html table 1 row 9
+stad,L 65X65X7,L equal,6.8,kg/m,6.800000,0.050000,,stad-l.html table 1 row 10
+stad,L 70X70X5,L equal,5.4,kg/m,5.400000,0.050000,,stad-l.html table 1 row 11
+stad,L 70X70X6,L equal,6.4,kg/m,6.400000,0.050000,,stad-l.html table 1 row 12
+stad,L 70X70X7,L equal,7.4,kg/m,7.400000,0.050000,,stad-l.html table 2 row 3
+stad,L 75X75X5,L equal,5.8,kg/m,5.800000,0.050000,,stad-l.html table 2 row 4
+stad,L 75X75X6,L equal,6.9,kg/m,6.900000,0.050000,,stad-l.html table 2 row 5
+stad,L 75X75X8,L equal,8.9,kg/m,8.900000,0.050000,,stad-l.html table 2 row 6
+stad,L 80X80X10,L equal,11.9,kg/m,11.900000,0.050000,,stad-l.html table 2 row 9
+stad,L 80X80X5,L equal,6.2,kg/m,6.200000,0.050000,,stad-l.html table 2 row 7
+stad,L 80X80X8,L equal,9.7,kg/m,9.700000,0.050000,,stad-l.html table 2 row 8
+stad,L 90X90X10,L equal,13.4,kg/m,13.400000,0.050000,,stad-l.html table 3 row 4
+stad,L 90X90X5,L equal,7.0,kg/m,7.000000,0.050000,,stad-l.html table 2 row 10
+stad,L 90X90X7,L equal,9.6,kg/m,9.600000,0.050000,,stad-l.html table 2 row 11
+stad,L 90X90X8,L equal,10.9,kg/m,10.900000,0.050000,,stad-l.html table 2 row 12
+stad,L 90X90X9,L equal,12.2,kg/m,12.200000,0.050000,,stad-l.html table 3 row 3
+stad,L 120X80X10,L unequal,15.0,kg/m,15.000000,0.050000,,stad-l.html table 14 row 5
+stad,L 120X80X12,L unequal,17.8,kg/m,17.800000,0.050000,,stad-l.html table 14 row 6
+stad,L 120X80X8,L unequal,12.2,kg/m,12.200000,0.050000,,stad-l.html table 14 row 4
+stad,L 130X65X10,L unequal,14.6,kg/m,14.600000,0.050000,,stad-l.html table 14 row 8
+stad,L 130X65X8,L unequal,11.8,kg/m,11.800000,0.050000,,stad-l.html table 14 row 7
+stad,L 150X100X10,L unequal,19.0,kg/m,19.000000,0.050000,,stad-l.html table 15 row 7
+stad,L 150X100X12,L unequal,22.5,kg/m,22.500000,0.050000,,stad-l.html table 15 row 8
+stad,L 150X100X14,L unequal,26.1,kg/m,26.100000,0.050000,,stad-l.html table 15 row 9
+stad,L 150X100X25,L unequal,46.3,kg/m,46.300000,0.050000,,stad-l.html table 15 row 10
+stad,L 150X75X10,L unequal,17.0,kg/m,17.000000,0.050000,,stad-l.html table 14 row 10
+stad,L 150X75X11,L unequal,18.6,kg/m,18.600000,0.050000,,stad-l.html table 14 row 11
+stad,L 150X75X12,L unequal,20.2,kg/m,20.200000,0.050000,,stad-l.html table 14 row 12
+stad,L 150X75X9,L unequal,15.4,kg/m,15.400000,0.050000,,stad-l.html table 14 row 9
+stad,L 150X90X10,L unequal,18.2,kg/m,18.200000,0.050000,,stad-l.html table 15 row 3
+stad,L 150X90X11,L unequal,19.9,kg/m,19.900000,0.050000,,stad-l.html table 15 row 4
+stad,L 150X90X12,L unequal,21.6,kg/m,21.600000,0.050000,,stad-l.html table 15 row 5
+stad,L 150X90X15,L unequal,26.6,kg/m,26.600000,0.050000,,stad-l.html table 15 row 6
+stad,L 160X80X10,L unequal,18.2,kg/m,18.200000,0.050000,,stad-l.html table 15 row 11
+stad,L 160X80X12,L unequal,21.6,kg/m,21.600000,0.050000,,stad-l.html table 15 row 12
+stad,L 200X100X10,L unequal,23.0,kg/m,23.000000,0.050000,,stad-l.html table 16 row 3
+stad,L 200X100X12,L unequal,27.3,kg/m,27.300000,0.050000,,stad-l.html table 16 row 4
+stad,L 200X100X14,L unequal,31.6,kg/m,31.600000,0.050000,,stad-l.html table 16 row 5
+stad,L 200X100X15,L unequal,33.7,kg/m,33.700000,0.050000,,stad-l.html table 16 row 6
+stad,L 200X100X16,L unequal,35.9,kg/m,35.900000,0.050000,,stad-l.html table 16 row 7
+stad,UPN 100,UPN,10.6,kg/m,10.600000,0.050000,,stad-upn.html table 0 row 4
+stad,UPN 120,UPN,13.3,kg/m,13.300000,0.050000,,stad-upn.html table 0 row 5
+stad,UPN 140,UPN,16.0,kg/m,16.000000,0.050000,,stad-upn.html table 0 row 6
+stad,UPN 160,UPN,18.8,kg/m,18.800000,0.050000,,stad-upn.html table 0 row 7
+stad,UPN 180,UPN,22.0,kg/m,22.000000,0.050000,,stad-upn.html table 0 row 8
+stad,UPN 200,UPN,25.3,kg/m,25.300000,0.050000,,stad-upn.html table 0 row 9
+stad,UPN 220,UPN,29.4,kg/m,29.400000,0.050000,,stad-upn.html table 0 row 10
+stad,UPN 240,UPN,33.2,kg/m,33.200000,0.050000,,stad-upn.html table 0 row 11
+stad,UPN 260,UPN,37.9,kg/m,37.900000,0.050000,,stad-upn.html table 0 row 12
+stad,UPN 280,UPN,41.8,kg/m,41.800000,0.050000,,stad-upn.html table 1 row 3
+stad,UPN 300,UPN,46.2,kg/m,46.200000,0.050000,,stad-upn.html table 1 row 4
+stad,UPN 320,UPN,59.5,kg/m,59.500000,0.050000,,stad-upn.html table 1 row 5
+stad,UPN 350,UPN,60.7,kg/m,60.700000,0.050000,,stad-upn.html table 1 row 6
+stad,UPN 380,UPN,63.1,kg/m,63.100000,0.050000,,stad-upn.html table 1 row 7
+stad,UPN 400,UPN,71.8,kg/m,71.800000,0.050000,,stad-upn.html table 1 row 8
+stad,UPN 80,UPN,8.6,kg/m,8.600000,0.050000,,stad-upn.html table 0 row 3
