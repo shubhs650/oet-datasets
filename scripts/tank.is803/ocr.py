@@ -32,7 +32,7 @@ import pathlib
 import statistics
 import sys
 
-PAGES = (29, 33, 34, 35, 36, 37, 38, 46)  # 0-based: 6.3.6.2 curb angles; 6.3.8 wind girders; Table 7; 7.7 stairs
+PAGES = (29, 33, 34, 35, 36, 37, 38, 40, 43, 46)  # 0-based: 6.3.6.2 curb angles; 6.3.8 wind girders; Table 7; 6.4.4 roofs; Fig. 9; 7.7 stairs
 SCALE = 4
 
 

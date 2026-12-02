@@ -26,7 +26,7 @@ import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 FIELDS = ["reading", "page", "what", "key", "field", "value", "srcText"]
-PAGES = (29, 33, 34, 35, 36, 37, 38, 46)
+PAGES = (29, 33, 34, 35, 36, 37, 38, 40, 43, 46)
 TABLE_PAGES = {35: "A", 36: "B", 37: "D", 38: "F"}  # first detail on each Table 7 page (B -> C and D -> E split)
 
 
@@ -105,6 +105,20 @@ RULES = [
      {"section": lambda m: section(angle(m.group(1))), "tMinMm": lambda m: int(m.group(2))}),
     ("WIND GIRDER WALKWAY WIDTH", 34, r"width not less than\s+(\d)\s*\.\s*(\d)\s*m clear",
      {"value": lambda m: int(m.group(1)) * 1000 + int(m.group(2)) * 100}),
+    ("ROOF RAFTER OUTER SPACING", 40, r"in the outer ring,\s*their centres shall\s+not be more than\s+(\d+)\s*m\b",
+     {"value": lambda m: int(m.group(1)) * 1000}),
+    ("ROOF RAFTER INNER SPACING", 40, r"inner rings shall not be greater than\s+(\d)\s*\.\s*(\d{1,3})\s*m\b",
+     {"value": lambda m: round(float(f"{m.group(1)}.{m.group(2)}") * 1000)}),
+    # Fig. 9 notes (a drawing page: note text interleaves with layout labels, hence the gaps allowed).
+    ("ROOF CENTRE COLUMN ONLY", 43,
+     r"(?i)T\w?NKS\s+UP\s*[TI]?[O0]\s*(\d+)\s*m\s+DIA\s+HAVE\s+ONE\b.{0,200}?CENTRE\s+COLUMN\s+ONLY",
+     {"dMaxMm": lambda m: int(m.group(1)) * 1000, "value": lambda m: 1}),
+    ("ROOF GIRDER LENGTH", 43, r"(?i)GIRDER\s+LENGTHS\s+PREFERABLY\s+(?:\S+\s+){0,3}?BELOW\s+(\d)\s*[.\-]\s*(\d)\s*m",
+     {"value": lambda m: int(m.group(1)) * 1000 + int(m.group(2)) * 100}),
+    # 'S' for 5 in the decimal ('7.Sm', PP-OCRv3): the only letter read as a digit outside norm().
+    ("ROOF RAFTER SPAN", 43,
+     r"(?i)RAF[TI]ER\s+LENGTH\s+BETWEEN\s+SUPPOR\w+\s+(?:\S+\s+){0,3}?PREFERABLY\s+BELOW\s+(\d)\s*[.\-]\s*([\dS])\s*[m~]",
+     {"value": lambda m: int(m.group(1)) * 1000 + int(m.group(2).replace("S", "5")) * 100}),
     ("GANGWAY WIDTH", 46, r"standard width of such\s+gangways on a tank is\s+(\d+)\s*mm",
      {"value": lambda m: int(m.group(1))}),
     ("HANDRAIL HEIGHT", 46, r"Handrailing of\s+(\d)\s*m height",

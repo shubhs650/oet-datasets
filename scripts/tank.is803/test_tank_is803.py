@@ -93,6 +93,11 @@ class Committed(unittest.TestCase):
         self.assertEqual(by["WIND GIRDER Z COEFFICIENT"]["value"], 0.059)
         self.assertEqual(by["TOP CURB ANGLE 3"]["section"], "ISA 75X75X10")
         self.assertEqual(by["STAIR RISE"]["value"], 200)
+        # Fig. 9 Note 3 prints 8.5 m; the scan's text layer misreads it as 6.5 (both OCR readings: 8-5m)
+        self.assertEqual(by["ROOF GIRDER LENGTH"]["value"], 8500)
+        self.assertEqual((by["ROOF CENTRE COLUMN ONLY"]["dMaxMm"], by["ROOF CENTRE COLUMN ONLY"]["value"]), (15000, 1))
+        self.assertEqual((by["ROOF RAFTER OUTER SPACING"]["value"], by["ROOF RAFTER INNER SPACING"]["value"],
+                          by["ROOF RAFTER SPAN"]["value"]), (2000, 1750, 7500))
         wg = json.loads((ROOT / "datasets" / "preset.wind-girder.json").read_text(encoding="utf-8"))
         c = wg["columns"]
         by = {r[0]: dict(zip(c, r)) for r in wg["rows"]}
