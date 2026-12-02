@@ -1,6 +1,6 @@
 {
   "dataset": "stress.sec2d-small",
-  "retrieved": "2026-12-01",
+  "retrieved": "2026-12-01; rolledalloys and the Outokumpu re-read 2026-12-02",
   "note": "Single-source vendor tables (the maintainer chose this on 2026-12-01 after no two public sources overlapped). Snapshots are not redistributed; extract.py refuses a file whose sha256 differs. Every row needs a human check against its source table before it may carry verifiedBy.",
   "sources": [
     {
@@ -23,7 +23,17 @@
             "S32100",
             "S34700",
             "S31803",
-            "S32750"
+            "S32750",
+            "S41008",
+            "S41000",
+            "S32101",
+            "S31703"
+          ],
+          "unsHighTemp": [
+            "S30409",
+            "S30909",
+            "S31009",
+            "S30815"
           ]
         }
       ]
@@ -73,6 +83,58 @@
           "spec": "SB-265 Gr.2",
           "form": "plate",
           "table": 0
+        }
+      ]
+    },
+    {
+      "id": "rolledalloys",
+      "title": "Rolled Alloys, 'Heat and Corrosion Resistant Alloys: Alloy Performance Guide', 'Maximum Allowable Design Stresses [ASME Boiler and Pressure Vessel Code 2007]', Section VIII Division 1 Tables 1A and 1B, for plate (ksi by °F)",
+      "license": "Public manufacturer brochure; values extracted with attribution",
+      "parser": "rolledalloys",
+      "role": "crosscheck",
+      "columnUns": {
+        "304/304L": [
+          "S30400"
+        ],
+        "316/316L": [
+          "S31600"
+        ],
+        "317/317L": [
+          "S31703"
+        ],
+        "321": [
+          "S32100"
+        ],
+        "2205": [
+          "S31803"
+        ],
+        "LDX 2101": [
+          "S32101"
+        ],
+        "410S": [
+          "S41008"
+        ],
+        "410": [
+          "S41000"
+        ],
+        "304H": [
+          "S30409"
+        ],
+        "309H": [
+          "S30909"
+        ],
+        "310H": [
+          "S31009"
+        ],
+        "RA 253 MA": [
+          "S30815"
+        ]
+      },
+      "files": [
+        {
+          "file": "rolledalloys-alloy-performance-guide.pdf",
+          "url": "https://www.rolledalloys.com/wp-content/uploads/2022/07/Alloy-Performance-Guide.pdf",
+          "sha256": "b4e4b4dd9ded443bbdf80229120f582a63e1203e7126f9cfc2c70731ebba6ea3"
         }
       ]
     }

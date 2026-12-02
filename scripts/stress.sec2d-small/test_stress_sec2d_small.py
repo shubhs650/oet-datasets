@@ -83,8 +83,9 @@ class GoldenRows(unittest.TestCase):
                          [115, 115, 110, 91])
 
     def test_shape(self):
-        self.assertEqual(len(self.d["rows"]), 105)
-        self.assertEqual(len(self.rows), 105)                   # spec + temp is unique
+        self.assertEqual(self.d["version"], "1.1.0")
+        self.assertEqual(len(self.d["rows"]), 132)              # 105 (1.0.0) + 27 cross-checked (1.1.0)
+        self.assertEqual(len(self.rows), 132)                   # spec + temp is unique
         for r in self.rows.values():
             self.assertTrue(r["srcValue"])
             self.assertGreater(r["stressMPa"], 0)
@@ -108,9 +109,10 @@ class MaintainerCheck(unittest.TestCase):
                {"source": "metalspiping", "spec": "SA-516 Gr.70", "form": "plate", "uns": "K02700", "temp": "650",
                 "tempUnit": "F", "stress": "18.8", "stressUnit": "ksi", "where": "table 1 cell 6"}]
         checks = [{"source": "outokumpu", "spec": "SA-240 304", "verifiedBy": "human:x", "verifiedOn": "2026-12-01"}]
-        rows, _ = generate.build(obs, checks)
+        rows, *_ = generate.build(obs, checks)
         self.assertEqual(rows[0][-2:], ["human:x", "2026-12-01"])
-        self.assertEqual(rows[1][-2:], ["", ""])
+        # an unchecked table with no cross-check source is left out (1.1.0 rule)
+        self.assertEqual(len(rows), 1)
 
     def test_check_for_unknown_table_is_refused(self):
         obs = [{"source": "outokumpu", "spec": "SA-240 304", "form": "plate", "uns": "S30400", "temp": "RT",
@@ -123,6 +125,68 @@ class MaintainerCheck(unittest.TestCase):
         d = json.loads(DATASET.read_text())
         i = d["columns"].index("verifiedBy")
         self.assertTrue(all(r[i] for r in d["rows"]))
+
+
+RA_PAGE = ("Design Stresses for ASME\nTemp, °F AL-6XN 20 304/304L 316/316L 317/317L LDX 2101 2205 ZERON 100 400 825\n"
+           "Boiler and Pressure\n" + "Vessel Code 2007\nSection VIII, Division 1, Tables 1A and 1B, for Plate\n"
+           + "\n".join(f"{t} 27.1 22.9 20.0 20.0 20.0 26.9 25.7 31.1 18.7 23.3" for t in range(100, 1100, 50))
+           + "\n1100 – – 9.8 12.4 – – – – – –\nNotes G5\n"
+           "Temp, 410S 410 625 304H 321 309H 310H RA 253 MA RA330 600 800AT\n°F\n"
+           + "\n".join(f"{t} 17.1 18.6 26.7 20.0 20.0 20.0 20.0 24.9 20.0 22.9 16.7" for t in range(100, 1100, 50))
+           + "\nNotes T4\n")
+OKU_HT = ("Mechanical properties, elevated temperatures Table 8\nAUSTENITIC HIGH TEMPERATURE GRADES\n"
+          "Steel name EN R /10 000h, MPa EN R /100 000h, MPa ASME max. design stress , MPa\n"
+          "4948 1.49481 89 28 S304091 64 27 11\n153 MA™ 1.4818 126 42 15 5 88 35 14 5 S30415\n"
+          "253 MA® 1.4835 126 45 19 10 88 35 15 8 S308151 59 22 10 5\n1Creep resisting grades for pressure purposes\n")
+
+
+class CrossCheck(unittest.TestCase):
+    def test_rolledalloys_reads_both_tables_and_skips_dashes(self):
+        obs = extract.parse_rolledalloys([RA_PAGE])
+        by = {(o["spec"], o["temp"]): o["stress"] for o in obs}
+        self.assertEqual(by[("LDX 2101", "100")], "26.9")
+        self.assertEqual(by[("304/304L", "1100")], "9.8")
+        self.assertNotIn(("LDX 2101", "1100"), by)
+        self.assertEqual(by[("RA 253 MA", "1050")], "24.9")
+
+    def test_outokumpu_high_temperature_rows_by_uns(self):
+        rows = extract.parse_outokumpu_high_temp([OKU_HT], ["S30409", "S30815"], "SA-240", "plate")
+        self.assertEqual([(r["spec"], r["temp"], r["stress"]) for r in rows],
+                         [("SA-240 S30409", "600", "64"), ("SA-240 S30409", "700", "27"),
+                          ("SA-240 S30409", "800", "11"), ("SA-240 S30815", "600", "59"),
+                          ("SA-240 S30815", "700", "22"), ("SA-240 S30815", "800", "10"),
+                          ("SA-240 S30815", "900", "5")])
+
+    def test_type_footnote_digit_is_dropped(self):
+        grades = "4438 1.4438 317L6 S31703 SUS 317L 0.02\n"
+        page = ("Table 9\nMax. design stress for pressure equipment\nASME VIII-1 (II D)\n"
+                "4438 1.4438 220 172 147 115 173 143 130 – S31703 138 138 131 109\n")
+        rows = extract.parse_outokumpu_text([grades, page], ["S31703"], "SA-240", "plate")
+        self.assertEqual({r["spec"] for r in rows}, {"SA-240 317L"})
+
+    def test_interp(self):
+        # (200, 20.0) .. (300, 19.6): at 212 °F = 20.0 - 0.4 x 12/100 = 19.952
+        self.assertAlmostEqual(generate.interp([(100, 20.0), (200, 20.0), (300, 19.6)], 212), 19.952)
+        self.assertEqual(generate.interp([(100, 20.0), (200, 20.0)], 100), 20.0)
+        self.assertIsNone(generate.interp([(100, 20.0), (200, 20.0)], 250))
+
+    def test_check_row_tolerance(self):
+        # 317/317L at 392 °F: 19.6 + (18.9 - 19.6) x 92/100 = 18.956 ksi x 6.894757 = 130.70 MPa vs 131: +0.2 % -> ok
+        series = {"S31703": ("ra", "317/317L", [(300, 19.6 * generate.MPA_PER_KSI), (400, 18.9 * generate.MPA_PER_KSI)])}
+        o = {"uns": "S31703", "temp": "200", "tempUnit": "C"}
+        self.assertTrue(generate.check_row(o, [None] * 6 + [131], series)["ok"])
+        # 140 MPa is 7 % off -> not ok; 2 % x 140 + 0.5 = 3.3 MPa allowed, 9.3 MPa apart
+        self.assertFalse(generate.check_row(o, [None] * 6 + [140], series)["ok"])
+        # RT compares at 100 °F, which this series does not reach
+        self.assertIsNone(generate.check_row({**o, "temp": "RT"}, [None] * 6 + [131], series)["other"])
+
+    def test_new_rows_are_script_cross_checked(self):
+        d = json.loads(DATASET.read_text())
+        c = d["columns"]
+        new = [r for r in d["rows"] if r[c.index("verifiedBy")] == "script:stress-crosscheck"]
+        self.assertEqual(len(new), 27)
+        self.assertTrue(all("cross-check rolledalloys" in r[c.index("srcValue")] for r in new))
+        self.assertNotIn(("SA-240 S30815", "900 C"), {(r[0], r[3]) for r in d["rows"]})
 
 
 class Reproducible(unittest.TestCase):
