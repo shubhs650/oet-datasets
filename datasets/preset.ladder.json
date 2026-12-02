@@ -1,0 +1,45 @@
+{
+ "name": "preset.ladder",
+ "version": "1.0.0",
+ "kind": "preset",
+ "source": "Steel fixed ladder and safety cage mass per metre of height. Sources: [cotterman] Cotterman fixed steel ladders, Series F and M, and Series C welded steel cages, flier FL-223 (1/23): model numbers and shipping weights; [triarc] Tri-Arc fixed steel ladders: specification sheet (member sizes) and WebstaurantStore product pages for models WLFS0104-Y to WLFS0120-Y and WLFC1111-Y to WLFC1130-Y (shipping weight, top step height); [ufgs-05-51-33] UFGS 05 51 33 Metal Ladders (Unified Facilities Guide Specifications, WBDG): stringer and rung sizes for vertical ladders",
+ "sourceRevision": "retrieved 2026-12-01; sha256 per file in scripts/preset.ladder/sources.json",
+ "license": "Public product literature; factual values extracted with attribution; US government work, public domain",
+ "units": {
+  "mass": "kg",
+  "length": "mm"
+ },
+ "note": "kg per metre of ladder height. STEEL FIXED LADDER = two side rails and rungs (feeds Ladder.kgPerM); STEEL LADDER CAGE = cage per metre of caged height (feeds cageKgPerM; cages usually start 2.1-2.4 m above the base). Values are medians of catalogue weight slopes and a member-size calculation; the spread is wide (see kgPerMLo/Hi and basis). Approximate engineering default for estimating; every value is editable per project. Not a design value: check the vendor data for the product actually supplied.",
+ "columns": [
+  "key",
+  "kgPerM",
+  "kgPerMLo",
+  "kgPerMHi",
+  "nSources",
+  "basis",
+  "sources",
+  "srcValue"
+ ],
+ "rows": [
+  [
+   "STEEL FIXED LADDER",
+   13.85,
+   12.85,
+   19.52,
+   3,
+   "median of 3 estimates (kg/m): 13.85 = Cotterman Series F catalogue slope 9.30 lb/ft over 47 models (F4S 35 lb at 3 ft ... F50S 462 lb at 49 ft); 19.52 = Tri-Arc WLFS catalogue slope 13.12 lb/ft over 17 models (WLFS0104 97 lb at 3 ft ... WLFS0120 290 lb at 19 ft); 12.85 = member sizes: 2 rails 2.5 x 0.375 in flat + 0.75 in rod rungs 18 in long at 12 in, steel 7850 kg/m3",
+   "cotterman+triarc+ufgs-05-51-33",
+   "[triarc] Side rail 2 - 1/2” x 3/8” flat bar; [triarc] Solid round 3/4” rungs; [triarc] 12” spacing between rungs; [triarc] 18” ladder width; [ufgs-05-51-33] Use 65 by 10 mm 2 1/2 by 3/8 inch steel flats for stringers; [ufgs-05-51-33] 20 mm 3/4 inch diameter steel rods for rungs; [ufgs-05-51-33] spaced no more than 36 cm 14 inches apart; [cotterman] 3' 4 F4S 35; [cotterman] 49' 50 F50S 462 F50SC M50SC 1011; [cotterman] 10' 11 F11S 96 F11SC M11SC 156; [cotterman] 7'6\" C075 229; [cotterman] 27'6\" C275 781; [triarc] MFR #: WLFS0104-Y; Shipping Weight 97 lb.; Top Step Height 3 Feet; [triarc] MFR #: WLFS0120-Y; Shipping Weight 290 lb.; Top Step Height 19 Feet; [triarc] MFR #: WLFC1111-Y; Shipping Weight 250 lb.; Top Step Height 10 Feet; [triarc] MFR #: WLFC1130-Y; Shipping Weight 590 lb.; Top Step Height 29 Feet"
+  ],
+  [
+   "STEEL LADDER CAGE",
+   17.92,
+   7.52,
+   41.07,
+   2,
+   "median of 3 estimates (kg/m): 17.92 = cotterman ladder-with-cage slope 21.34 lb/ft over 40 models (F11SC ... F50SC) minus ladder slope 9.30 lb/ft; 7.52 = triarc ladder-with-cage slope 18.17 lb/ft over 20 models (WLFC1111 ... WLFC1130) minus ladder slope 13.12 lb/ft; 41.07 = Cotterman Series C cage-only catalogue slope 27.60 lb/ft over 21 models (C075 229 lb ... C275 781 lb)",
+   "cotterman+triarc",
+   "[cotterman] 3' 4 F4S 35; [cotterman] 49' 50 F50S 462 F50SC M50SC 1011; [cotterman] 10' 11 F11S 96 F11SC M11SC 156; [cotterman] 7'6\" C075 229; [cotterman] 27'6\" C275 781; [triarc] MFR #: WLFS0104-Y; Shipping Weight 97 lb.; Top Step Height 3 Feet; [triarc] MFR #: WLFS0120-Y; Shipping Weight 290 lb.; Top Step Height 19 Feet; [triarc] MFR #: WLFC1111-Y; Shipping Weight 250 lb.; Top Step Height 10 Feet; [triarc] MFR #: WLFC1130-Y; Shipping Weight 590 lb.; Top Step Height 29 Feet"
+  ]
+ ]
+}

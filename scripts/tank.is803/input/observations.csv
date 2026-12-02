@@ -1,0 +1,292 @@
+reading,page,what,key,field,value,srcText
+textlayer,33,rule,WIND GIRDER Z COEFFICIENT,value,0.059,< = 0.059 D2H
+textlayer,34,rule,WIND GIRDER DESIGN PRESSURE,value,1470,up to 1 470 N/m
+textlayer,34,rule,WIND GIRDER SHELL WIDTH,value,16,distance of 16 plate thicknesses
+textlayer,34,rule,WIND GIRDER MIN ANGLE,section,ISA 60X60X6,"built-up stiffening ring, shall be. 60 x 60 x 6 mm"
+textlayer,34,rule,WIND GIRDER MIN PLATE THICKNESS,value,6,formed or built-up stiffening rings shall be 6 mm
+textlayer,34,rule,OPEN TOP CURB ANGLE GIRDER DEPTH,value,600,more than 0.6 m below the top of the shell
+textlayer,34,rule,OPEN TOP CURB ANGLE 1,section,ISA 60X60X5,provided with a 60 ~60x5 mm top curb angle for 5 mm shells
+textlayer,34,rule,OPEN TOP CURB ANGLE 1,tMaxMm,5,provided with a 60 ~60x5 mm top curb angle for 5 mm shells
+textlayer,34,rule,OPEN TOP CURB ANGLE 2,section,ISA 75X75X6,and with a 75 x 75 x 6 mm angle for shell greater than 5 mm
+textlayer,34,rule,OPEN TOP CURB ANGLE 2,tMinMm,5,and with a 75 x 75 x 6 mm angle for shell greater than 5 mm
+textlayer,34,rule,WIND GIRDER WALKWAY WIDTH,value,600,width not less than 0.6 m clear
+textlayer,46,rule,GANGWAY WIDTH,value,600,standard width of such gangways on a tank is 600 mm
+textlayer,46,rule,HANDRAIL HEIGHT,value,1000,Handrailing of 1 m height
+textlayer,46,rule,TOE BOARD HEIGHT,value,75,toe board not less than 75 mm
+textlayer,46,rule,STAIR INNER HANDRAIL CLEARANCE,value,200,stringer exceeds 200 mm
+textlayer,46,rule,STAIR WIDTH,value,800,Standard width of stairs is 800 mm
+textlayer,46,rule,STAIR TREAD WIDTH,value,250,Standard width of stair treads is 250 mm
+textlayer,46,rule,STAIR MAX ANGLE,value,50,Maximum angle of stairway with a horizontal line shall be 50
+textlayer,46,rule,STAIR RISE,value,200,uniform throughout the height of the stairway and preferably be 200 mm
+textlayer,46,rule,STAIR HANDRAIL HEIGHT MIN,value,750,nose of tread shall be 750 to 850 mm
+textlayer,46,rule,STAIR HANDRAIL HEIGHT MAX,value,850,nose of tread shall be 750 to 850 mm
+textlayer,46,rule,STAIR RAIL POST SPACING,value,2400,along the slope of the railing shall be 2.4 m
+textlayer,29,rule,TOP CURB ANGLE 1,dMaxMm,10000,shall be: a) Tanks up to and including 10 m diameter 65x65x6.0 mm b) Tanks over 10 m and up to and including 65x65x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75 x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 X 100X10~0 mm
+textlayer,29,rule,TOP CURB ANGLE 1,section,ISA 65X65X6,shall be: a) Tanks up to and including 10 m diameter 65x65x6.0 mm b) Tanks over 10 m and up to and including 65x65x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75 x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 X 100X10~0 mm
+textlayer,29,rule,TOP CURB ANGLE 2,dMaxMm,18000,shall be: a) Tanks up to and including 10 m diameter 65x65x6.0 mm b) Tanks over 10 m and up to and including 65x65x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75 x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 X 100X10~0 mm
+textlayer,29,rule,TOP CURB ANGLE 2,section,ISA 65X65X8,shall be: a) Tanks up to and including 10 m diameter 65x65x6.0 mm b) Tanks over 10 m and up to and including 65x65x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75 x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 X 100X10~0 mm
+textlayer,29,rule,TOP CURB ANGLE 3,dMaxMm,36000,shall be: a) Tanks up to and including 10 m diameter 65x65x6.0 mm b) Tanks over 10 m and up to and including 65x65x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75 x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 X 100X10~0 mm
+textlayer,29,rule,TOP CURB ANGLE 3,section,ISA 75X75X10,shall be: a) Tanks up to and including 10 m diameter 65x65x6.0 mm b) Tanks over 10 m and up to and including 65x65x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75 x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 X 100X10~0 mm
+textlayer,29,rule,TOP CURB ANGLE 4,dMaxMm,,shall be: a) Tanks up to and including 10 m diameter 65x65x6.0 mm b) Tanks over 10 m and up to and including 65x65x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75 x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 X 100X10~0 mm
+textlayer,29,rule,TOP CURB ANGLE 4,section,ISA 100X100X10,shall be: a) Tanks up to and including 10 m diameter 65x65x6.0 mm b) Tanks over 10 m and up to and including 65x65x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75 x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 X 100X10~0 mm
+textlayer,35,table,A ISA 65X65X6,z5,6.4,ISA 65x65~6 6.4 6.5
+textlayer,35,table,A ISA 65X65X6,z6,6.5,ISA 65x65~6 6.4 6.5
+textlayer,35,table,A ISA 65X65X8,z5,8.3,ISA 65x65~8 8.3 8.5
+textlayer,35,table,A ISA 65X65X8,z6,8.5,ISA 65x65~8 8.3 8.5
+textlayer,35,table,A ISA 75X75X10,z5,13.6,ISA 75x75x 10 13.6 13.0
+textlayer,35,table,A ISA 75X75X10,z6,13.0,ISA 75x75x 10 13.6 13.0
+textlayer,35,caption,A,name,TOP ANGLE,Detail A - Top Angle
+textlayer,36,table,B ISA 65X65X6,z5,27.2,ISA 65x65~6 27.2 28.4
+textlayer,36,table,B ISA 65X65X6,z6,28.4,ISA 65x65~6 27.2 28.4
+textlayer,36,table,B ISA 65X65X8,z5,33.2,ISA 65x65~8 33.2 34.9
+textlayer,36,table,B ISA 65X65X8,z6,34.9,ISA 65x65~8 33.2 34.9
+textlayer,36,table,B ISA 75X75X10,z5,50.0,IS.4 75X75X 10 50.0 54.1
+textlayer,36,table,B ISA 75X75X10,z6,54.1,IS.4 75X75X 10 50.0 54.1
+textlayer,36,table,B ISA 100X100X6,z5,63.8,ISA 100x 100x6 63.8 66.8
+textlayer,36,table,B ISA 100X100X6,z6,66.8,ISA 100x 100x6 63.8 66.8
+textlayer,36,table,B ISA 100X100X10,z5,73.7,ISA 100x 100x 10 73.7 92.2
+textlayer,36,table,B ISA 100X100X10,z6,92.2,ISA 100x 100x 10 73.7 92.2
+textlayer,36,table,C ISA 65X65X6,z5,28.3,ISA 65x65~6 28.3 29.4
+textlayer,36,table,C ISA 65X65X6,z6,29.4,ISA 65x65~6 28.3 29.4
+textlayer,36,table,C ISA 65X65X8,z5,34.8,CONTINUOUS ISA 65x65~8 34.8 36.4
+textlayer,36,table,C ISA 65X65X8,z6,36.4,CONTINUOUS ISA 65x65~8 34.8 36.4
+textlayer,36,table,C ISA 125X75X8,z5,90.1,ISA 125x75~8 90.1 94.5
+textlayer,36,table,C ISA 125X75X8,z6,94.5,ISA 125x75~8 90.1 94.5
+textlayer,36,table,C ISA 150X115X10,z5,157.5,ISA 150x 115x 10 157.5 190.1
+textlayer,36,table,C ISA 150X115X10,z6,190.1,ISA 150x 115x 10 157.5 190.1
+textlayer,36,caption,B,name,CURB ANGLE,Detail U - Curb Angle
+textlayer,36,caption,C,name,SINGLE ANGLE,Detail C - Single Angle
+textlayer,37,table,D ISA 100X75X8,z5,182.2,ISA 100x75~8 182.2 187.5
+textlayer,37,table,D ISA 100X75X8,z6,187.5,ISA 100x75~8 182.2 187.5
+textlayer,37,table,D ISA 100X75X10,z5,217.6,COSENATILN UOUSW ELD ISA 100x75x 10 217.6 224.1
+textlayer,37,table,D ISA 100X75X10,z6,224.1,COSENATILN UOUSW ELD ISA 100x75x 10 217.6 224.1
+textlayer,37,table,D ISA 125X75X8,z5,250.7,ISA 125x75~8 250.7 258.4
+textlayer,37,table,D ISA 125X75X8,z6,258.4,ISA 125x75~8 250.7 258.4
+textlayer,37,table,D ISA 125X95X8,z5,288.5,ISA 125x95x 8 288.5 2960
+textlayer,37,table,D ISA 125X95X8,z6,296.0,ISA 125x95x 8 288.5 2960
+textlayer,37,table,D ISA 125X95X10,z5,346.9,ISA 125x95x 10 346.9 356.2
+textlayer,37,table,D ISA 125X95X10,z6,356.2,ISA 125x95x 10 346.9 356.2
+textlayer,37,table,D ISA 150X115X10,z5,506.7,ISA 150x 115x 10 506.7 518.9
+textlayer,37,table,D ISA 150X115X10,z6,518.9,ISA 150x 115x 10 506.7 518.9
+textlayer,37,table,E B 250,z6,341.0,b= 250 - 341.0
+textlayer,37,table,E B 300,z6,427.2,b- 300 - 427.2
+textlayer,37,table,E B 350,z6,518.7,CONTINUOUS b- 350 - 518.7
+textlayer,37,table,E B 400,z6,615.5,b- 400 - 615.5
+textlayer,37,table,E B 450,z6,717.4,b= 450 - 717.4
+textlayer,37,table,E B 500,z6,824.4,b- 500 - 824.4
+textlayer,37,table,E B 550,z6,936.6,b- 550 - 936.6
+textlayer,37,table,E B 600,z6,1053.8,b= 600 - 1 053.8
+textlayer,37,table,E B 650,z6,1176.1,b= 650 - 1 176.1
+textlayer,37,table,E B 700,z6,1303.5,b= 700 - 1 303.5
+textlayer,37,table,E B 750,z6,1435.9,b= 750 - 1 435.9
+textlayer,37,table,E B 800,z6,1573.4,b= 800 - 1 573.4
+textlayer,37,table,E B 850,z6,1716.0,b- 850 - 1 716.0
+textlayer,37,table,E B 900,z6,1863.5,b= 900 - 1 863.5
+textlayer,37,table,E B 950,z6,2016.1,Detail E - Formed Plate b= 950 - 2 016.1
+textlayer,37,table,E B 1000,z6,2166.7,b=lOOO - 2 166.7
+textlayer,37,caption,D,name,TWO ANGLES,Detail D - Two Angles
+textlayer,37,caption,E,name,FORMED PLATE,Detail E - Formed Plate
+textlayer,38,table,F B 250,z6,335.2,b= 250 335.2
+textlayer,38,table,F B 300,z6,417.6,b= 300 417.6
+textlayer,38,table,F B 400,z6,596.5,b- 400 596.5
+textlayer,38,table,F B 450,z6,693.2,b- 450 693.2
+textlayer,38,table,F B 500,z6,794.8,b= 500 794.8
+textlayer,38,table,F B 550,z6,901.3,b= 550 901.3
+textlayer,38,table,F B 600,z6,1012.8,b= 600 1 012.8
+textlayer,38,table,F B 650,z6,1129.2,b== 650 1 129.2
+textlayer,38,table,F B 700,z6,1250.6,b= 700 1 250.6
+textlayer,38,table,F B 750,z6,1376.6,b= 750 1 376.6
+textlayer,38,table,F B 800,z6,1508.2,b= 800 1 508.2
+textlayer,38,table,F B 850,z6,1644.4,b= 850 1644.4
+textlayer,38,table,F B 900,z6,1785.6,b= 900 1 785.6
+textlayer,38,table,F B 950,z6,1931.8,o- 950 1931.8
+textlayer,38,table,F B 1000,z6,2082.9,b-l 000 2 082.9
+textlayer,38,table,F B 1050,z6,2239.1,b= 1 050 2 239.1
+textlayer,38,table,F B 1100,z6,2400.2,b=l 100 2 400.2
+textlayer,38,table,F B 1150,z6,2566.3,b=l 150 2 566.3
+textlayer,38,table,F B 1200,z6,2737.4,b=l 200 2 737.4
+textlayer,38,caption,F,name,FORMED PLATE,Detail F - Formed Plate
+ppocr-v3,34,rule,WIND GIRDER DESIGN PRESSURE,value,1470,up to 1 470 N/m
+ppocr-v3,34,rule,WIND GIRDER MIN ANGLE,section,ISA 60X60X6,"built-up stiffening ring, shall be. 60 x60 x6 mm"
+ppocr-v3,34,rule,WIND GIRDER MIN PLATE THICKNESS,value,6,formed or built-up stiffening rings shall be 6 mm
+ppocr-v3,34,rule,OPEN TOP CURB ANGLE GIRDER DEPTH,value,600,more than 0.6 m below the top of the shell
+ppocr-v3,34,rule,OPEN TOP CURB ANGLE 1,section,ISA 60X60X5,provided with a 60 x60 x 5 mm top curb angle for 5 mm shells
+ppocr-v3,34,rule,OPEN TOP CURB ANGLE 1,tMaxMm,5,provided with a 60 x60 x 5 mm top curb angle for 5 mm shells
+ppocr-v3,34,rule,OPEN TOP CURB ANGLE 2,section,ISA 75X75X6,and with a 75 x 75 x6 mm angle for shell greater than 5 mm
+ppocr-v3,34,rule,OPEN TOP CURB ANGLE 2,tMinMm,5,and with a 75 x 75 x6 mm angle for shell greater than 5 mm
+ppocr-v3,34,rule,WIND GIRDER WALKWAY WIDTH,value,600,width not less than 0.6 m clear
+ppocr-v3,46,rule,GANGWAY WIDTH,value,600,standard width of such gangways on a tank is 600 mm
+ppocr-v3,46,rule,TOE BOARD HEIGHT,value,75,toe board not less than 75 mm
+ppocr-v3,46,rule,STAIR INNER HANDRAIL CLEARANCE,value,200,stringer exceeds 200 mm
+ppocr-v3,46,rule,STAIR WIDTH,value,800,Standard width of stairs is 800 mm
+ppocr-v3,46,rule,STAIR TREAD WIDTH,value,250,Standard width of stair treads is 250 mm
+ppocr-v3,46,rule,STAIR MAX ANGLE,value,50,Maximum angle of stairway with a horizontal line shall be 50
+ppocr-v3,46,rule,STAIR RISE,value,200,uniform throughout the height of the stairway and preferably be 200 mm
+ppocr-v3,46,rule,STAIR HANDRAIL HEIGHT MIN,value,750,nose of tread shall be 750 to 850 mm
+ppocr-v3,46,rule,STAIR HANDRAIL HEIGHT MAX,value,850,nose of tread shall be 750 to 850 mm
+ppocr-v3,29,rule,TOP CURB ANGLE 1,dMaxMm,10000,shall be: a) Tanks up to and including 10 m diameter 65 x65x6.0 mm b) Tanks over 10 m and up to and including 65 x65 x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+ppocr-v3,29,rule,TOP CURB ANGLE 1,section,ISA 65X65X6,shall be: a) Tanks up to and including 10 m diameter 65 x65x6.0 mm b) Tanks over 10 m and up to and including 65 x65 x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+ppocr-v3,29,rule,TOP CURB ANGLE 2,dMaxMm,18000,shall be: a) Tanks up to and including 10 m diameter 65 x65x6.0 mm b) Tanks over 10 m and up to and including 65 x65 x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+ppocr-v3,29,rule,TOP CURB ANGLE 2,section,ISA 65X65X8,shall be: a) Tanks up to and including 10 m diameter 65 x65x6.0 mm b) Tanks over 10 m and up to and including 65 x65 x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+ppocr-v3,29,rule,TOP CURB ANGLE 3,dMaxMm,36000,shall be: a) Tanks up to and including 10 m diameter 65 x65x6.0 mm b) Tanks over 10 m and up to and including 65 x65 x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+ppocr-v3,29,rule,TOP CURB ANGLE 3,section,ISA 75X75X10,shall be: a) Tanks up to and including 10 m diameter 65 x65x6.0 mm b) Tanks over 10 m and up to and including 65 x65 x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+ppocr-v3,29,rule,TOP CURB ANGLE 4,dMaxMm,,shall be: a) Tanks up to and including 10 m diameter 65 x65x6.0 mm b) Tanks over 10 m and up to and including 65 x65 x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+ppocr-v3,29,rule,TOP CURB ANGLE 4,section,ISA 100X100X10,shall be: a) Tanks up to and including 10 m diameter 65 x65x6.0 mm b) Tanks over 10 m and up to and including 65 x65 x8.0 mm 18 m diameter c) Tanks over 18 m and up to and including 75 x 75x 10.0 mm 36 m diameter d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+ppocr-v3,35,table,A ISA 65X65X6,z5,6.4,ISA 65 × 65 × 6 6.4 6·5
+ppocr-v3,35,table,A ISA 65X65X6,z6,6.5,ISA 65 × 65 × 6 6.4 6·5
+ppocr-v3,35,table,A ISA 65X65X8,z5,8.3,ISA 65 × 65 × 8 8.3 8.5
+ppocr-v3,35,table,A ISA 65X65X8,z6,8.5,ISA 65 × 65 × 8 8.3 8.5
+ppocr-v3,35,table,A ISA 75X75X10,z5,13.6,ISA 75 × 75× 10 13.6 13.0
+ppocr-v3,35,table,A ISA 75X75X10,z6,13.0,ISA 75 × 75× 10 13.6 13.0
+ppocr-v3,35,caption,A,name,TOP ANGLE,Detail A --- Top Angle
+ppocr-v3,36,table,B ISA 65X65X6,z5,27.2,COnTINUOUS SEAL ISA 65 × 65 X 6 27.2 28.4
+ppocr-v3,36,table,B ISA 65X65X6,z6,28.4,COnTINUOUS SEAL ISA 65 × 65 X 6 27.2 28.4
+ppocr-v3,36,table,B ISA 65X65X8,z5,33.2,ISA 65 × 65 × 8 33·2 34.9
+ppocr-v3,36,table,B ISA 65X65X8,z6,34.9,ISA 65 × 65 × 8 33·2 34.9
+ppocr-v3,36,table,B ISA 75X75X6,z5,36.3,ISA 75 × 75 × 6 36·3 37.8
+ppocr-v3,36,table,B ISA 75X75X6,z6,37.8,ISA 75 × 75 × 6 36·3 37.8
+ppocr-v3,36,table,B ISA 75X75X10,z5,50.0,ISA 75 × 75 × 10 50.0 54.1
+ppocr-v3,36,table,B ISA 75X75X10,z6,54.1,ISA 75 × 75 × 10 50.0 54.1
+ppocr-v3,36,table,B ISA 100X100X6,z5,63.8,ISA 100 × 100× 6 63.8 66.8
+ppocr-v3,36,table,B ISA 100X100X6,z6,66.8,ISA 100 × 100× 6 63.8 66.8
+ppocr-v3,36,table,B ISA 100X100X10,z5,73.7,1SA 100 × 100× 10 73.7 92·2
+ppocr-v3,36,table,B ISA 100X100X10,z6,92.2,1SA 100 × 100× 10 73.7 92·2
+ppocr-v3,36,table,C ISA 65X65X6,z5,28.3,ISA 65 × 65 × 6 28·3 29.4
+ppocr-v3,36,table,C ISA 65X65X6,z6,29.4,ISA 65 × 65 × 6 28·3 29.4
+ppocr-v3,36,table,C ISA 65X65X8,z5,34.8,COnTInuous ISA 65 × 65 × 8 34.8 36·4
+ppocr-v3,36,table,C ISA 65X65X8,z6,36.4,COnTInuous ISA 65 × 65 × 8 34.8 36·4
+ppocr-v3,36,table,C ISA 100X75X8,z5,67.5,ISA 100 × 75 × 8 67-5 70·6
+ppocr-v3,36,table,C ISA 100X75X8,z6,70.6,ISA 100 × 75 × 8 67-5 70·6
+ppocr-v3,36,table,C ISA 125X75X8,z5,90.1,ISA 125× 75 × 8 90.1 94.5
+ppocr-v3,36,table,C ISA 125X75X8,z6,94.5,ISA 125× 75 × 8 90.1 94.5
+ppocr-v3,36,table,C ISA 150X115X10,z5,157.5,ISA 150x 115× 10 157.5 190.1
+ppocr-v3,36,table,C ISA 150X115X10,z6,190.1,ISA 150x 115× 10 157.5 190.1
+ppocr-v3,36,caption,B,name,CURB ANGLE,Detail B -- Curb Angle
+ppocr-v3,36,caption,C,name,SINGLE ANGLE,Detail C --- Single Angle
+ppocr-v3,37,table,D ISA 100X75X8,z5,182.2,ISA 100 × 75 × 8 182·2 187.5
+ppocr-v3,37,table,D ISA 100X75X8,z6,187.5,ISA 100 × 75 × 8 182·2 187.5
+ppocr-v3,37,table,D ISA 100X75X10,z5,217.6,CONTINUOus ISA 100 × 75 × 10 217.6 224. 1
+ppocr-v3,37,table,D ISA 100X75X10,z6,224.1,CONTINUOus ISA 100 × 75 × 10 217.6 224. 1
+ppocr-v3,37,table,D ISA 125X75X8,z5,250.7,ISA 125× 75 × 8 250·7 258.4
+ppocr-v3,37,table,D ISA 125X75X8,z6,258.4,ISA 125× 75 × 8 250·7 258.4
+ppocr-v3,37,table,D ISA 125X75X10,z5,300.2,1SA 125× 75× 10 300·2 309- 5
+ppocr-v3,37,table,D ISA 125X75X10,z6,309.5,1SA 125× 75× 10 300·2 309- 5
+ppocr-v3,37,table,D ISA 125X95X8,z5,288.5,1ISA 125×95× 8 288·5 296·0
+ppocr-v3,37,table,D ISA 125X95X8,z6,296.0,1ISA 125×95× 8 288·5 296·0
+ppocr-v3,37,table,D ISA 125X95X10,z5,346.9,ISA 125×95× 10 346.9 356.2
+ppocr-v3,37,table,D ISA 125X95X10,z6,356.2,ISA 125×95× 10 346.9 356.2
+ppocr-v3,37,table,D ISA 150X115X10,z5,506.7,ISA 150 × 115× 10 506- 7 518·9
+ppocr-v3,37,table,D ISA 150X115X10,z6,518.9,ISA 150 × 115× 10 506- 7 518·9
+ppocr-v3,37,table,E B 400,z6,615.5,Seal weD b 400 615.5
+ppocr-v3,37,table,E B 450,z6,717.4,b - 450 717.4
+ppocr-v3,37,table,E B 650,z6,1176.1,b = 650 1 176 1
+ppocr-v3,37,caption,D,name,TWO ANGLES,Detail D Two Angles
+ppocr-v3,37,caption,E,name,FORMED PLATE,Detail E -- Formed Plate
+ppocr-v3,38,table,F B 450,z6,693.2,b 450 693·2
+ppocr-v3,38,table,F B 500,z6,794.8,b - 500 794.8
+ppocr-v3,38,table,F B 550,z6,901.3,b 550 901-3
+ppocr-v3,38,table,F B 1000,z6,2082.9,b - 1 000 2 082·9
+ppocr-v3,38,table,F B 1100,z6,2400.2,b1 100 2 400.2
+ppocr-v3,38,table,F B 1150,z6,2566.3,b = 1 150 2 5663
+ppocr-v3,38,table,F B 1200,z6,2737.4,b 1 200 2 737.4
+ppocr-v3,38,caption,F,name,FORMED PLATE,Detail F ---- Formed Plale
+ppocr-v6,33,rule,WIND GIRDER Z COEFFICIENT,value,0.059,Z = 0.059 D2H
+ppocr-v6,34,rule,WIND GIRDER DESIGN PRESSURE,value,1470,up to 1 470 N/m
+ppocr-v6,34,rule,WIND GIRDER SHELL WIDTH,value,16,distance of 16 plate thicknesses
+ppocr-v6,34,rule,WIND GIRDER MIN ANGLE,section,ISA 60X60X6,"built-up stiffening ring, shall be. 60 x 60 x 6 mm"
+ppocr-v6,34,rule,WIND GIRDER MIN PLATE THICKNESS,value,6,formed or built-up stiffening rings shall be 6 mm
+ppocr-v6,34,rule,OPEN TOP CURB ANGLE GIRDER DEPTH,value,600,more than 0.6 m below the top of the shell
+ppocr-v6,34,rule,OPEN TOP CURB ANGLE 1,section,ISA 60X60X5,provided with a 60 x 60 x5 mm top curb angle for 5 mm shells
+ppocr-v6,34,rule,OPEN TOP CURB ANGLE 1,tMaxMm,5,provided with a 60 x 60 x5 mm top curb angle for 5 mm shells
+ppocr-v6,34,rule,OPEN TOP CURB ANGLE 2,section,ISA 75X75X6,and with a 75x 75 x6 mm angle for shell greater than 5 mm
+ppocr-v6,34,rule,OPEN TOP CURB ANGLE 2,tMinMm,5,and with a 75x 75 x6 mm angle for shell greater than 5 mm
+ppocr-v6,34,rule,WIND GIRDER WALKWAY WIDTH,value,600,width not less than 0.6 m clear
+ppocr-v6,46,rule,GANGWAY WIDTH,value,600,standard width of such gangways on a tank is 600 mm
+ppocr-v6,46,rule,HANDRAIL HEIGHT,value,1000,Handrailing of 1 m height
+ppocr-v6,46,rule,TOE BOARD HEIGHT,value,75,toe board not less than 75 mm
+ppocr-v6,46,rule,STAIR INNER HANDRAIL CLEARANCE,value,200,stringer exceeds 200 mm
+ppocr-v6,46,rule,STAIR WIDTH,value,800,Standard width of stairs is 800 mm
+ppocr-v6,46,rule,STAIR TREAD WIDTH,value,250,Standard width of stair treads is 250 mm
+ppocr-v6,46,rule,STAIR MAX ANGLE,value,50,Maximum angle of stairway with a horizontal line shall be 50
+ppocr-v6,46,rule,STAIR RISE,value,200,uniform throughout the height of the stairway and preferably be 200 mm
+ppocr-v6,46,rule,STAIR HANDRAIL HEIGHT MIN,value,750,nose of tread shall be 750 to 850 mm
+ppocr-v6,46,rule,STAIR HANDRAIL HEIGHT MAX,value,850,nose of tread shall be 750 to 850 mm
+ppocr-v6,46,rule,STAIR RAIL POST SPACING,value,2400,along the slope of the railing shall be 2.4 m
+ppocr-v6,35,table,A ISA 65X65X6,z5,6.4,ISA 65×65×6 6.4 6.5
+ppocr-v6,35,table,A ISA 65X65X6,z6,6.5,ISA 65×65×6 6.4 6.5
+ppocr-v6,35,table,A ISA 65X65X8,z5,8.3,ISA 65×65×8 8.3 8.5
+ppocr-v6,35,table,A ISA 65X65X8,z6,8.5,ISA 65×65×8 8.3 8.5
+ppocr-v6,35,table,A ISA 75X75X10,z5,13.6,ISA 75×75×10 13.6 13.0
+ppocr-v6,35,table,A ISA 75X75X10,z6,13.0,ISA 75×75×10 13.6 13.0
+ppocr-v6,36,table,B ISA 65X65X6,z5,27.2,CONTINUOUS SEAL ISA 65×65×6 27.2 28.4
+ppocr-v6,36,table,B ISA 65X65X6,z6,28.4,CONTINUOUS SEAL ISA 65×65×6 27.2 28.4
+ppocr-v6,36,table,B ISA 65X65X8,z5,33.2,ISA 65×65×8 33·2 34.9
+ppocr-v6,36,table,B ISA 65X65X8,z6,34.9,ISA 65×65×8 33·2 34.9
+ppocr-v6,36,table,B ISA 75X75X6,z5,36.3,ISA 75×75×6 36·3 37.8
+ppocr-v6,36,table,B ISA 75X75X6,z6,37.8,ISA 75×75×6 36·3 37.8
+ppocr-v6,36,table,B ISA 75X75X10,z5,50.0,ISA 75×75×10 50.0 54.1
+ppocr-v6,36,table,B ISA 75X75X10,z6,54.1,ISA 75×75×10 50.0 54.1
+ppocr-v6,36,table,B ISA 100X100X6,z5,63.8,ISA 100×100×6 63·8 66.8
+ppocr-v6,36,table,B ISA 100X100X6,z6,66.8,ISA 100×100×6 63·8 66.8
+ppocr-v6,36,table,B ISA 100X100X10,z5,73.7,ISA100×100×10 73.7 92.2
+ppocr-v6,36,table,B ISA 100X100X10,z6,92.2,ISA100×100×10 73.7 92.2
+ppocr-v6,36,table,C ISA 65X65X6,z5,28.3,ISA 65×65×6 28.3 29.4
+ppocr-v6,36,table,C ISA 65X65X6,z6,29.4,ISA 65×65×6 28.3 29.4
+ppocr-v6,36,table,C ISA 65X65X8,z5,34.8,CONTINUOUS ISA 65×65×8 34-8 36.4
+ppocr-v6,36,table,C ISA 65X65X8,z6,36.4,CONTINUOUS ISA 65×65×8 34-8 36.4
+ppocr-v6,36,table,C ISA 100X75X8,z5,67.5,ISA100×75×8 67.5 70·6
+ppocr-v6,36,table,C ISA 100X75X8,z6,70.6,ISA100×75×8 67.5 70·6
+ppocr-v6,36,table,C ISA 125X75X8,z5,90.1,ISA 125×75×8 90·1 94.5
+ppocr-v6,36,table,C ISA 125X75X8,z6,94.5,ISA 125×75×8 90·1 94.5
+ppocr-v6,36,table,C ISA 150X115X10,z5,157.5,ISA150×115×10 157.5 190·1
+ppocr-v6,36,table,C ISA 150X115X10,z6,190.1,ISA150×115×10 157.5 190·1
+ppocr-v6,37,table,D ISA 100X75X8,z5,182.2,ISA 100×75×8 182.2 187.5
+ppocr-v6,37,table,D ISA 100X75X8,z6,187.5,ISA 100×75×8 182.2 187.5
+ppocr-v6,37,table,D ISA 100X75X10,z5,217.6,CONTINUOUS ISA100×75×10 217.6 224·1
+ppocr-v6,37,table,D ISA 100X75X10,z6,224.1,CONTINUOUS ISA100×75×10 217.6 224·1
+ppocr-v6,37,table,D ISA 125X75X8,z5,250.7,ISA125×75×8 250.7 258.4
+ppocr-v6,37,table,D ISA 125X75X8,z6,258.4,ISA125×75×8 250.7 258.4
+ppocr-v6,37,table,D ISA 125X75X10,z5,300.2,ISA125×75×10 300·2 309·5
+ppocr-v6,37,table,D ISA 125X75X10,z6,309.5,ISA125×75×10 300·2 309·5
+ppocr-v6,37,table,D ISA 125X95X8,z5,288.5,ISA 125×95×8 288·5 296·0
+ppocr-v6,37,table,D ISA 125X95X8,z6,296.0,ISA 125×95×8 288·5 296·0
+ppocr-v6,37,table,D ISA 125X95X10,z5,346.9,ISA125×95×10 346·9 356·2
+ppocr-v6,37,table,D ISA 125X95X10,z6,356.2,ISA125×95×10 346·9 356·2
+ppocr-v6,37,table,D ISA 150X115X10,z5,506.7,161 ISA150×115×10 506.7 518·9
+ppocr-v6,37,table,D ISA 150X115X10,z6,518.9,161 ISA150×115×10 506.7 518·9
+ppocr-v6,37,table,E B 250,z6,341.0,b= 250 341·0
+ppocr-v6,37,table,E B 300,z6,427.2,b== 300 427.2
+ppocr-v6,37,table,E B 350,z6,518.7,CONTINUOUS 16t b=350 518.7
+ppocr-v6,37,table,E B 400,z6,615.5,SEAL WELD b= 400 615·5
+ppocr-v6,37,table,E B 450,z6,717.4,b-450 717.4
+ppocr-v6,37,table,E B 500,z6,824.4,INTERMITTENT b= 500 824.4
+ppocr-v6,37,table,E B 550,z6,936.6,b= 550 936·6
+ppocr-v6,37,table,E B 600,z6,1053.8,b= 600 1053·8
+ppocr-v6,37,table,E B 650,z6,1176.1,b= 650 11761
+ppocr-v6,37,table,E B 700,z6,1303.5,65 b= 700 1 303·5
+ppocr-v6,37,table,E B 750,z6,1435.9,BRACKET b= 750 1435·9
+ppocr-v6,37,table,E B 800,z6,1573.4,b= 800 1573·4
+ppocr-v6,37,table,E B 850,z6,1716.0,b= 850 1716·0
+ppocr-v6,37,table,E B 900,z6,1863.5,b= 900 1 863·5
+ppocr-v6,37,table,E B 950,z6,2016.1,Detail E — Formed Plate b= 950 2 016·1
+ppocr-v6,37,table,E B 1000,z6,2166.7,b=1000 2 166·7
+ppocr-v6,38,table,F B 250,z6,335.2,b= 250 335·2
+ppocr-v6,38,table,F B 300,z6,417.6,b= 300 417.6
+ppocr-v6,38,table,F B 350,z6,504.6,b== 350 504·6
+ppocr-v6,38,table,F B 400,z6,596.5,b-400 596·5
+ppocr-v6,38,table,F B 450,z6,693.2,b=450 693.2
+ppocr-v6,38,table,F B 500,z6,794.8,b= 500 794.8
+ppocr-v6,38,table,F B 550,z6,901.3,b== 550 901·3
+ppocr-v6,38,table,F B 600,z6,1012.8,CONTINUOUS b=600 1012·8
+ppocr-v6,38,table,F B 650,z6,1129.2,150 b= 650 1129·2
+ppocr-v6,38,table,F B 700,z6,1250.6,b=700 1250·6
+ppocr-v6,38,table,F B 750,z6,1376.6,WELD b= 750 1376.6
+ppocr-v6,38,table,F B 800,z6,1508.2,b= 800 1 508:2
+ppocr-v6,38,table,F B 850,z6,1644.4,b=850 1644.4
+ppocr-v6,38,table,F B 900,z6,1785.6,b= 900 1785·6
+ppocr-v6,38,table,F B 950,z6,1931.8,b= 950 1 931·8
+ppocr-v6,38,table,F B 1000,z6,2082.9,b=1 000 2 082.9
+ppocr-v6,38,table,F B 1050,z6,2239.1,b=1050 2 239.1
+ppocr-v6,38,table,F B 1100,z6,2400.2,b=1100 2400-2
+ppocr-v6,38,table,F B 1150,z6,2566.3,b=1150 2 566·3
+ppocr-v6,38,table,F B 1200,z6,2737.4,b=1 200 2 737.4

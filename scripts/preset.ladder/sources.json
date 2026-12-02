@@ -1,0 +1,231 @@
+{
+ "dataset": "preset.ladder",
+ "retrieved": "2026-12-01",
+ "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. Web pages change (prices, stock), so a re-download will not match: use the snapshot set the maintainer keeps, or refresh sources.json and observations.csv together in one PR.",
+ "sources": [
+  {
+   "id": "cotterman",
+   "publisher": "Cotterman (Material Control, Inc.)",
+   "title": "Cotterman fixed steel ladders, Series F and M, and Series C welded steel cages, flier FL-223 (1/23): model numbers and shipping weights",
+   "license": "Public product literature; factual values extracted with attribution",
+   "files": [
+    {
+     "file": "cotterman-fixed-ladders-fl223.pdf",
+     "url": "https://cdn.shopify.com/s/files/1/0276/2529/1862/files/Steel_Fixed_Ladder_Flier.pdf",
+     "sha256": "1551ad5cbda7420b81515c32cc751e2dbd818cc996a2067b3656ac73d8d1aeb6"
+    }
+   ]
+  },
+  {
+   "id": "triarc",
+   "publisher": "Tri-Arc (Ballymore Safety Products)",
+   "title": "Tri-Arc fixed steel ladders: specification sheet (member sizes) and WebstaurantStore product pages for models WLFS0104-Y to WLFS0120-Y and WLFC1111-Y to WLFC1130-Y (shipping weight, top step height)",
+   "license": "Public product literature; factual values extracted with attribution",
+   "files": [
+    {
+     "file": "triarc-fixed-steel-ladders.pdf",
+     "url": "https://www.webstaurantstore.com/documents/specsheets/fixed-steel-ladders.pdf",
+     "sha256": "9f77e8c5db320fb561aef84e4151bac755ff58a7daaa99f69166319e1564fa87"
+    },
+    {
+     "file": "webstaurant-WLFC1111.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-11-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1111-y-350-lb-capacity/324WLFC1111Y.html",
+     "sha256": "6eb10c1d0520d13ff27badfc0521ca98d5983a50ac823135fc9c851f3ad922e1"
+    },
+    {
+     "file": "webstaurant-WLFC1112.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-12-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1112-y-350-lb-capacity/324WLFC1112Y.html",
+     "sha256": "fc24b4e744e53d08de60d80339c09011b61933d952073607ea8fe7f0b7ed2a7b"
+    },
+    {
+     "file": "webstaurant-WLFC1113.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-13-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1113-y-350-lb-capacity/324WLFC1113Y.html",
+     "sha256": "0b7a2eade66f0c0342801688198f2a4fa00b89f72856409d185bc2c78998257e"
+    },
+    {
+     "file": "webstaurant-WLFC1114.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-14-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1114-y-350-lb-capacity/324WLFC1114Y.html",
+     "sha256": "bb5946422bc61818099e9df0ec025206ee3fca6858e1376c9109108d1c914851"
+    },
+    {
+     "file": "webstaurant-WLFC1115.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-15-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1115-y-350-lb-capacity/324WLFC1115Y.html",
+     "sha256": "3275f0ab2df4b469f04f175b75389d124a0b98280e37ea1da2fcf99760634769"
+    },
+    {
+     "file": "webstaurant-WLFC1116.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-16-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1116-y-350-lb-capacity/324WLFC1116Y.html",
+     "sha256": "2ae69d98d8e3bd1405f2e09ac9e81e064f1ca8be9c7b24263747df788a567488"
+    },
+    {
+     "file": "webstaurant-WLFC1117.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-17-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1117-y-350-lb-capacity/324WLFC1117Y.html",
+     "sha256": "06e96589062ecb3ab4c0b768854925bbdded9814880f2e3672ee83000f44a094"
+    },
+    {
+     "file": "webstaurant-WLFC1118.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-18-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1118-y-350-lb-capacity/324WLFC1118Y.html",
+     "sha256": "d234b24fa68f1ed454fab3e4d28b2e9079f2c8f1ebaee255717ee938824e8f71"
+    },
+    {
+     "file": "webstaurant-WLFC1119.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-19-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1119-y-350-lb-capacity/324WLFC1119Y.html",
+     "sha256": "818f5a207d4064d5e81e3704126413366702c052396c23e2fe2be47d84580e5c"
+    },
+    {
+     "file": "webstaurant-WLFC1120.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-20-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1120-y-350-lb-capacity/324WLFC1120Y.html",
+     "sha256": "1114c017bb2199f7ca2e8db1eb2123ce963bd729874e3ac055f7abac3f70bef3"
+    },
+    {
+     "file": "webstaurant-WLFC1121.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-21-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1121-y-350-lb-capacity/324WLFC1121Y.html",
+     "sha256": "59e25fede3d87af5fa8021741579de9420faf6096b87b1bfe871169c7a229fe2"
+    },
+    {
+     "file": "webstaurant-WLFC1122.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-22-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1122-y-350-lb-capacity/324WLFC1122Y.html",
+     "sha256": "ab06751beddedf58b415c35d486cbd5a7f9a54cf96ca156af14ec6b69ff45905"
+    },
+    {
+     "file": "webstaurant-WLFC1123.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-23-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1123-y-350-lb-capacity/324WLFC1123Y.html",
+     "sha256": "a987ea916d16991792e709219f6d97a68c340ebec894280fc4fde8f2e364661a"
+    },
+    {
+     "file": "webstaurant-WLFC1124.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-24-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1124-y-350-lb-capacity/324WLFC1124Y.html",
+     "sha256": "c130dacf3031e86f8ccb5d6d6ac976cc68af18d3033fcd3ef6058bfdc8ade5c2"
+    },
+    {
+     "file": "webstaurant-WLFC1125.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-25-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1125-y-350-lb-capacity/324WLFC1125Y.html",
+     "sha256": "6db5bfa05273878c2593345116bed7343f1e40d437c245e9756b3e426e5f9466"
+    },
+    {
+     "file": "webstaurant-WLFC1126.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-26-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1126-y-350-lb-capacity/324WLFC1126Y.html",
+     "sha256": "1935df4b5c6062d7112efbfa379d71346cfb21482ccb99095ef5ab46c9cc13b9"
+    },
+    {
+     "file": "webstaurant-WLFC1127.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-27-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1127-y-350-lb-capacity/324WLFC1127Y.html",
+     "sha256": "19ec45a9c4b1aa2f84ea8170de32abdfc206ad3ac88be53f42754ca1d4803e00"
+    },
+    {
+     "file": "webstaurant-WLFC1128.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-28-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1128-y-350-lb-capacity/324WLFC1128Y.html",
+     "sha256": "4adfbf0bd09a900423e64041000e54e5f6a81b9b7a5cb04d3f3254444b0ba514"
+    },
+    {
+     "file": "webstaurant-WLFC1129.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-29-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1129-y-350-lb-capacity/324WLFC1129Y.html",
+     "sha256": "2470a5986a07868d4d8aea338d478854a03ed574909ae8b636cb0d36f6f48e0e"
+    },
+    {
+     "file": "webstaurant-WLFC1130.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-30-rung-yellow-steel-fixed-ladder-with-safety-cage-wlfc1130-y-350-lb-capacity/324WLFC1130Y.html",
+     "sha256": "99cfb37022bd763081340e7dd5960c6cb090899cea33db70ab3c2fbd5cbe2411"
+    },
+    {
+     "file": "webstaurant-WLFS0104.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-4-rung-yellow-steel-fixed-safety-ladder-wlfs0104-y/324WLFS0104Y.html",
+     "sha256": "ced0899eb3d2988019a595db3df86ade8d0a78633f6abe336e1fa5eb7da7ad83"
+    },
+    {
+     "file": "webstaurant-WLFS0105.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-5-rung-yellow-steel-fixed-safety-ladder-wlfs0105-y/324WLFS0105Y.html",
+     "sha256": "bef534e2c23bb5da7016a3f6a231281702291b8a85ddb411a4c23cb3cd7b927a"
+    },
+    {
+     "file": "webstaurant-WLFS0106.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-6-rung-yellow-steel-fixed-safety-ladder-wlfs0106-y/324WLFS0106Y.html",
+     "sha256": "ed411fc0cdc5663c855a025d1249ee21fc1521b97107020bf8114fd5e3d4a9cf"
+    },
+    {
+     "file": "webstaurant-WLFS0107.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-7-rung-yellow-steel-fixed-safety-ladder-wlfs0107-y/324WLFS0107Y.html",
+     "sha256": "b95c8c1a341784336f8bc17ae9b00cc750cb49ed8d965bce078ad568ec0d3a24"
+    },
+    {
+     "file": "webstaurant-WLFS0108.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-8-rung-yellow-steel-fixed-safety-ladder-wlfs0108-y/324WLFS0108Y.html",
+     "sha256": "56660b4a8790a8a949ab8a566abbf0ef8a0f00d801c33e1aca09c2905f9d7687"
+    },
+    {
+     "file": "webstaurant-WLFS0109.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-9-rung-yellow-steel-fixed-safety-ladder-wlfs0109-y/324WLFS0109Y.html",
+     "sha256": "46d1c41998b92914a999c69d44acf24b7393419cdcd4db6e2cef4850a55f6499"
+    },
+    {
+     "file": "webstaurant-WLFS0110.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-10-rung-yellow-steel-fixed-safety-ladder-wlfs0110-y/324WLFS0110Y.html",
+     "sha256": "c1c162a9a3b13130095527004971ae6e7f5cd1610a687b72b1cb032f4bfc8748"
+    },
+    {
+     "file": "webstaurant-WLFS0111.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-11-rung-yellow-steel-fixed-safety-ladder-wlfs0111-y/324WLFS0111Y.html",
+     "sha256": "cde22379039a85ee847fdfcb884748af5d30cfcad6f8c3e0fcb54bb32e12b97b"
+    },
+    {
+     "file": "webstaurant-WLFS0112.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-12-rung-yellow-steel-fixed-safety-ladder-wlfs0112-y/324WLFS0112Y.html",
+     "sha256": "6c59dbaa67dda9248c82c524577018000b816faf56eb8f899c71e46fd6dea329"
+    },
+    {
+     "file": "webstaurant-WLFS0113.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-13-rung-yellow-steel-fixed-safety-ladder-wlfs0113-y/324WLFS0113Y.html",
+     "sha256": "ab4d3c5fc5549d034c9a573d11038a83a48c4802b6badb319f04025fd4054af2"
+    },
+    {
+     "file": "webstaurant-WLFS0114.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-14-rung-yellow-steel-fixed-safety-ladder-wlfs0114-y/324WLFS0114Y.html",
+     "sha256": "4feb9256e6d1249c750eca13eadff5b648ca32eea5b281c0c2c40f0f5ae6d0e9"
+    },
+    {
+     "file": "webstaurant-WLFS0115.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-15-rung-yellow-steel-fixed-safety-ladder-wlfs0115-y/324WLFS0115Y.html",
+     "sha256": "84e1339f4541247dbc2c596304bee86a7fc42974e84e4b89d43f70831cc784b5"
+    },
+    {
+     "file": "webstaurant-WLFS0116.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-16-rung-yellow-steel-fixed-safety-ladder-wlfs0116-y/324WLFS0116Y.html",
+     "sha256": "07a8ac50f6f107ce597f2a219a168c5550dcd676aeac538478d5efc0acf59a5c"
+    },
+    {
+     "file": "webstaurant-WLFS0117.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-17-rung-yellow-steel-fixed-safety-ladder-wlfs0117-y/324WLFS0117Y.html",
+     "sha256": "1ab97c0d43f5bd4cc9c0552faaee53c5b4b67637171cd35d6370891785f2162b"
+    },
+    {
+     "file": "webstaurant-WLFS0118.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-18-rung-yellow-steel-fixed-safety-ladder-wlfs0118-y/324WLFS0118Y.html",
+     "sha256": "f2b7c239940a07b5bb4a1c1c141aec677dc170eaf18bd12ecf9c2b45e494184e"
+    },
+    {
+     "file": "webstaurant-WLFS0119.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-19-rung-yellow-steel-fixed-safety-ladder-wlfs0119-y/324WLFS0119Y.html",
+     "sha256": "4e44a9af7e188263ca964c7d29beb9c0ca92f17eb4aa4fc088287ceabd3b7c89"
+    },
+    {
+     "file": "webstaurant-WLFS0120.html",
+     "url": "https://www.webstaurantstore.com/tri-arc-20-rung-yellow-steel-fixed-safety-ladder-wlfs0120-y/324WLFS0120Y.html",
+     "sha256": "ef5d3ff5479dd5cc029df4783e59d98333a152c6d203e05e784ec3eef5413d03"
+    }
+   ]
+  },
+  {
+   "id": "ufgs-05-51-33",
+   "publisher": "US Department of Defense (UFGS)",
+   "title": "UFGS 05 51 33 Metal Ladders (Unified Facilities Guide Specifications, WBDG): stringer and rung sizes for vertical ladders",
+   "license": "US government work, public domain",
+   "files": [
+    {
+     "file": "ufgs-05-51-33.pdf",
+     "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2033.pdf",
+     "sha256": "945d062e31018413baa08b50c635621d4331bf78eeaaca322b56dfe08f230a37"
+    }
+   ]
+  }
+ ]
+}

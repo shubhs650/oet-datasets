@@ -1,0 +1,300 @@
+source,file,model,item,quantity,value,unit,srcText
+cotterman,cotterman-fixed-ladders-fl223.pdf,F4S,ladder,lengthFt,3,ft,3' 4 F4S 35
+cotterman,cotterman-fixed-ladders-fl223.pdf,F4S,ladder,shippingLb,35,lb,3' 4 F4S 35
+cotterman,cotterman-fixed-ladders-fl223.pdf,F5S,ladder,lengthFt,4,ft,4' 5 F5S 43
+cotterman,cotterman-fixed-ladders-fl223.pdf,F5S,ladder,shippingLb,43,lb,4' 5 F5S 43
+cotterman,cotterman-fixed-ladders-fl223.pdf,F6S,ladder,lengthFt,5,ft,5' 6 F6S 52
+cotterman,cotterman-fixed-ladders-fl223.pdf,F6S,ladder,shippingLb,52,lb,5' 6 F6S 52
+cotterman,cotterman-fixed-ladders-fl223.pdf,F7S,ladder,lengthFt,6,ft,6' 7 F7S 60
+cotterman,cotterman-fixed-ladders-fl223.pdf,F7S,ladder,shippingLb,60,lb,6' 7 F7S 60
+cotterman,cotterman-fixed-ladders-fl223.pdf,F8S,ladder,lengthFt,7,ft,7' 8 F8S 66
+cotterman,cotterman-fixed-ladders-fl223.pdf,F8S,ladder,shippingLb,66,lb,7' 8 F8S 66
+cotterman,cotterman-fixed-ladders-fl223.pdf,F9S,ladder,lengthFt,8,ft,8' 9 F9S 77
+cotterman,cotterman-fixed-ladders-fl223.pdf,F9S,ladder,shippingLb,77,lb,8' 9 F9S 77
+cotterman,cotterman-fixed-ladders-fl223.pdf,F10S,ladder,lengthFt,9,ft,9' 10 F10S 88
+cotterman,cotterman-fixed-ladders-fl223.pdf,F10S,ladder,shippingLb,88,lb,9' 10 F10S 88
+cotterman,cotterman-fixed-ladders-fl223.pdf,F11S,ladder,lengthFt,10,ft,10' 11 F11S 96 F11SC M11SC 156
+cotterman,cotterman-fixed-ladders-fl223.pdf,F11S,ladder,shippingLb,96,lb,10' 11 F11S 96 F11SC M11SC 156
+cotterman,cotterman-fixed-ladders-fl223.pdf,F11SC,ladder+cage,lengthFt,10,ft,10' 11 F11S 96 F11SC M11SC 156
+cotterman,cotterman-fixed-ladders-fl223.pdf,F11SC,ladder+cage,shippingLb,156,lb,10' 11 F11S 96 F11SC M11SC 156
+cotterman,cotterman-fixed-ladders-fl223.pdf,F12S,ladder,lengthFt,11,ft,11' 12 F12S 105 F12SC M12SC 182
+cotterman,cotterman-fixed-ladders-fl223.pdf,F12S,ladder,shippingLb,105,lb,11' 12 F12S 105 F12SC M12SC 182
+cotterman,cotterman-fixed-ladders-fl223.pdf,F12SC,ladder+cage,lengthFt,11,ft,11' 12 F12S 105 F12SC M12SC 182
+cotterman,cotterman-fixed-ladders-fl223.pdf,F12SC,ladder+cage,shippingLb,182,lb,11' 12 F12S 105 F12SC M12SC 182
+cotterman,cotterman-fixed-ladders-fl223.pdf,F13S,ladder,lengthFt,12,ft,12' 13 F13S 113 F13SC M13SC 197
+cotterman,cotterman-fixed-ladders-fl223.pdf,F13S,ladder,shippingLb,113,lb,12' 13 F13S 113 F13SC M13SC 197
+cotterman,cotterman-fixed-ladders-fl223.pdf,F13SC,ladder+cage,lengthFt,12,ft,12' 13 F13S 113 F13SC M13SC 197
+cotterman,cotterman-fixed-ladders-fl223.pdf,F13SC,ladder+cage,shippingLb,197,lb,12' 13 F13S 113 F13SC M13SC 197
+cotterman,cotterman-fixed-ladders-fl223.pdf,F14S,ladder,lengthFt,13,ft,13' 14 F14S 122 F14SC M14SC 213
+cotterman,cotterman-fixed-ladders-fl223.pdf,F14S,ladder,shippingLb,122,lb,13' 14 F14S 122 F14SC M14SC 213
+cotterman,cotterman-fixed-ladders-fl223.pdf,F14SC,ladder+cage,lengthFt,13,ft,13' 14 F14S 122 F14SC M14SC 213
+cotterman,cotterman-fixed-ladders-fl223.pdf,F14SC,ladder+cage,shippingLb,213,lb,13' 14 F14S 122 F14SC M14SC 213
+cotterman,cotterman-fixed-ladders-fl223.pdf,F15S,ladder,lengthFt,14,ft,14' 15 F15S 130 F15SC M15SC 268
+cotterman,cotterman-fixed-ladders-fl223.pdf,F15S,ladder,shippingLb,130,lb,14' 15 F15S 130 F15SC M15SC 268
+cotterman,cotterman-fixed-ladders-fl223.pdf,F15SC,ladder+cage,lengthFt,14,ft,14' 15 F15S 130 F15SC M15SC 268
+cotterman,cotterman-fixed-ladders-fl223.pdf,F15SC,ladder+cage,shippingLb,268,lb,14' 15 F15S 130 F15SC M15SC 268
+cotterman,cotterman-fixed-ladders-fl223.pdf,F16S,ladder,lengthFt,15,ft,15' 16 F16S 139 F16SC M16SC 282
+cotterman,cotterman-fixed-ladders-fl223.pdf,F16S,ladder,shippingLb,139,lb,15' 16 F16S 139 F16SC M16SC 282
+cotterman,cotterman-fixed-ladders-fl223.pdf,F16SC,ladder+cage,lengthFt,15,ft,15' 16 F16S 139 F16SC M16SC 282
+cotterman,cotterman-fixed-ladders-fl223.pdf,F16SC,ladder+cage,shippingLb,282,lb,15' 16 F16S 139 F16SC M16SC 282
+cotterman,cotterman-fixed-ladders-fl223.pdf,F17S,ladder,lengthFt,16,ft,16' 17 F17S 150 F17SC M17SC 298
+cotterman,cotterman-fixed-ladders-fl223.pdf,F17S,ladder,shippingLb,150,lb,16' 17 F17S 150 F17SC M17SC 298
+cotterman,cotterman-fixed-ladders-fl223.pdf,F17SC,ladder+cage,lengthFt,16,ft,16' 17 F17S 150 F17SC M17SC 298
+cotterman,cotterman-fixed-ladders-fl223.pdf,F17SC,ladder+cage,shippingLb,298,lb,16' 17 F17S 150 F17SC M17SC 298
+cotterman,cotterman-fixed-ladders-fl223.pdf,F18S,ladder,lengthFt,17,ft,17' 18 F18S 158 F18SC M18SC 316
+cotterman,cotterman-fixed-ladders-fl223.pdf,F18S,ladder,shippingLb,158,lb,17' 18 F18S 158 F18SC M18SC 316
+cotterman,cotterman-fixed-ladders-fl223.pdf,F18SC,ladder+cage,lengthFt,17,ft,17' 18 F18S 158 F18SC M18SC 316
+cotterman,cotterman-fixed-ladders-fl223.pdf,F18SC,ladder+cage,shippingLb,316,lb,17' 18 F18S 158 F18SC M18SC 316
+cotterman,cotterman-fixed-ladders-fl223.pdf,F19S,ladder,lengthFt,18,ft,18' 19 F19S 167 F19SC M19SC 342
+cotterman,cotterman-fixed-ladders-fl223.pdf,F19S,ladder,shippingLb,167,lb,18' 19 F19S 167 F19SC M19SC 342
+cotterman,cotterman-fixed-ladders-fl223.pdf,F19SC,ladder+cage,lengthFt,18,ft,18' 19 F19S 167 F19SC M19SC 342
+cotterman,cotterman-fixed-ladders-fl223.pdf,F19SC,ladder+cage,shippingLb,342,lb,18' 19 F19S 167 F19SC M19SC 342
+cotterman,cotterman-fixed-ladders-fl223.pdf,F20S,ladder,lengthFt,19,ft,19' 20 F20S 175 F20SC M20SC 357
+cotterman,cotterman-fixed-ladders-fl223.pdf,F20S,ladder,shippingLb,175,lb,19' 20 F20S 175 F20SC M20SC 357
+cotterman,cotterman-fixed-ladders-fl223.pdf,F20SC,ladder+cage,lengthFt,19,ft,19' 20 F20S 175 F20SC M20SC 357
+cotterman,cotterman-fixed-ladders-fl223.pdf,F20SC,ladder+cage,shippingLb,357,lb,19' 20 F20S 175 F20SC M20SC 357
+cotterman,cotterman-fixed-ladders-fl223.pdf,F21S,ladder,lengthFt,20,ft,20' 21 F21S 186 F21SC M21SC 373
+cotterman,cotterman-fixed-ladders-fl223.pdf,F21S,ladder,shippingLb,186,lb,20' 21 F21S 186 F21SC M21SC 373
+cotterman,cotterman-fixed-ladders-fl223.pdf,F21SC,ladder+cage,lengthFt,20,ft,20' 21 F21S 186 F21SC M21SC 373
+cotterman,cotterman-fixed-ladders-fl223.pdf,F21SC,ladder+cage,shippingLb,373,lb,20' 21 F21S 186 F21SC M21SC 373
+cotterman,cotterman-fixed-ladders-fl223.pdf,F22S,ladder,lengthFt,21,ft,21' 22 F22S 199 F22SC M22SC 388
+cotterman,cotterman-fixed-ladders-fl223.pdf,F22S,ladder,shippingLb,199,lb,21' 22 F22S 199 F22SC M22SC 388
+cotterman,cotterman-fixed-ladders-fl223.pdf,F22SC,ladder+cage,lengthFt,21,ft,21' 22 F22S 199 F22SC M22SC 388
+cotterman,cotterman-fixed-ladders-fl223.pdf,F22SC,ladder+cage,shippingLb,388,lb,21' 22 F22S 199 F22SC M22SC 388
+cotterman,cotterman-fixed-ladders-fl223.pdf,F23S,ladder,lengthFt,22,ft,22' 23 F23S 207 F23SC M23SC 414
+cotterman,cotterman-fixed-ladders-fl223.pdf,F23S,ladder,shippingLb,207,lb,22' 23 F23S 207 F23SC M23SC 414
+cotterman,cotterman-fixed-ladders-fl223.pdf,F23SC,ladder+cage,lengthFt,22,ft,22' 23 F23S 207 F23SC M23SC 414
+cotterman,cotterman-fixed-ladders-fl223.pdf,F23SC,ladder+cage,shippingLb,414,lb,22' 23 F23S 207 F23SC M23SC 414
+cotterman,cotterman-fixed-ladders-fl223.pdf,F24S,ladder,lengthFt,23,ft,23' 24 F24S 215 F24SC M24SC 429
+cotterman,cotterman-fixed-ladders-fl223.pdf,F24S,ladder,shippingLb,215,lb,23' 24 F24S 215 F24SC M24SC 429
+cotterman,cotterman-fixed-ladders-fl223.pdf,F24SC,ladder+cage,lengthFt,23,ft,23' 24 F24S 215 F24SC M24SC 429
+cotterman,cotterman-fixed-ladders-fl223.pdf,F24SC,ladder+cage,shippingLb,429,lb,23' 24 F24S 215 F24SC M24SC 429
+cotterman,cotterman-fixed-ladders-fl223.pdf,F25S,ladder,lengthFt,24,ft,24' 25 F25S 224 F25SC M25SC 444
+cotterman,cotterman-fixed-ladders-fl223.pdf,F25S,ladder,shippingLb,224,lb,24' 25 F25S 224 F25SC M25SC 444
+cotterman,cotterman-fixed-ladders-fl223.pdf,F25SC,ladder+cage,lengthFt,24,ft,24' 25 F25S 224 F25SC M25SC 444
+cotterman,cotterman-fixed-ladders-fl223.pdf,F25SC,ladder+cage,shippingLb,444,lb,24' 25 F25S 224 F25SC M25SC 444
+cotterman,cotterman-fixed-ladders-fl223.pdf,F26S,ladder,lengthFt,25,ft,25' 26 F26S 232 F26SC M26SC 471
+cotterman,cotterman-fixed-ladders-fl223.pdf,F26S,ladder,shippingLb,232,lb,25' 26 F26S 232 F26SC M26SC 471
+cotterman,cotterman-fixed-ladders-fl223.pdf,F26SC,ladder+cage,lengthFt,25,ft,25' 26 F26S 232 F26SC M26SC 471
+cotterman,cotterman-fixed-ladders-fl223.pdf,F26SC,ladder+cage,shippingLb,471,lb,25' 26 F26S 232 F26SC M26SC 471
+cotterman,cotterman-fixed-ladders-fl223.pdf,F27S,ladder,lengthFt,26,ft,26' 27 F27S 241 F27SC M27SC 486
+cotterman,cotterman-fixed-ladders-fl223.pdf,F27S,ladder,shippingLb,241,lb,26' 27 F27S 241 F27SC M27SC 486
+cotterman,cotterman-fixed-ladders-fl223.pdf,F27SC,ladder+cage,lengthFt,26,ft,26' 27 F27S 241 F27SC M27SC 486
+cotterman,cotterman-fixed-ladders-fl223.pdf,F27SC,ladder+cage,shippingLb,486,lb,26' 27 F27S 241 F27SC M27SC 486
+cotterman,cotterman-fixed-ladders-fl223.pdf,F28S,ladder,lengthFt,27,ft,27' 28 F28S 249 F28SC M28SC 501
+cotterman,cotterman-fixed-ladders-fl223.pdf,F28S,ladder,shippingLb,249,lb,27' 28 F28S 249 F28SC M28SC 501
+cotterman,cotterman-fixed-ladders-fl223.pdf,F28SC,ladder+cage,lengthFt,27,ft,27' 28 F28S 249 F28SC M28SC 501
+cotterman,cotterman-fixed-ladders-fl223.pdf,F28SC,ladder+cage,shippingLb,501,lb,27' 28 F28S 249 F28SC M28SC 501
+cotterman,cotterman-fixed-ladders-fl223.pdf,F29S,ladder,lengthFt,28,ft,28' 29 F29S 267 F29SC M29SC 559
+cotterman,cotterman-fixed-ladders-fl223.pdf,F29S,ladder,shippingLb,267,lb,28' 29 F29S 267 F29SC M29SC 559
+cotterman,cotterman-fixed-ladders-fl223.pdf,F29SC,ladder+cage,lengthFt,28,ft,28' 29 F29S 267 F29SC M29SC 559
+cotterman,cotterman-fixed-ladders-fl223.pdf,F29SC,ladder+cage,shippingLb,559,lb,28' 29 F29S 267 F29SC M29SC 559
+cotterman,cotterman-fixed-ladders-fl223.pdf,F30S,ladder,lengthFt,29,ft,29' 30 F30S 275 F30SC M30SC 575
+cotterman,cotterman-fixed-ladders-fl223.pdf,F30S,ladder,shippingLb,275,lb,29' 30 F30S 275 F30SC M30SC 575
+cotterman,cotterman-fixed-ladders-fl223.pdf,F30SC,ladder+cage,lengthFt,29,ft,29' 30 F30S 275 F30SC M30SC 575
+cotterman,cotterman-fixed-ladders-fl223.pdf,F30SC,ladder+cage,shippingLb,575,lb,29' 30 F30S 275 F30SC M30SC 575
+cotterman,cotterman-fixed-ladders-fl223.pdf,F31S,ladder,lengthFt,30,ft,30' 31 F31S 284 F31SC M31SC 590
+cotterman,cotterman-fixed-ladders-fl223.pdf,F31S,ladder,shippingLb,284,lb,30' 31 F31S 284 F31SC M31SC 590
+cotterman,cotterman-fixed-ladders-fl223.pdf,F31SC,ladder+cage,lengthFt,30,ft,30' 31 F31S 284 F31SC M31SC 590
+cotterman,cotterman-fixed-ladders-fl223.pdf,F31SC,ladder+cage,shippingLb,590,lb,30' 31 F31S 284 F31SC M31SC 590
+cotterman,cotterman-fixed-ladders-fl223.pdf,F32S,ladder,lengthFt,31,ft,31' 32 F32S 292 F32SC M32SC 605
+cotterman,cotterman-fixed-ladders-fl223.pdf,F32S,ladder,shippingLb,292,lb,31' 32 F32S 292 F32SC M32SC 605
+cotterman,cotterman-fixed-ladders-fl223.pdf,F32SC,ladder+cage,lengthFt,31,ft,31' 32 F32S 292 F32SC M32SC 605
+cotterman,cotterman-fixed-ladders-fl223.pdf,F32SC,ladder+cage,shippingLb,605,lb,31' 32 F32S 292 F32SC M32SC 605
+cotterman,cotterman-fixed-ladders-fl223.pdf,F33S,ladder,lengthFt,32,ft,32' 33 F33S 300 F33SC M33SC 620
+cotterman,cotterman-fixed-ladders-fl223.pdf,F33S,ladder,shippingLb,300,lb,32' 33 F33S 300 F33SC M33SC 620
+cotterman,cotterman-fixed-ladders-fl223.pdf,F33SC,ladder+cage,lengthFt,32,ft,32' 33 F33S 300 F33SC M33SC 620
+cotterman,cotterman-fixed-ladders-fl223.pdf,F33SC,ladder+cage,shippingLb,620,lb,32' 33 F33S 300 F33SC M33SC 620
+cotterman,cotterman-fixed-ladders-fl223.pdf,F34S,ladder,lengthFt,33,ft,33' 34 F34S 309 F34SC M34SC 635
+cotterman,cotterman-fixed-ladders-fl223.pdf,F34S,ladder,shippingLb,309,lb,33' 34 F34S 309 F34SC M34SC 635
+cotterman,cotterman-fixed-ladders-fl223.pdf,F34SC,ladder+cage,lengthFt,33,ft,33' 34 F34S 309 F34SC M34SC 635
+cotterman,cotterman-fixed-ladders-fl223.pdf,F34SC,ladder+cage,shippingLb,635,lb,33' 34 F34S 309 F34SC M34SC 635
+cotterman,cotterman-fixed-ladders-fl223.pdf,F35S,ladder,lengthFt,34,ft,34' 35 F35S 317 F35SC M35SC 663
+cotterman,cotterman-fixed-ladders-fl223.pdf,F35S,ladder,shippingLb,317,lb,34' 35 F35S 317 F35SC M35SC 663
+cotterman,cotterman-fixed-ladders-fl223.pdf,F35SC,ladder+cage,lengthFt,34,ft,34' 35 F35S 317 F35SC M35SC 663
+cotterman,cotterman-fixed-ladders-fl223.pdf,F35SC,ladder+cage,shippingLb,663,lb,34' 35 F35S 317 F35SC M35SC 663
+cotterman,cotterman-fixed-ladders-fl223.pdf,F36S,ladder,lengthFt,35,ft,35' 36 F36S 326 F36SC M36SC 689
+cotterman,cotterman-fixed-ladders-fl223.pdf,F36S,ladder,shippingLb,326,lb,35' 36 F36S 326 F36SC M36SC 689
+cotterman,cotterman-fixed-ladders-fl223.pdf,F36SC,ladder+cage,lengthFt,35,ft,35' 36 F36S 326 F36SC M36SC 689
+cotterman,cotterman-fixed-ladders-fl223.pdf,F36SC,ladder+cage,shippingLb,689,lb,35' 36 F36S 326 F36SC M36SC 689
+cotterman,cotterman-fixed-ladders-fl223.pdf,F37S,ladder,lengthFt,36,ft,36' 37 F37S 334 F37SC M37SC 705
+cotterman,cotterman-fixed-ladders-fl223.pdf,F37S,ladder,shippingLb,334,lb,36' 37 F37S 334 F37SC M37SC 705
+cotterman,cotterman-fixed-ladders-fl223.pdf,F37SC,ladder+cage,lengthFt,36,ft,36' 37 F37S 334 F37SC M37SC 705
+cotterman,cotterman-fixed-ladders-fl223.pdf,F37SC,ladder+cage,shippingLb,705,lb,36' 37 F37S 334 F37SC M37SC 705
+cotterman,cotterman-fixed-ladders-fl223.pdf,F38S,ladder,lengthFt,37,ft,37' 38 F38S 343 F38SC M38SC 720
+cotterman,cotterman-fixed-ladders-fl223.pdf,F38S,ladder,shippingLb,343,lb,37' 38 F38S 343 F38SC M38SC 720
+cotterman,cotterman-fixed-ladders-fl223.pdf,F38SC,ladder+cage,lengthFt,37,ft,37' 38 F38S 343 F38SC M38SC 720
+cotterman,cotterman-fixed-ladders-fl223.pdf,F38SC,ladder+cage,shippingLb,720,lb,37' 38 F38S 343 F38SC M38SC 720
+cotterman,cotterman-fixed-ladders-fl223.pdf,F39S,ladder,lengthFt,38,ft,38' 39 F39S 360 F39SC M39SC 778
+cotterman,cotterman-fixed-ladders-fl223.pdf,F39S,ladder,shippingLb,360,lb,38' 39 F39S 360 F39SC M39SC 778
+cotterman,cotterman-fixed-ladders-fl223.pdf,F39SC,ladder+cage,lengthFt,38,ft,38' 39 F39S 360 F39SC M39SC 778
+cotterman,cotterman-fixed-ladders-fl223.pdf,F39SC,ladder+cage,shippingLb,778,lb,38' 39 F39S 360 F39SC M39SC 778
+cotterman,cotterman-fixed-ladders-fl223.pdf,F40S,ladder,lengthFt,39,ft,39' 40 F40S 369 F40SC M40SC 793
+cotterman,cotterman-fixed-ladders-fl223.pdf,F40S,ladder,shippingLb,369,lb,39' 40 F40S 369 F40SC M40SC 793
+cotterman,cotterman-fixed-ladders-fl223.pdf,F40SC,ladder+cage,lengthFt,39,ft,39' 40 F40S 369 F40SC M40SC 793
+cotterman,cotterman-fixed-ladders-fl223.pdf,F40SC,ladder+cage,shippingLb,793,lb,39' 40 F40S 369 F40SC M40SC 793
+cotterman,cotterman-fixed-ladders-fl223.pdf,F41S,ladder,lengthFt,40,ft,40' 41 F41S 377 F41SC M41SC 808
+cotterman,cotterman-fixed-ladders-fl223.pdf,F41S,ladder,shippingLb,377,lb,40' 41 F41S 377 F41SC M41SC 808
+cotterman,cotterman-fixed-ladders-fl223.pdf,F41SC,ladder+cage,lengthFt,40,ft,40' 41 F41S 377 F41SC M41SC 808
+cotterman,cotterman-fixed-ladders-fl223.pdf,F41SC,ladder+cage,shippingLb,808,lb,40' 41 F41S 377 F41SC M41SC 808
+cotterman,cotterman-fixed-ladders-fl223.pdf,F42S,ladder,lengthFt,41,ft,41' 42 F42S 386 F42SC M42SC 824
+cotterman,cotterman-fixed-ladders-fl223.pdf,F42S,ladder,shippingLb,386,lb,41' 42 F42S 386 F42SC M42SC 824
+cotterman,cotterman-fixed-ladders-fl223.pdf,F42SC,ladder+cage,lengthFt,41,ft,41' 42 F42S 386 F42SC M42SC 824
+cotterman,cotterman-fixed-ladders-fl223.pdf,F42SC,ladder+cage,shippingLb,824,lb,41' 42 F42S 386 F42SC M42SC 824
+cotterman,cotterman-fixed-ladders-fl223.pdf,F43S,ladder,lengthFt,42,ft,42' 43 F43S 394 F43SC M43SC 839
+cotterman,cotterman-fixed-ladders-fl223.pdf,F43S,ladder,shippingLb,394,lb,42' 43 F43S 394 F43SC M43SC 839
+cotterman,cotterman-fixed-ladders-fl223.pdf,F43SC,ladder+cage,lengthFt,42,ft,42' 43 F43S 394 F43SC M43SC 839
+cotterman,cotterman-fixed-ladders-fl223.pdf,F43SC,ladder+cage,shippingLb,839,lb,42' 43 F43S 394 F43SC M43SC 839
+cotterman,cotterman-fixed-ladders-fl223.pdf,F44S,ladder,lengthFt,43,ft,43' 44 F44S 402 F44SC M44SC 854
+cotterman,cotterman-fixed-ladders-fl223.pdf,F44S,ladder,shippingLb,402,lb,43' 44 F44S 402 F44SC M44SC 854
+cotterman,cotterman-fixed-ladders-fl223.pdf,F44SC,ladder+cage,lengthFt,43,ft,43' 44 F44S 402 F44SC M44SC 854
+cotterman,cotterman-fixed-ladders-fl223.pdf,F44SC,ladder+cage,shippingLb,854,lb,43' 44 F44S 402 F44SC M44SC 854
+cotterman,cotterman-fixed-ladders-fl223.pdf,F45S,ladder,lengthFt,44,ft,44' 45 F45S 411 F45SC M45SC 880
+cotterman,cotterman-fixed-ladders-fl223.pdf,F45S,ladder,shippingLb,411,lb,44' 45 F45S 411 F45SC M45SC 880
+cotterman,cotterman-fixed-ladders-fl223.pdf,F45SC,ladder+cage,lengthFt,44,ft,44' 45 F45S 411 F45SC M45SC 880
+cotterman,cotterman-fixed-ladders-fl223.pdf,F45SC,ladder+cage,shippingLb,880,lb,44' 45 F45S 411 F45SC M45SC 880
+cotterman,cotterman-fixed-ladders-fl223.pdf,F46S,ladder,lengthFt,45,ft,45' 46 F46S 419 F46SC M46SC 907
+cotterman,cotterman-fixed-ladders-fl223.pdf,F46S,ladder,shippingLb,419,lb,45' 46 F46S 419 F46SC M46SC 907
+cotterman,cotterman-fixed-ladders-fl223.pdf,F46SC,ladder+cage,lengthFt,45,ft,45' 46 F46S 419 F46SC M46SC 907
+cotterman,cotterman-fixed-ladders-fl223.pdf,F46SC,ladder+cage,shippingLb,907,lb,45' 46 F46S 419 F46SC M46SC 907
+cotterman,cotterman-fixed-ladders-fl223.pdf,F47S,ladder,lengthFt,46,ft,46' 47 F47S 428 F47SC M47SC 922
+cotterman,cotterman-fixed-ladders-fl223.pdf,F47S,ladder,shippingLb,428,lb,46' 47 F47S 428 F47SC M47SC 922
+cotterman,cotterman-fixed-ladders-fl223.pdf,F47SC,ladder+cage,lengthFt,46,ft,46' 47 F47S 428 F47SC M47SC 922
+cotterman,cotterman-fixed-ladders-fl223.pdf,F47SC,ladder+cage,shippingLb,922,lb,46' 47 F47S 428 F47SC M47SC 922
+cotterman,cotterman-fixed-ladders-fl223.pdf,F48S,ladder,lengthFt,47,ft,47' 48 F48S 436 F48SC M48SC 937
+cotterman,cotterman-fixed-ladders-fl223.pdf,F48S,ladder,shippingLb,436,lb,47' 48 F48S 436 F48SC M48SC 937
+cotterman,cotterman-fixed-ladders-fl223.pdf,F48SC,ladder+cage,lengthFt,47,ft,47' 48 F48S 436 F48SC M48SC 937
+cotterman,cotterman-fixed-ladders-fl223.pdf,F48SC,ladder+cage,shippingLb,937,lb,47' 48 F48S 436 F48SC M48SC 937
+cotterman,cotterman-fixed-ladders-fl223.pdf,F49S,ladder,lengthFt,48,ft,48' 49 F49S 454 F49SC M49SC 995
+cotterman,cotterman-fixed-ladders-fl223.pdf,F49S,ladder,shippingLb,454,lb,48' 49 F49S 454 F49SC M49SC 995
+cotterman,cotterman-fixed-ladders-fl223.pdf,F49SC,ladder+cage,lengthFt,48,ft,48' 49 F49S 454 F49SC M49SC 995
+cotterman,cotterman-fixed-ladders-fl223.pdf,F49SC,ladder+cage,shippingLb,995,lb,48' 49 F49S 454 F49SC M49SC 995
+cotterman,cotterman-fixed-ladders-fl223.pdf,F50S,ladder,lengthFt,49,ft,49' 50 F50S 462 F50SC M50SC 1011
+cotterman,cotterman-fixed-ladders-fl223.pdf,F50S,ladder,shippingLb,462,lb,49' 50 F50S 462 F50SC M50SC 1011
+cotterman,cotterman-fixed-ladders-fl223.pdf,F50SC,ladder+cage,lengthFt,49,ft,49' 50 F50S 462 F50SC M50SC 1011
+cotterman,cotterman-fixed-ladders-fl223.pdf,F50SC,ladder+cage,shippingLb,1011,lb,49' 50 F50S 462 F50SC M50SC 1011
+cotterman,cotterman-fixed-ladders-fl223.pdf,C075,cage,lengthFt,7.5,ft,"7'6"" C075 229"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C075,cage,shippingLb,229,lb,"7'6"" C075 229"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C085,cage,lengthFt,8.5,ft,"8'6"" C085 255"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C085,cage,shippingLb,255,lb,"8'6"" C085 255"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C095,cage,lengthFt,9.5,ft,"9'6"" C095 291"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C095,cage,shippingLb,291,lb,"9'6"" C095 291"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C105,cage,lengthFt,10.5,ft,"10'6"" C105 316"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C105,cage,shippingLb,316,lb,"10'6"" C105 316"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C115,cage,lengthFt,11.5,ft,"11'6"" C115 340"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C115,cage,shippingLb,340,lb,"11'6"" C115 340"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C125,cage,lengthFt,12.5,ft,"12'6"" C125 365"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C125,cage,shippingLb,365,lb,"12'6"" C125 365"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C135,cage,lengthFt,13.5,ft,"13'6"" C135 401"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C135,cage,shippingLb,401,lb,"13'6"" C135 401"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C145,cage,lengthFt,14.5,ft,"14'6"" C145 426"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C145,cage,shippingLb,426,lb,"14'6"" C145 426"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C155,cage,lengthFt,15.5,ft,"15'6"" C155 451"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C155,cage,shippingLb,451,lb,"15'6"" C155 451"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C165,cage,lengthFt,16.5,ft,"16'6"" C165 476"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C165,cage,shippingLb,476,lb,"16'6"" C165 476"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C175,cage,lengthFt,17.5,ft,"17'6"" C175 512"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C175,cage,shippingLb,512,lb,"17'6"" C175 512"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C185,cage,lengthFt,18.5,ft,"18'6"" C185 536"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C185,cage,shippingLb,536,lb,"18'6"" C185 536"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C195,cage,lengthFt,19.5,ft,"19'6"" C195 561"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C195,cage,shippingLb,561,lb,"19'6"" C195 561"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C205,cage,lengthFt,20.5,ft,"20'6"" C205 586"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C205,cage,shippingLb,586,lb,"20'6"" C205 586"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C215,cage,lengthFt,21.5,ft,"21'6"" C215 622"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C215,cage,shippingLb,622,lb,"21'6"" C215 622"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C225,cage,lengthFt,22.5,ft,"22'6"" C225 646"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C225,cage,shippingLb,646,lb,"22'6"" C225 646"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C235,cage,lengthFt,23.5,ft,"23'6"" C235 671"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C235,cage,shippingLb,671,lb,"23'6"" C235 671"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C245,cage,lengthFt,24.5,ft,"24'6"" C245 696"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C245,cage,shippingLb,696,lb,"24'6"" C245 696"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C255,cage,lengthFt,25.5,ft,"25'6"" C255 732"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C255,cage,shippingLb,732,lb,"25'6"" C255 732"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C265,cage,lengthFt,26.5,ft,"26'6"" C265 756"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C265,cage,shippingLb,756,lb,"26'6"" C265 756"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C275,cage,lengthFt,27.5,ft,"27'6"" C275 781"
+cotterman,cotterman-fixed-ladders-fl223.pdf,C275,cage,shippingLb,781,lb,"27'6"" C275 781"
+triarc,triarc-fixed-steel-ladders.pdf,spec,members,railWidthIn,2.5,in,Side rail 2 - 1/2” x 3/8” flat bar
+triarc,triarc-fixed-steel-ladders.pdf,spec,members,railThicknessIn,0.375,in,Side rail 2 - 1/2” x 3/8” flat bar
+triarc,triarc-fixed-steel-ladders.pdf,spec,members,rungDiaIn,0.75,in,Solid round 3/4” rungs
+triarc,triarc-fixed-steel-ladders.pdf,spec,members,rungSpacingIn,12,in,12” spacing between rungs
+triarc,triarc-fixed-steel-ladders.pdf,spec,members,ladderWidthIn,18,in,18” ladder width
+triarc,webstaurant-WLFC1111.html,WLFC1111,ladder+cage,lengthFt,10,ft,MFR #: WLFC1111-Y; Shipping Weight 250 lb.; Top Step Height 10 Feet
+triarc,webstaurant-WLFC1111.html,WLFC1111,ladder+cage,shippingLb,250,lb,MFR #: WLFC1111-Y; Shipping Weight 250 lb.; Top Step Height 10 Feet
+triarc,webstaurant-WLFC1112.html,WLFC1112,ladder+cage,lengthFt,11,ft,MFR #: WLFC1112-Y; Shipping Weight 265 lb.; Top Step Height 11 Feet
+triarc,webstaurant-WLFC1112.html,WLFC1112,ladder+cage,shippingLb,265,lb,MFR #: WLFC1112-Y; Shipping Weight 265 lb.; Top Step Height 11 Feet
+triarc,webstaurant-WLFC1113.html,WLFC1113,ladder+cage,lengthFt,12,ft,MFR #: WLFC1113-Y; Shipping Weight 289 lb.; Top Step Height 12 Feet
+triarc,webstaurant-WLFC1113.html,WLFC1113,ladder+cage,shippingLb,289,lb,MFR #: WLFC1113-Y; Shipping Weight 289 lb.; Top Step Height 12 Feet
+triarc,webstaurant-WLFC1114.html,WLFC1114,ladder+cage,lengthFt,13,ft,MFR #: WLFC1114-Y; Shipping Weight 306 lb.; Top Step Height 13 Feet
+triarc,webstaurant-WLFC1114.html,WLFC1114,ladder+cage,shippingLb,306,lb,MFR #: WLFC1114-Y; Shipping Weight 306 lb.; Top Step Height 13 Feet
+triarc,webstaurant-WLFC1115.html,WLFC1115,ladder+cage,lengthFt,14,ft,MFR #: WLFC1115-Y; Shipping Weight 325 lb.; Top Step Height 14 Feet
+triarc,webstaurant-WLFC1115.html,WLFC1115,ladder+cage,shippingLb,325,lb,MFR #: WLFC1115-Y; Shipping Weight 325 lb.; Top Step Height 14 Feet
+triarc,webstaurant-WLFC1116.html,WLFC1116,ladder+cage,lengthFt,15,ft,MFR #: WLFC1116-Y; Shipping Weight 350 lb.; Top Step Height 15 Feet
+triarc,webstaurant-WLFC1116.html,WLFC1116,ladder+cage,shippingLb,350,lb,MFR #: WLFC1116-Y; Shipping Weight 350 lb.; Top Step Height 15 Feet
+triarc,webstaurant-WLFC1117.html,WLFC1117,ladder+cage,lengthFt,16,ft,MFR #: WLFC1117-Y; Shipping Weight 353 lb.; Top Step Height 16 Feet
+triarc,webstaurant-WLFC1117.html,WLFC1117,ladder+cage,shippingLb,353,lb,MFR #: WLFC1117-Y; Shipping Weight 353 lb.; Top Step Height 16 Feet
+triarc,webstaurant-WLFC1118.html,WLFC1118,ladder+cage,lengthFt,17,ft,MFR #: WLFC1118-Y; Shipping Weight 367 lb.; Top Step Height 17 Feet
+triarc,webstaurant-WLFC1118.html,WLFC1118,ladder+cage,shippingLb,367,lb,MFR #: WLFC1118-Y; Shipping Weight 367 lb.; Top Step Height 17 Feet
+triarc,webstaurant-WLFC1119.html,WLFC1119,ladder+cage,lengthFt,18,ft,MFR #: WLFC1119-Y; Shipping Weight 389 lb.; Top Step Height 18 Feet
+triarc,webstaurant-WLFC1119.html,WLFC1119,ladder+cage,shippingLb,389,lb,MFR #: WLFC1119-Y; Shipping Weight 389 lb.; Top Step Height 18 Feet
+triarc,webstaurant-WLFC1120.html,WLFC1120,ladder+cage,lengthFt,19,ft,MFR #: WLFC1120-Y; Shipping Weight 414 lb.; Top Step Height 19 Feet
+triarc,webstaurant-WLFC1120.html,WLFC1120,ladder+cage,shippingLb,414,lb,MFR #: WLFC1120-Y; Shipping Weight 414 lb.; Top Step Height 19 Feet
+triarc,webstaurant-WLFC1121.html,WLFC1121,ladder+cage,lengthFt,20,ft,MFR #: WLFC1121-Y; Shipping Weight 437 lb.; Top Step Height 20 Feet
+triarc,webstaurant-WLFC1121.html,WLFC1121,ladder+cage,shippingLb,437,lb,MFR #: WLFC1121-Y; Shipping Weight 437 lb.; Top Step Height 20 Feet
+triarc,webstaurant-WLFC1122.html,WLFC1122,ladder+cage,lengthFt,21,ft,MFR #: WLFC1122-Y; Shipping Weight 450 lb.; Top Step Height 21 Feet
+triarc,webstaurant-WLFC1122.html,WLFC1122,ladder+cage,shippingLb,450,lb,MFR #: WLFC1122-Y; Shipping Weight 450 lb.; Top Step Height 21 Feet
+triarc,webstaurant-WLFC1123.html,WLFC1123,ladder+cage,lengthFt,22,ft,MFR #: WLFC1123-Y; Shipping Weight 454 lb.; Top Step Height 22 Feet
+triarc,webstaurant-WLFC1123.html,WLFC1123,ladder+cage,shippingLb,454,lb,MFR #: WLFC1123-Y; Shipping Weight 454 lb.; Top Step Height 22 Feet
+triarc,webstaurant-WLFC1124.html,WLFC1124,ladder+cage,lengthFt,23,ft,MFR #: WLFC1124-Y; Shipping Weight 491 lb.; Top Step Height 23 Feet
+triarc,webstaurant-WLFC1124.html,WLFC1124,ladder+cage,shippingLb,491,lb,MFR #: WLFC1124-Y; Shipping Weight 491 lb.; Top Step Height 23 Feet
+triarc,webstaurant-WLFC1125.html,WLFC1125,ladder+cage,lengthFt,24,ft,MFR #: WLFC1125-Y; Shipping Weight 504 lb.; Top Step Height 24 Feet
+triarc,webstaurant-WLFC1125.html,WLFC1125,ladder+cage,shippingLb,504,lb,MFR #: WLFC1125-Y; Shipping Weight 504 lb.; Top Step Height 24 Feet
+triarc,webstaurant-WLFC1126.html,WLFC1126,ladder+cage,lengthFt,25,ft,MFR #: WLFC1126-Y; Shipping Weight 517 lb.; Top Step Height 25 Feet
+triarc,webstaurant-WLFC1126.html,WLFC1126,ladder+cage,shippingLb,517,lb,MFR #: WLFC1126-Y; Shipping Weight 517 lb.; Top Step Height 25 Feet
+triarc,webstaurant-WLFC1127.html,WLFC1127,ladder+cage,lengthFt,26,ft,MFR #: WLFC1127-Y; Shipping Weight 550 lb.; Top Step Height 26 Feet
+triarc,webstaurant-WLFC1127.html,WLFC1127,ladder+cage,shippingLb,550,lb,MFR #: WLFC1127-Y; Shipping Weight 550 lb.; Top Step Height 26 Feet
+triarc,webstaurant-WLFC1128.html,WLFC1128,ladder+cage,lengthFt,27,ft,MFR #: WLFC1128-Y; Shipping Weight 564 lb.; Top Step Height 27 Feet
+triarc,webstaurant-WLFC1128.html,WLFC1128,ladder+cage,shippingLb,564,lb,MFR #: WLFC1128-Y; Shipping Weight 564 lb.; Top Step Height 27 Feet
+triarc,webstaurant-WLFC1129.html,WLFC1129,ladder+cage,lengthFt,28,ft,MFR #: WLFC1129-Y; Shipping Weight 577 lb.; Top Step Height 28 Feet
+triarc,webstaurant-WLFC1129.html,WLFC1129,ladder+cage,shippingLb,577,lb,MFR #: WLFC1129-Y; Shipping Weight 577 lb.; Top Step Height 28 Feet
+triarc,webstaurant-WLFC1130.html,WLFC1130,ladder+cage,lengthFt,29,ft,MFR #: WLFC1130-Y; Shipping Weight 590 lb.; Top Step Height 29 Feet
+triarc,webstaurant-WLFC1130.html,WLFC1130,ladder+cage,shippingLb,590,lb,MFR #: WLFC1130-Y; Shipping Weight 590 lb.; Top Step Height 29 Feet
+triarc,webstaurant-WLFS0104.html,WLFS0104,ladder,lengthFt,3,ft,MFR #: WLFS0104-Y; Shipping Weight 97 lb.; Top Step Height 3 Feet
+triarc,webstaurant-WLFS0104.html,WLFS0104,ladder,shippingLb,97,lb,MFR #: WLFS0104-Y; Shipping Weight 97 lb.; Top Step Height 3 Feet
+triarc,webstaurant-WLFS0105.html,WLFS0105,ladder,lengthFt,4,ft,MFR #: WLFS0105-Y; Shipping Weight 97 lb.; Top Step Height 4 Feet
+triarc,webstaurant-WLFS0105.html,WLFS0105,ladder,shippingLb,97,lb,MFR #: WLFS0105-Y; Shipping Weight 97 lb.; Top Step Height 4 Feet
+triarc,webstaurant-WLFS0106.html,WLFS0106,ladder,lengthFt,5,ft,MFR #: WLFS0106-Y; Shipping Weight 99 lb.; Top Step Height 5 Feet
+triarc,webstaurant-WLFS0106.html,WLFS0106,ladder,shippingLb,99,lb,MFR #: WLFS0106-Y; Shipping Weight 99 lb.; Top Step Height 5 Feet
+triarc,webstaurant-WLFS0107.html,WLFS0107,ladder,lengthFt,6,ft,MFR #: WLFS0107-Y; Shipping Weight 107 lb.; Top Step Height 6 Feet
+triarc,webstaurant-WLFS0107.html,WLFS0107,ladder,shippingLb,107,lb,MFR #: WLFS0107-Y; Shipping Weight 107 lb.; Top Step Height 6 Feet
+triarc,webstaurant-WLFS0108.html,WLFS0108,ladder,lengthFt,7,ft,MFR #: WLFS0108-Y; Shipping Weight 136 lb.; Top Step Height 7 Feet
+triarc,webstaurant-WLFS0108.html,WLFS0108,ladder,shippingLb,136,lb,MFR #: WLFS0108-Y; Shipping Weight 136 lb.; Top Step Height 7 Feet
+triarc,webstaurant-WLFS0109.html,WLFS0109,ladder,lengthFt,8,ft,MFR #: WLFS0109-Y; Shipping Weight 145 lb.; Top Step Height 8 Feet
+triarc,webstaurant-WLFS0109.html,WLFS0109,ladder,shippingLb,145,lb,MFR #: WLFS0109-Y; Shipping Weight 145 lb.; Top Step Height 8 Feet
+triarc,webstaurant-WLFS0110.html,WLFS0110,ladder,lengthFt,9,ft,MFR #: WLFS0110-Y; Shipping Weight 183 lb.; Top Step Height 9 Feet
+triarc,webstaurant-WLFS0110.html,WLFS0110,ladder,shippingLb,183,lb,MFR #: WLFS0110-Y; Shipping Weight 183 lb.; Top Step Height 9 Feet
+triarc,webstaurant-WLFS0111.html,WLFS0111,ladder,lengthFt,10,ft,MFR #: WLFS0111-Y; Shipping Weight 191 lb.; Top Step Height 10 Feet
+triarc,webstaurant-WLFS0111.html,WLFS0111,ladder,shippingLb,191,lb,MFR #: WLFS0111-Y; Shipping Weight 191 lb.; Top Step Height 10 Feet
+triarc,webstaurant-WLFS0112.html,WLFS0112,ladder,lengthFt,11,ft,MFR #: WLFS0112-Y; Shipping Weight 168 lb.; Top Step Height 11 Feet
+triarc,webstaurant-WLFS0112.html,WLFS0112,ladder,shippingLb,168,lb,MFR #: WLFS0112-Y; Shipping Weight 168 lb.; Top Step Height 11 Feet
+triarc,webstaurant-WLFS0113.html,WLFS0113,ladder,lengthFt,12,ft,MFR #: WLFS0113-Y; Shipping Weight 238 lb.; Top Step Height 12 Feet
+triarc,webstaurant-WLFS0113.html,WLFS0113,ladder,shippingLb,238,lb,MFR #: WLFS0113-Y; Shipping Weight 238 lb.; Top Step Height 12 Feet
+triarc,webstaurant-WLFS0114.html,WLFS0114,ladder,lengthFt,13,ft,MFR #: WLFS0114-Y; Shipping Weight 238 lb.; Top Step Height 13 Feet
+triarc,webstaurant-WLFS0114.html,WLFS0114,ladder,shippingLb,238,lb,MFR #: WLFS0114-Y; Shipping Weight 238 lb.; Top Step Height 13 Feet
+triarc,webstaurant-WLFS0115.html,WLFS0115,ladder,lengthFt,14,ft,MFR #: WLFS0115-Y; Shipping Weight 238 lb.; Top Step Height 14 Feet
+triarc,webstaurant-WLFS0115.html,WLFS0115,ladder,shippingLb,238,lb,MFR #: WLFS0115-Y; Shipping Weight 238 lb.; Top Step Height 14 Feet
+triarc,webstaurant-WLFS0116.html,WLFS0116,ladder,lengthFt,15,ft,MFR #: WLFS0116-Y; Shipping Weight 227 lb.; Top Step Height 15 Feet
+triarc,webstaurant-WLFS0116.html,WLFS0116,ladder,shippingLb,227,lb,MFR #: WLFS0116-Y; Shipping Weight 227 lb.; Top Step Height 15 Feet
+triarc,webstaurant-WLFS0117.html,WLFS0117,ladder,lengthFt,16,ft,MFR #: WLFS0117-Y; Shipping Weight 254 lb.; Top Step Height 16 Feet
+triarc,webstaurant-WLFS0117.html,WLFS0117,ladder,shippingLb,254,lb,MFR #: WLFS0117-Y; Shipping Weight 254 lb.; Top Step Height 16 Feet
+triarc,webstaurant-WLFS0118.html,WLFS0118,ladder,lengthFt,17,ft,MFR #: WLFS0118-Y; Shipping Weight 263 lb.; Top Step Height 17 Feet
+triarc,webstaurant-WLFS0118.html,WLFS0118,ladder,shippingLb,263,lb,MFR #: WLFS0118-Y; Shipping Weight 263 lb.; Top Step Height 17 Feet
+triarc,webstaurant-WLFS0119.html,WLFS0119,ladder,lengthFt,18,ft,MFR #: WLFS0119-Y; Shipping Weight 281 lb.; Top Step Height 18 Feet
+triarc,webstaurant-WLFS0119.html,WLFS0119,ladder,shippingLb,281,lb,MFR #: WLFS0119-Y; Shipping Weight 281 lb.; Top Step Height 18 Feet
+triarc,webstaurant-WLFS0120.html,WLFS0120,ladder,lengthFt,19,ft,MFR #: WLFS0120-Y; Shipping Weight 290 lb.; Top Step Height 19 Feet
+triarc,webstaurant-WLFS0120.html,WLFS0120,ladder,shippingLb,290,lb,MFR #: WLFS0120-Y; Shipping Weight 290 lb.; Top Step Height 19 Feet
+ufgs-05-51-33,ufgs-05-51-33.pdf,spec,members,railWidthIn,2.5,in,Use 65 by 10 mm 2 1/2 by 3/8 inch steel flats for stringers
+ufgs-05-51-33,ufgs-05-51-33.pdf,spec,members,railThicknessIn,0.375,in,Use 65 by 10 mm 2 1/2 by 3/8 inch steel flats for stringers
+ufgs-05-51-33,ufgs-05-51-33.pdf,spec,members,rungDiaIn,0.75,in,20 mm 3/4 inch diameter steel rods for rungs
+ufgs-05-51-33,ufgs-05-51-33.pdf,spec,members,rungSpacingMaxIn,14,in,spaced no more than 36 cm 14 inches apart

@@ -17,7 +17,7 @@ from public documents. Every value is editable per project and is labelled appro
 | `rules.supports` | rule name (`SKIRT ANCHOR CHAIRS 1` …) | `odMaxMm`, `value`, `unit` | built-in skirt/saddle parts (M2 item 7) |
 
 Aggregated presets also carry `<col>Lo`, `<col>Hi` (smallest/largest number any source printed), `nSources`,
-`basis`, `sources` and `srcValue` (the matched source text). Not yet sourced: `preset.davit`, `preset.ladder`,
+`basis`, `sources` and `srcValue` (the matched source text). Ladder and cage kg/m are in `preset.ladder` (`scripts/preset.ladder/`). Not yet sourced: `preset.davit`,
 `preset.dimple`, saddle/chair dimension tables, split-ring and pull-through OTL tables — see `REVIEW.md`.
 
 ## Pipeline
