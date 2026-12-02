@@ -17,13 +17,13 @@ verification/<name>.json    second-source spot-check rows used by tests
 
 ## Datasets (see Tonnage docs/DATASETS.md)
 
-Available: `pipe.b36` 1.0.0, `tube.tema` 1.0.0 and `bolting.b165` 1.0.0 (computed, dimensions only), `flange.texasflange` 1.0.0, `flange.weldbend` 1.0.0 and `fitting.b169` 1.0.0 (transcribed; flange cross-check in `scripts/flange.weldbend/CROSSCHECK.md`), `section.eu` 1.0.0, `section.us` 1.0.0 and `section.is` 1.0.0 (IS 808:1989) (transcribed, every row script-cross-checked), `materials` 1.0.0 (transcribed, every row script-cross-checked), `heads.blank` 1.0.0 (preset), `stress.sec2d-small` 1.0.0 (transcribed, single-source, every table checked by the maintainer). `tubecount.ch330` 1.0.0 (transcribed from a scanned published tube-count table by four OCR readings; test fixture for tube-count estimators). Provenance in `scripts/<name>/SOURCE.md`, open items in `scripts/<name>/REVIEW.md`. Presets 1.0.0 — `preset.insulation`, `preset.cladding`, `preset.fireproofing`, `preset.packing`, `preset.demister`, `preset.platform`, `preset.handrail`, `preset.trays`, `preset.otl-clearance` — and `rules.supports` 1.0.0 (approximate defaults; provenance in `scripts/presets/SOURCE.md`, gaps in `scripts/presets/REVIEW.md`).
+Available: `pipe.b36` 1.0.0, `tube.tema` 1.0.0 and `bolting.b165` 1.0.0 (computed, dimensions only), `flange.texasflange` 1.0.0, `flange.weldbend` 1.0.0 and `fitting.b169` 1.0.0 (transcribed; flange cross-check in `scripts/flange.weldbend/CROSSCHECK.md`), `section.eu` 1.0.0, `section.us` 1.0.0 and `section.is` 1.0.0 (IS 808:1989) (transcribed, every row script-cross-checked), `materials` 1.0.0 (transcribed, every row script-cross-checked), `heads.blank` 1.0.0 (preset), `stress.sec2d-small` 1.0.0 (transcribed, single-source, every table checked by the maintainer). `tubecount.ch330` 1.0.0 (transcribed from a scanned published tube-count table by four OCR readings; test fixture for tube-count estimators). `rules.tank` 1.0.0 and `preset.wind-girder` 1.0.0 (transcribed from IS 803:1976 by three readings of the scan: curb angles, wind girder rule and Table 7 moduli, stair and platform geometry). `preset.ladder` 1.0.0 (steel ladder and cage kg/m from two ladder catalogues and UFGS 05 51 33 member sizes). Provenance in `scripts/<name>/SOURCE.md`, open items in `scripts/<name>/REVIEW.md`. Presets 1.0.0 — `preset.insulation`, `preset.cladding`, `preset.fireproofing`, `preset.packing`, `preset.demister`, `preset.platform`, `preset.handrail`, `preset.trays`, `preset.otl-clearance` — and `rules.supports` 1.0.0 (approximate defaults; provenance in `scripts/presets/SOURCE.md`, gaps in `scripts/presets/REVIEW.md`).
 
 Built-in parts 1.0.0 (18, ids `builtin.*`): see `parts/README.md`; defaults and their sources in `scripts/parts/REVIEW.md`.
 
 Planned:
 
-`preset.davit` · `preset.ladder` · `preset.dimple`
+`preset.davit` · `preset.dimple` · a tank spiral stair kg/m (no public source; see `scripts/preset.ladder/SOURCE.md`)
 
 ## Rules
 

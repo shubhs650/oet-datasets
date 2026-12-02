@@ -1,0 +1,40 @@
+{
+ "dataset": "tank.is803",
+ "retrieved": "2026-12-01",
+ "note": "Scan published by Public.Resource.Org (law.resource.org, 'Disclosure to Promote the Right To Information'); not redistributed here. Download the URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. Readings 2 and 3 were made once from the same file by scripts/tank.is803/ocr.py and are committed (input, inputSha256).",
+ "sources": [
+  {
+   "id": "is803",
+   "reading": "textlayer",
+   "title": "IS 803:1976 'Code of practice for design, fabrication and erection of vertical mild steel cylindrical welded oil storage tanks' (first revision), Bureau of Indian Standards; scan, its own OCR text layer",
+   "license": "Indian Standard made public by Public.Resource.Org; factual values extracted with attribution",
+   "files": [
+    {
+     "file": "is.803.1976.pdf",
+     "url": "https://law.resource.org/pub/in/bis/S03/is.803.1976.pdf",
+     "sha256": "5eceddf48998904237f32d5a84514987ab773db6eab89120eef431340f0feb93"
+    }
+   ]
+  },
+  {
+   "id": "is803ocr",
+   "reading": "ppocr-v3",
+   "title": "IS 803:1976, reading 2: the same scan re-read by PaddleOCR PP-OCRv3 models (rapidocr_onnxruntime 1.2.3; scripts/tank.is803/ocr.py ppocr-v3)",
+   "license": "Indian Standard made public by Public.Resource.Org; factual values extracted with attribution",
+   "files": [],
+   "derivedFrom": "is803",
+   "input": "input/is803-ocr.txt",
+   "inputSha256": "9aa155da9ded4d11787c78999d500493110d2687586cbd38713da5ff548bd462"
+  },
+  {
+   "id": "is803ocr6",
+   "reading": "ppocr-v6",
+   "title": "IS 803:1976, reading 3: the same scan re-read by PaddleOCR PP-OCRv6 small models (rapidocr 3.10.0; scripts/tank.is803/ocr.py ppocr-v6)",
+   "license": "Indian Standard made public by Public.Resource.Org; factual values extracted with attribution",
+   "files": [],
+   "derivedFrom": "is803",
+   "input": "input/is803-ocr6.txt",
+   "inputSha256": "15475484fc643a6aab13c7d6fceb8cc8f8b4c4455335a42cab394fef2487a966"
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+# IS 803:1976 pages re-read by scripts/tank.is803/ocr.py ppocr-v3: rapidocr_onnxruntime 1.2.3 PP-OCRv3 (ch_PP-OCRv3_det_infer.onnx 3439588c030faea3, ch_PP-OCRv3_rec_infer.onnx 897a3ededb38fee0, ch_ppocr_mobile_v2.0_cls_infer.onnx e47acedf663230f8); 4x render, no orientation classifier, left page only; page (0-based)<TAB>line
+# gutter 29 0.6740
+29	IS : 803 - 1976
+29	6.3.5.3 The wide face of unsymmetrical V or U butt joints may be
+29	on the outside or on the inside of the tank shell.
+29	6.3.6 Roof-Curb Angle
+29	shall be provided with top-curb angles of sizes not less than specified
+29	in 6.3.6.2 and as may be required by 6.3.6.3. This will be attached to the
+29	upper edge of the shell plate by a double-welded butt or lap joint. The
+29	at the purchaser's option. Typicai roof to shell joints and roof plate joints
+29	are given in Fig. 7.
+29	ROOF PlaTe ROOF PLATe
+29	ANGLE ANGLE
+29	OUTSIDE OUTSIDE
+29	(OPTIONAL) (oPTIONAL)
+29	SHet t SheLl
+29	ROOF TO SHELL JOINT
+29	25min*
+29	ROOF PLATE JOINT
+29	All dimensions in millimetres.
+29	FIG. 7 TYPICAL ROOF JOINTS
+29	6.3.6.2 Minimum sizes of top curb angle shall be:
+29	a) Tanks up to and including 10 m diameter 65 ×65×6.0 mm
+29	b) Tanks over 10 m and up to and including 65 ×65 ×8.0 mm
+29	18 m diameter
+29	c) Tanks over 18 m and up to and including 75 × 75× 10.0 mm
+29	36 m diameter
+29	d) Tanks over 36 m diameter 100 x 100 x 10.0 mm
+29	NorE -- Thickness specified above includes corrosion allowance required for petro-
+29	leum service. Special consideration should be given for severe service.
+29	26
+# gutter 33 0.6715
+33	1S : 803 - 1976
+33	Figures 11 and 12 show acceptable methods of attachment. For conveni-
+33	ence fillet sizes for one type of attachment are given in Table 9, and
+33	Table 10 respectively for manholes and nozzles. For other types of
+33	attachments, fillet sizes shall be determined according to 6.3.7.5, 6.3.7.6
+33	and 6.3.7.7.
+33	6.3.7.8 When two or more openings are located so close that their
+33	normal reinforcing plate edges are closer than ten times the thickness of
+33	the thicker reinforcing plate with a minimum of 150 mm, they shall be
+33	treated and reinforced as follows:
+33	a) All such openings shall be included in a single reinforcing plate,
+33	b) If the normal reinforcing plates for the smaller openings in the group:
+33	considered separately, would fall within the area limits of the solid
+33	portion of normal plate for the largest opening, the smaller openings
+33	may be included in a normal plate for the largest openings without
+33	intersects the vertical centre-line of another, the total width of the
+33	final reinforcing plate along the vertical centre-line of either opening
+33	shall be not less than the sum of the widths of the normal plates for
+33	the openings involved; and
+33	If the normal reinforcing plates for the smaller openings, considered
+33	separately, would not fall within the area limits of the solid portion
+33	of a normal plate for the largest opening, the group reinforcing
+33	plate size and shape shall be such as to include the outer limits of
+33	the normal reinforcing plates for ali of the openings in the group.
+33	Change of size from the outer limits of the normal plate for the
+33	largest opening to the outer limits of that for the smaller opening
+33	farthest 'therefrom shall be by uniform straight taper unless the
+33	normal plate for any intermediate opening would extend beyond the
+33	limits so fixed, in which case uniform straight tapers shall join the
+33	outer limits of the several normal plates. Provisions under 6.3.7.8
+33	(b) with respect to openings on the same or adjacent vertical centre-
+33	lines shall also apply in this case.
+33	6.3.7.9 Reinforcement for non-circular openings shall be given special
+33	consideration.
+33	6.3.8 Design of Wind Girders for Open-Top Tanks
+33	6.3.8.1 Open top tanks shall be provided with stiffening rings to main-
+33	tain roundness when the tank is subjected to -wind loads. 'Stiffening rings
+33	shall be located at or near the top course, and preferably on the outside
+33	of the tank shell.
+33	6.3.8.2 The required minimum section modulus of the wind girder shall
+33	be determined by the following formula:
+33	之 0·059 D2H
+# gutter 34 1.0000
+34	1S : 803 - 1976
+34	where
+34	section modulus in cm3
+34	: normal diameter of tank in m, and
+34	H - height -of tank shell in m including any ‘free board'
+34	provided above the maximum filling height as guide for the
+34	floating roof.
+34	adequate for external pressures (wind-+vacuum) up to 1 470 N/m? (150
+34	kgf/mm2). For greater external pressure P, required section modulus of
+34	the stiffening ring shall be computed by multiplying above equation by
+34	or 150 where P is in kgf/m?
+34	1470
+34	6.3.8.3 The section modulus of the stiffening ring shall be based upon
+34	the properties of the applied members and may include a portion of the
+34	tank shell for a distance of. 16 plate thicknesses below and, if applicable,
+34	above the ring shell attachment.* When curb angles are attached to the: top
+34	edge of the shell ring by butt welding, this distance shall be reduced by the
+34	width of the vertical leg of the angle. Section modulii values for typical
+34	ring members are given in Table 7.
+34	6.3.8.4 Stiffening rings may be made of either structural section,
+34	formed plate section, or sections built-up by welding, ur of combinations
+34	of such types of sections assembled by welding. The outer periphery of
+34	stiffening rings may be circular or polygonal. , Built-up stiffening rings using
+34	flats and bars are permitted subject to purchaser's approval.
+34	6.3.8.5 The minimum size of angle for use along, or as component in
+34	a built-up stiffening ring, shall be. 60 ×60 ×6 mm. The minimum nominal
+34	thickness of plate for use in formed or built-up stiffening rings shall be 6 mm.
+34	6.3.8.6 When stiffening rings are located more than 0.6 m below the
+34	top of the shell, the tank shall be provided with a 60 ×60 × 5 mm top curb
+34	angle for 5 mm shells, and with a 75 × 75 ×6 mm angle for shell greater
+34	than 5 mm. Other rolled sections of equivalent section modulus may
+34	also be used.
+34	be provided with adequate drain holes.
+34	as a walkway, shall have a width not less than 0.6 m clear of the projecting
+34	below the top of the curb angle, and shall be provided with a standard railing
+34	on the unprotected side and at the ends of the section so used.
+34	6.3.8.9 When a stair opening is installed through a stiffening ring, the
+34	section modulus of that portion of the ring outside the opening, and including
+34	the transition section, shall conform to the requirements of 6.3.8.2. The
+34	31
+# gutter 35 0.6730
+35	IS : 803 - 1976
+35	shell adjacent to such opening shall be stiffened with an angle, or bar, placed
+35	horizontally. The other sides of the opening shall be stiffened with an
+35	angle, or bar, placed vertically. The cross-sectional area of these rim stiffen-
+35	crs shall be at least equivalent to the cross-sectional area of that portion of
+35	shell included in the section modulus calculations of the stiffening ring
+35	(see 6.3.8.8). These stiffeners, or additional members, shall furnish a suitable
+35	tee board around the opening. The stiffening members shall extend beyond
+35	the end of the opening for a distance equal to or greater than the minimum
+35	depth of the regular ring section. The end stiffening members shall frame
+35	into the side stiffening members and shall be connected to them in such
+35	a manner as to develop their full strength.
+35	6.3.8.10 Supports shall be provided for all stiffening rings when the
+35	dimension of the ‘horizontal leg or web exceeds l6 times the leg or web
+35	thickness. Such supports shall be spaced at intervals as required for the
+35	However, the spacing shall not exceed 24 times the width of the outside
+35	compression flange.
+35	6.3.8.11 Continuous seal welds of about 3 mm shall be used for all
+35	joints which, because of their location, may be subjected to corrosion from
+35	entrapped moisture or cause rust markings on the tank shell. Full penetra-
+35	tion butt welds shall be used for jointing ring sections.
+35	6.3.9 An alternate method for design of tank shells is dealt with in
+35	Appendix B.
+35	TABLE 7 SECTION MODULUS OF WIND GIRDERS
+35	(Clause 6.3.8.3)
+35	All dimensions in millimetres.
+35	SECTION THROUGH WIND GIRDER MEMBER SIZE IN SECTION MODULUS IN Cm?
+35	FOR SHELL THICKNESS
+35	mmx mmX mm 5 mm 6 mm
+35	ISA 65 × 65 × 6 6.4 6·5
+35	ISA 65 × 65 × 8 8.3 8.5
+35	ISA 75 × 75× 10 13.6 13.0
+35	16t
+35	Detail A --- Top Angle
+35	(Continued )
+# gutter 36 0.6549
+36	IS : 803 - 1976
+36	TABLE 7 SECTION MODULUS OF WIND GIRDERS -- Contd
+36	SECTION THROUGI WIND GIRDER MEMBER SIZE IN SECTION MODULUS IN Cm3
+36	FOR SHELL THICKNESS
+36	mmx mmx mm 5 mm 6 mm
+36	COnTINUOUS SEAL ISA 65 × 65 X 6 27.2 28.4
+36	WELD
+36	ISA 65 × 65 × 8 33·2 34.9
+36	ISA 75 × 75 × 6 36·3 37.8
+36	ISA 75 × 75 × 10 50.0 54.1
+36	16 t
+36	ISA 100 × 100× 6 63.8 66.8
+36	1SA 100 × 100× 10 73.7 92·2
+36	INTERMITTENT
+36	WELD-
+36	BRACKET
+36	Detail B -- Curb Angle
+36	ISA 65 × 65 × 6 28·3 29.4
+36	COnTInuous ISA 65 × 65 × 8 34.8 36·4
+36	SEAL WELD 161
+36	ISA 100 × 75 × 8 67-5 70·6
+36	ISA 125× 75 × 8 90.1 94.5
+36	ISA 150x 115× 10 157.5 190.1
+36	16 t
+36	InTErmItTenT
+36	RACKET
+36	Detail C --- Single Angle
+36	( Continued)
+36	33
+# gutter 37 0.6847
+37	IS : 803 - 1976
+37	TABLE 7 SECTION MODULUS OF WIND GIRDERS --- Contd
+37	SECTION THROUGH WIND GIRDER MEMBER SIZE IN SECTION MODULUS IN Cm?
+37	FOR SHELL THICKNESS
+37	mmX mm X mm 5 mm 6 mm
+37	ISA 100 × 75 × 8 182·2 187.5
+37	CONTINUOus ISA 100 × 75 × 10 217.6 224. 1
+37	SeaL WELO
+37	16t
+37	ISA 125× 75 × 8 250·7 258.4
+37	1SA 125× 75× 10 300·2 309- 5
+37	1ISA 125×95× 8 288·5 296·0
+37	ISA 125×95× 10 346.9 356.2
+37	ISA 150 × 115× 10 506- 7 518·9
+37	16 量
+37	BracKet.
+37	INTERMIT TENT
+37	WelD-
+37	Detail D Two Angles
+37	341.0
+37	300 427.2
+37	CONTINUOUS 16t 350 518.7
+37	Seal weD b 400 615.5
+37	b - 450 717.4
+37	INTERmIT TeNt 500 824.4
+37	150 Weld - 16t
+37	550 936·6
+37	600 1 053.8
+37	b = 650 1 176 1
+37	65 700 1 303.5
+37	750 1 435.9
+37	BRACKET
+37	800 1 573.4
+37	850 1 716·0
+37	900 1 863.5
+37	Detail E -- Formed Plate 950 2 016.1
+37	b +- 1 000 2 166.7
+37	( Continued )
+37	34
+# gutter 38 0.6590
+38	1S : 803 - 1976
+38	TABLE 7 SECTION MODULUS OF WIND GIRDERS - Contd
+38	SECTION THROUGH WIND GIRDER MEMBER SIZE IN SECTION MoDULUS IN cm3
+38	FOR SHELL THICKNESS,
+38	mm 6 mm
+38	=9 250 335.2
+38	300 417.6
+38	350 504.6
+38	400 596.5
+38	b 450 693·2
+38	b - 500 794.8
+38	b 550 901-3
+38	CONTINUQUS 1 012.8
+38	SEAL WELD 600
+38	161
+38	150 650 1 129.2
+38	700 1 250.6
+38	16t INTERMITTENT
+38	WelD 750 1 376.6
+38	800 1 508.2
+38	850 1 6444
+38	Detail F ---- Formed Plale
+38	900 1 785:6
+38	950 1 931·8
+38	b - 1 000 2 082·9
+38	61 050 2 239.1
+38	b1 100 2 400.2
+38	b = 1 150 2 5663
+38	b 1 200 2 737.4
+38	35
+# gutter 46 1.0000
+46	IS : 803 - 1976
+46	shall be capable of withstanding a load of 882 N (90 kgf) applied
+46	in any direction at any point on the top rails.
+46	b) All parts shall be made of metal.
+46	c) Flooring shall be of grating or of non-slip material.
+46	d) A standard width of such gangways on a tank is 600 mm. : Wider
+46	gangways may be used if required by the purchaser.
+46	Handrailing of l m height shall be provided on all open sides and
+46	shall have a toe board not less than 75 mm besides top and mid.
+46	rails.
+46	f) At handrail openings, any space between the tank and the platform
+46	wider than 150 mm shall be floored.
+46	.7.7.2 Stairways shall conform to the following:
+46	Stairways shall be capable of supporting a moving concentrated
+46	load of'4 412 N (450 kgf) and the handrailing structure shall be
+46	direction at any point on the top rail.
+46	b) Handrails shall be on both sides of straight stairs, as well as on
+46	spiral stairs when the -clearance between the tank shell and stair
+46	stringer exceeds 200 mm.
+46	Spiral stairways should be completely supported -on the shell of
+46	the tank and ends of the stringers should be clear of the ground.
+46	d) All parts to be made of metal.
+46	e) Standard width of stairs is 800 mm. Wider stairs may be used if
+46	required by purchaser.
+46	f) Standard width of stair treads is 250 mm, and shall be ofa grating or
+46	non-slip material.
+46	Maximum angle of stairway with a horizontal line shall be 50°.
+46	h) Stair tread rises shall be uniform throughout the height of the
+46	stairway and preferably be 200 mm.
+46	j) Top railing shall join the platform handrail without offset, and the
+46	height measured vertically from tread level at nose of tread shall be
+46	750 to 850 mm.
+46	k) Maximum distance between railing posts measured along the slope
+46	of the railing shall be 2-4 m.
+46	7.8 Flush Type Cleanout Fitting -- Figure 18 shows an acceptable type
+46	of flush type cleanout fitting that may be incorporated in.a tank if specified
+46	43
