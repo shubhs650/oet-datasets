@@ -24,7 +24,7 @@
    "files": [],
    "derivedFrom": "is803",
    "input": "input/is803-ocr.txt",
-   "inputSha256": "9aa155da9ded4d11787c78999d500493110d2687586cbd38713da5ff548bd462"
+   "inputSha256": "fc6ec4c6834db8156daf30fc8fc733d45f6179589d1097d8040d69bf30fb73ed"
   },
   {
    "id": "is803ocr6",
@@ -34,7 +34,7 @@
    "files": [],
    "derivedFrom": "is803",
    "input": "input/is803-ocr6.txt",
-   "inputSha256": "15475484fc643a6aab13c7d6fceb8cc8f8b4c4455335a42cab394fef2487a966"
+   "inputSha256": "f6f8c8caf342ffcef8b5cc492aa8dc39d5054b327a1688818caa341a568917ca"
   }
  ]
 }

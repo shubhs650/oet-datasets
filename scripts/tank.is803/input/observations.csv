@@ -10,6 +10,10 @@ textlayer,34,rule,OPEN TOP CURB ANGLE 1,tMaxMm,5,provided with a 60 ~60x5 mm top
 textlayer,34,rule,OPEN TOP CURB ANGLE 2,section,ISA 75X75X6,and with a 75 x 75 x 6 mm angle for shell greater than 5 mm
 textlayer,34,rule,OPEN TOP CURB ANGLE 2,tMinMm,5,and with a 75 x 75 x 6 mm angle for shell greater than 5 mm
 textlayer,34,rule,WIND GIRDER WALKWAY WIDTH,value,600,width not less than 0.6 m clear
+textlayer,40,rule,ROOF RAFTER OUTER SPACING,value,2000,"in the outer ring, their centres shall not be more than 2 m"
+textlayer,40,rule,ROOF RAFTER INNER SPACING,value,1750,inner rings shall not be greater than 1.75 m
+textlayer,43,rule,ROOF GIRDER LENGTH,value,6500,GIRDER LENGTHS PREFERABLY BELOW 6.5m
+textlayer,43,rule,ROOF RAFTER SPAN,value,7500,RAFIER LENGTH BETWEEN SUPPORlS PREFERABLY BELOW 7.5~
 textlayer,46,rule,GANGWAY WIDTH,value,600,standard width of such gangways on a tank is 600 mm
 textlayer,46,rule,HANDRAIL HEIGHT,value,1000,Handrailing of 1 m height
 textlayer,46,rule,TOE BOARD HEIGHT,value,75,toe board not less than 75 mm
@@ -115,6 +119,12 @@ ppocr-v3,34,rule,OPEN TOP CURB ANGLE 1,tMaxMm,5,provided with a 60 x60 x 5 mm to
 ppocr-v3,34,rule,OPEN TOP CURB ANGLE 2,section,ISA 75X75X6,and with a 75 x 75 x6 mm angle for shell greater than 5 mm
 ppocr-v3,34,rule,OPEN TOP CURB ANGLE 2,tMinMm,5,and with a 75 x 75 x6 mm angle for shell greater than 5 mm
 ppocr-v3,34,rule,WIND GIRDER WALKWAY WIDTH,value,600,width not less than 0.6 m clear
+ppocr-v3,40,rule,ROOF RAFTER OUTER SPACING,value,2000,"in the outer ring, their centres shall not be more than 2 m"
+ppocr-v3,40,rule,ROOF RAFTER INNER SPACING,value,1750,inner rings shall not be greater than 1.75 m
+ppocr-v3,43,rule,ROOF CENTRE COLUMN ONLY,dMaxMm,15000,TaNKS UPi0 15m DIA Have ONE Centre column only
+ppocr-v3,43,rule,ROOF CENTRE COLUMN ONLY,value,1,TaNKS UPi0 15m DIA Have ONE Centre column only
+ppocr-v3,43,rule,ROOF GIRDER LENGTH,value,8500,GIRDER LENGTHS PREFERABLY Below 8-5m
+ppocr-v3,43,rule,ROOF RAFTER SPAN,value,7500,RAFTER LENGTH BETWEEN SUPPORIS RaFTers PREFERABLY BELOW 7.Sm
 ppocr-v3,46,rule,GANGWAY WIDTH,value,600,standard width of such gangways on a tank is 600 mm
 ppocr-v3,46,rule,TOE BOARD HEIGHT,value,75,toe board not less than 75 mm
 ppocr-v3,46,rule,STAIR INNER HANDRAIL CLEARANCE,value,200,stringer exceeds 200 mm
@@ -201,6 +211,12 @@ ppocr-v6,34,rule,OPEN TOP CURB ANGLE 1,tMaxMm,5,provided with a 60 x 60 x5 mm to
 ppocr-v6,34,rule,OPEN TOP CURB ANGLE 2,section,ISA 75X75X6,and with a 75x 75 x6 mm angle for shell greater than 5 mm
 ppocr-v6,34,rule,OPEN TOP CURB ANGLE 2,tMinMm,5,and with a 75x 75 x6 mm angle for shell greater than 5 mm
 ppocr-v6,34,rule,WIND GIRDER WALKWAY WIDTH,value,600,width not less than 0.6 m clear
+ppocr-v6,40,rule,ROOF RAFTER OUTER SPACING,value,2000,"in the outer ring, their centres shall not be more than 2 m"
+ppocr-v6,40,rule,ROOF RAFTER INNER SPACING,value,1750,inner rings shall not be greater than 1.75 m
+ppocr-v6,43,rule,ROOF CENTRE COLUMN ONLY,dMaxMm,15000,TANKS UPTO 15m DIA HAVE ONE BASE È TANK OUTER GIRDERS CENTRE COLUMN ONLY
+ppocr-v6,43,rule,ROOF CENTRE COLUMN ONLY,value,1,TANKS UPTO 15m DIA HAVE ONE BASE È TANK OUTER GIRDERS CENTRE COLUMN ONLY
+ppocr-v6,43,rule,ROOF GIRDER LENGTH,value,8500,GIRDER LENGTHS PREFERABLY BELOW 8-5m
+ppocr-v6,43,rule,ROOF RAFTER SPAN,value,7500,RAFTER LENGTH BETWEEN SUPPORTS RAFTERS PREFERABLY BELOW 7.5m
 ppocr-v6,46,rule,GANGWAY WIDTH,value,600,standard width of such gangways on a tank is 600 mm
 ppocr-v6,46,rule,HANDRAIL HEIGHT,value,1000,Handrailing of 1 m height
 ppocr-v6,46,rule,TOE BOARD HEIGHT,value,75,toe board not less than 75 mm

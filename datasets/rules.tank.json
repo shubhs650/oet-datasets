@@ -1,6 +1,6 @@
 {
  "name": "rules.tank",
- "version": "1.0.0",
+ "version": "1.1.0",
  "kind": "transcribed",
  "source": "Tank shell, wind girder and access rules. Source: IS 803:1976 'Code of practice for design, fabrication and erection of vertical mild steel cylindrical welded oil storage tanks' (first revision), Bureau of Indian Standards, as published by Public.Resource.Org; three readings of the scan (its text layer, PP-OCRv3, PP-OCRv6)",
  "sourceUrl": "https://law.resource.org/pub/in/bis/S03/is.803.1976.pdf",
@@ -10,7 +10,7 @@
   "mass": "kg",
   "length": "mm"
  },
- "note": "Rules from IS 803:1976 for the tank builder: minimum top curb angle by tank diameter (dMaxMm = upper bound of the band, empty = above the last), the wind girder section modulus rule Z = c x D^2 x H (cm3, D and H in m) and its limits, and platform, gangway and stair geometry. `section` = IS 808 angle label as in section.is. Rule text and clause in `basis`.",
+ "note": "Rules from IS 803:1976 for the tank builder: minimum top curb angle by tank diameter (dMaxMm = upper bound of the band, empty = above the last), the wind girder section modulus rule Z = c x D^2 x H (cm3, D and H in m) and its limits, supported cone roof rafter spacing, column and span guides (6.4.4, Fig. 9), and platform, gangway and stair geometry. `section` = IS 808 angle label as in section.is. Rule text and clause in `basis`.",
  "columns": [
   "key",
   "dMaxMm",
@@ -191,6 +191,71 @@
    "mm",
    "IS 803:1976 6.3.8.8: Minimum clear width of a girder used as a walkway; 3 of 3 readings agree",
    "[textlayer] width not less than 0.6 m clear; [ppocr-v3] width not less than 0.6 m clear; [ppocr-v6] width not less than 0.6 m clear",
+   "script:is803-ocr-consensus",
+   "2026-12-02"
+  ],
+  [
+   "ROOF RAFTER OUTER SPACING",
+   null,
+   null,
+   null,
+   2000,
+   null,
+   "mm",
+   "IS 803:1976 6.4.4 e: Supported cone roof: maximum rafter spacing in the outer ring, centres measured along the shell circumference; 3 of 3 readings agree",
+   "[textlayer] in the outer ring, their centres shall not be more than 2 m; [ppocr-v3] in the outer ring, their centres shall not be more than 2 m; [ppocr-v6] in the outer ring, their centres shall not be more than 2 m",
+   "script:is803-ocr-consensus",
+   "2026-12-02"
+  ],
+  [
+   "ROOF RAFTER INNER SPACING",
+   null,
+   null,
+   null,
+   1750,
+   null,
+   "mm",
+   "IS 803:1976 6.4.4 e: Supported cone roof: maximum rafter spacing on inner rings; 3 of 3 readings agree",
+   "[textlayer] inner rings shall not be greater than 1.75 m; [ppocr-v3] inner rings shall not be greater than 1.75 m; [ppocr-v6] inner rings shall not be greater than 1.75 m",
+   "script:is803-ocr-consensus",
+   "2026-12-02"
+  ],
+  [
+   "ROOF CENTRE COLUMN ONLY",
+   15000,
+   null,
+   null,
+   1,
+   null,
+   "count",
+   "IS 803:1976 Fig. 9 Note 1: Supported cone roof: tanks up to dMaxMm diameter have one centre column only (value = column count); 2 of 3 readings agree",
+   "[ppocr-v3] TaNKS UPi0 15m DIA Have ONE Centre column only; [ppocr-v6] TANKS UPTO 15m DIA HAVE ONE BASE È TANK OUTER GIRDERS CENTRE COLUMN ONLY",
+   "script:is803-ocr-consensus",
+   "2026-12-02"
+  ],
+  [
+   "ROOF GIRDER LENGTH",
+   null,
+   null,
+   null,
+   8500,
+   null,
+   "mm",
+   "IS 803:1976 Fig. 9 Note 3: Supported cone roof: girder lengths preferably below this, for economical design; 2 of 3 readings agree",
+   "[textlayer] GIRDER LENGTHS PREFERABLY BELOW 6.5m; [ppocr-v3] GIRDER LENGTHS PREFERABLY Below 8-5m; [ppocr-v6] GIRDER LENGTHS PREFERABLY BELOW 8-5m",
+   "script:is803-ocr-consensus",
+   "2026-12-02"
+  ],
+  [
+   "ROOF RAFTER SPAN",
+   null,
+   null,
+   null,
+   7500,
+   null,
+   "mm",
+   "IS 803:1976 Fig. 9 Note 4: Supported cone roof: rafter length between supports preferably below this, for economical design; 3 of 3 readings agree",
+   "[textlayer] RAFIER LENGTH BETWEEN SUPPORlS PREFERABLY BELOW 7.5~; [ppocr-v3] RAFTER LENGTH BETWEEN SUPPORIS RaFTers PREFERABLY BELOW 7.Sm; [ppocr-v6] RAFTER LENGTH BETWEEN SUPPORTS RAFTERS PREFERABLY BELOW 7.5m",
    "script:is803-ocr-consensus",
    "2026-12-02"
   ],

@@ -26,7 +26,7 @@ from collections import Counter, defaultdict
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-VERSION = "1.0.0"
+VERSIONS = {"rules.tank": "1.1.0", "preset.wind-girder": "1.0.0"}  # 1.1.0: supported cone roof rules
 CHECKED_ON = "2026-12-02"
 READINGS = ("textlayer", "ppocr-v3", "ppocr-v6")
 SMOOTH = 1.5  # cm3 (values are printed to 0.1, so second differences carry up to 0.4 of rounding): |second difference - mean of the neighbouring second differences|
@@ -49,6 +49,11 @@ RULES = {
     "WIND GIRDER MIN ANGLE": ("6.3.8.5", "section", "Smallest angle in or as a built-up stiffening ring"),
     "WIND GIRDER MIN PLATE THICKNESS": ("6.3.8.5", "mm", "Smallest plate thickness in formed or built-up stiffening rings"),
     "WIND GIRDER WALKWAY WIDTH": ("6.3.8.8", "mm", "Minimum clear width of a girder used as a walkway"),
+    "ROOF RAFTER OUTER SPACING": ("6.4.4 e", "mm", "Supported cone roof: maximum rafter spacing in the outer ring, centres measured along the shell circumference"),
+    "ROOF RAFTER INNER SPACING": ("6.4.4 e", "mm", "Supported cone roof: maximum rafter spacing on inner rings"),
+    "ROOF CENTRE COLUMN ONLY": ("Fig. 9 Note 1", "count", "Supported cone roof: tanks up to dMaxMm diameter have one centre column only (value = column count)"),
+    "ROOF GIRDER LENGTH": ("Fig. 9 Note 3", "mm", "Supported cone roof: girder lengths preferably below this, for economical design"),
+    "ROOF RAFTER SPAN": ("Fig. 9 Note 4", "mm", "Supported cone roof: rafter length between supports preferably below this, for economical design"),
     "GANGWAY WIDTH": ("7.7.1 d", "mm", "Standard platform and gangway width"),
     "HANDRAIL HEIGHT": ("7.7.1 e", "mm", "Handrail height on open sides of platforms and gangways"),
     "TOE BOARD HEIGHT": ("7.7.1 e", "mm", "Minimum toe board height"),
@@ -62,6 +67,7 @@ RULES = {
     "STAIR RAIL POST SPACING": ("7.7.2 k", "mm", "Maximum railing post spacing along the slope"),
 }
 RULE_FIELDS = ("dMaxMm", "tMaxMm", "tMinMm", "value", "section")
+DISSENT: list[str] = []  # kept rule values that one reading read differently (filled by build_rules)
 
 
 def read_obs(path: pathlib.Path) -> list[dict]:
@@ -114,6 +120,8 @@ def build_rules(obs: list[dict]) -> tuple[list[list], list[str]]:
             if n == 0:
                 ok = False
                 gaps.append(f"{key} {f}: readings {g[(key, f)]}")
+            elif len(set(g[(key, f)].values())) > 1:
+                DISSENT.append(f"{key} {f}: kept {v}; readings {g[(key, f)]}")
             vals[f], n_min = v, min(n_min, n)
         if not ok or not vals:
             continue
@@ -239,6 +247,7 @@ COMMON = {
 
 def build(obs_path: pathlib.Path) -> tuple[dict[str, dict], str]:
     obs = read_obs(obs_path)
+    DISSENT.clear()
     problems = captions(obs)
     if problems:
         raise ValueError("; ".join(problems))
@@ -246,17 +255,17 @@ def build(obs_path: pathlib.Path) -> tuple[dict[str, dict], str]:
     girders, girder_gaps, rough = build_girders(obs)
     files = {
         "rules.tank": {
-            "name": "rules.tank", "version": VERSION, "kind": "transcribed",
+            "name": "rules.tank", "version": VERSIONS["rules.tank"], "kind": "transcribed",
             "source": f"Tank shell, wind girder and access rules. Source: {SOURCE}", **COMMON,
             "note": "Rules from IS 803:1976 for the tank builder: minimum top curb angle by tank diameter "
                     "(dMaxMm = upper bound of the band, empty = above the last), the wind girder section modulus "
-                    "rule Z = c x D^2 x H (cm3, D and H in m) and its limits, and platform, gangway and stair "
-                    "geometry. `section` = IS 808 angle label as in section.is. Rule text and clause in `basis`.",
+                    "rule Z = c x D^2 x H (cm3, D and H in m) and its limits, supported cone roof rafter spacing, "
+                    "column and span guides (6.4.4, Fig. 9), and platform, gangway and stair geometry. `section` = IS 808 angle label as in section.is. Rule text and clause in `basis`.",
             "columns": ["key", *RULE_FIELDS, "unit", "basis", "srcValue", "verifiedBy", "verifiedOn"],
             "rows": rules,
         },
         "preset.wind-girder": {
-            "name": "preset.wind-girder", "version": VERSION, "kind": "transcribed",
+            "name": "preset.wind-girder", "version": VERSIONS["preset.wind-girder"], "kind": "transcribed",
             "source": f"Section modulus of wind girders (Table 7). Source: {SOURCE}", **COMMON,
             "note": "IS 803:1976 Table 7: section modulus (cm3) of typical wind girder sections including the "
                     "shell width of 6.3.8.3, for shell thickness 5 mm (zCm3Shell5) and 6 mm (zCm3Shell6). "
@@ -287,6 +296,7 @@ def review_md(files: dict[str, dict], gaps: list[str], rough: list[str]) -> str:
              "## Rows to look at", ""]
     look = [f"- {k}: one reading only, kept because the formed-plate series is smooth there." for k in single]
     look += [f"- {x}. Kept as printed; check the scan." for x in rough]
+    look += [f"- {x}: the majority reading is kept; check the scan." for x in DISSENT]
     z5, z6 = c.index("zCm3Shell5"), c.index("zCm3Shell6")
     look += [f"- {r[0]}: Z for a 6 mm shell ({r[z6]}) is below Z for a 5 mm shell ({r[z5]}); all readings agree, "
              "so this is as printed." for r in wg["rows"] if r[z5] is not None and r[z6] < r[z5]]

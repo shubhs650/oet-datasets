@@ -1,10 +1,10 @@
 # tank.is803 — provenance
 
-Two datasets for Tonnage's tank builder (M6), both 1.0.0, `kind: "transcribed"`:
+Two datasets for Tonnage's tank builder (M6) (`rules.tank` 1.1.0 adds the roof rules; `preset.wind-girder` 1.0.0), `kind: "transcribed"`:
 
 | dataset | rows | what | consumer |
 | --- | --- | --- | --- |
-| `rules.tank` | 24 | minimum top curb angle by tank diameter; wind girder section modulus rule Z = 0.059·D²·H (cm³, D and H in m), its design pressure, shell width (16 t), minimum angle and plate; open-top curb angle; gangway, handrail, toe board and stair geometry (width, tread, rise, angle, rail height, post spacing) | curb angle and wind girder defaults (M6.6), access geometry (M6.7) |
+| `rules.tank` (1.1.0) | 29 | minimum top curb angle by tank diameter; wind girder section modulus rule Z = 0.059·D²·H (cm³, D and H in m), its design pressure, shell width (16 t), minimum angle and plate; open-top curb angle; supported cone roof rafter spacing, single-centre-column limit, girder and rafter length guides (6.4.4 e, Fig. 9 notes); gangway, handrail, toe board and stair geometry (width, tread, rise, angle, rail height, post spacing) | curb angle and wind girder defaults (M6.6), access geometry (M6.7) |
 | `preset.wind-girder` | 57 | Table 7: section modulus of typical wind girders, details A top angle, B curb angle, C single angle, D two angles, E and F formed plate (by plate width b), for 5 and 6 mm shells | wind girder default: lightest row with Z ≥ required |
 
 Columns: `rules.tank` = key, dMaxMm (upper diameter of a band, empty above the last), tMaxMm / tMinMm (shell
@@ -17,9 +17,9 @@ verifiedOn.
 
 | id | reading | document | url | sha256 |
 | --- | --- | --- | --- | --- |
-| `is803` | 1 | IS 803:1976 "Code of practice for design, fabrication and erection of vertical mild steel cylindrical welded oil storage tanks" (first revision), Bureau of Indian Standards; scan with its own OCR text layer, pages 26–43 (PDF pages 30, 34–39, 47) | https://law.resource.org/pub/in/bis/S03/is.803.1976.pdf | `5eceddf48998904237f32d5a84514987ab773db6eab89120eef431340f0feb93` |
-| `is803ocr` | 2 | the same scan re-read by PaddleOCR PP-OCRv3 (rapidocr_onnxruntime 1.2.3), `input/is803-ocr.txt` | — | `9aa155da9ded4d11787c78999d500493110d2687586cbd38713da5ff548bd462` |
-| `is803ocr6` | 3 | the same scan re-read by PaddleOCR PP-OCRv6 small (rapidocr 3.10.0), `input/is803-ocr6.txt` | — | `15475484fc643a6aab13c7d6fceb8cc8f8b4c4455335a42cab394fef2487a966` |
+| `is803` | 1 | IS 803:1976 "Code of practice for design, fabrication and erection of vertical mild steel cylindrical welded oil storage tanks" (first revision), Bureau of Indian Standards; scan with its own OCR text layer, pages 26–43 (PDF pages 30, 34–39, 41, 44, 47) | https://law.resource.org/pub/in/bis/S03/is.803.1976.pdf | `5eceddf48998904237f32d5a84514987ab773db6eab89120eef431340f0feb93` |
+| `is803ocr` | 2 | the same scan re-read by PaddleOCR PP-OCRv3 (rapidocr_onnxruntime 1.2.3), `input/is803-ocr.txt` | — | `fc6ec4c6834db8156daf30fc8fc733d45f6179589d1097d8040d69bf30fb73ed` |
+| `is803ocr6` | 3 | the same scan re-read by PaddleOCR PP-OCRv6 small (rapidocr 3.10.0), `input/is803-ocr6.txt` | — | `f6f8c8caf342ffcef8b5cc492aa8dc39d5054b327a1688818caa341a568917ca` |
 
 Retrieved 2026-12-01 from Public.Resource.Org ("Disclosure to Promote the Right To Information"), the same
 publisher as IS 808:1989 for `section.is`. The PDF is not redistributed here: download it to

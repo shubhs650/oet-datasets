@@ -250,6 +250,87 @@
 38	b = 1 150 2 5663
 38	b 1 200 2 737.4
 38	35
+# gutter 40 1.0000
+40	IS : 803 - 1976
+40	ed that the sum ofthe maximum static stresses shall not exceed the permissible
+40	stresses given in IS : 800-1962*.
+40	6.4.4 Supported Cone Roofs - The design of supported cone roof shall con-
+40	form to the following:
+40	a) Roof plates shall be welded on the top side with continuous full.
+40	fillet welds on all seams. The size of the roof-to-top angle weld
+40	shall be 5 mm or smaller if so specified by the purchaser.
+40	b) The slope of the roof shall be 1 in 16 or greater as specified by the
+40	purchaser. If the rafters are set directly on chord girders producing
+40	slightly varying rafter slopes, the slope of the flattest rafter shall
+40	conform to the specified or ordered roof slope.
+40	Main supporting members, including those supporting the rafters,
+40	may be rolled or fabricated section or trusses, with or without
+40	supporting columns. Although these members may be in contact
+40	with the roof plates, the compression fange of a member or the top
+40	chord of a truss shall be considered to receive no lateral support
+40	from the roof plates and shall be laterally braced, if necessary, by
+40	other acceptable methods.
+40	d) Structural members, serving as rafters, may be rolled or fabricated
+40	sections. Rafters in direct contact with the roof plates applying
+40	thc loading to the rafters may be considered to receive adequate
+40	compression flanges of the rafters, with the following exceptions:
+40	(1) Trusses and opcn-web joists used as rafters,
+40	(2) Rafters having a nominal depth greater than 375 mm, and
+40	(3) Rafters liaving a slope greater than 1 in 6.
+40	c) Rafters shall be spaced so that, in the outer ring, their centres shall
+40	not be more than 2 m measured along the circumference of the
+40	tank. Spacing on inner rings shall not be greater than l.75 m.
+40	When specified by the purchaser for tanks located in areas subject
+40	to earthquake, 20 mm diameter tie rods (or equivalent) shall be
+40	placed between the rafters in the outer rings. Thesc tie rods may
+40	be omitted if I or H sections are used as rafters.
+40	f) Roof columns shall be made from structural shapes or pipes or
+40	tank bottom.
+40	*Codc of practicc for usc of structural stcel in general building construction (reuised).
+40	37
+# gutter 43 0.6746
+43	IS : 803 - 1976
+43	Base e Tank Base E Tank Base Tanx
+43	Crown -MaiN GIRDERS
+43	Plate RaFters
+43	GIRDERS - INNER
+43	RafteRs
+43	LRAFTER LTERTIARY RAFTERS Outer rafters
+43	6m TO 12.5m DIA TANKS 12.5m rO 15m D1A TANKS: 15m TO 20m DIA TANKS
+43	BaSe e TanK
+43	Base E TanK Base e TanK
+43	-OuTEr
+43	INNER GIRDERS INNER
+43	RafTers INNER GIRDERS
+43	RAFTERS
+43	GIRDERS
+43	MID
+43	uTer RAFTeRs
+43	RAFTeRs
+43	OuTer
+43	RAFTERs
+43	20 m TO 25m DIA 25m TO 30m DIA 30m TO 32-5m DiA
+43	TanKs TanKs Tans
+43	NOTE 1-TaNKS UPi0 15m DIA Have ONE
+43	Centre column only.
+43	BaSe g TanK OUTER GIRDERs
+43	NOTe 2-ALL OTheR LaYOUTS PROVIde
+43	INNER GIRDERS FOR OnE CENTrE COLuMN ANd
+43	INNER RAFTERS OUTER COLUMNS AT ALL CORNERS
+43	OF POlYgON.
+43	MID RAFTERS NOTE 3- GIRDER LENGTHS PREFERABLY
+43	Below 8-5m FOr Economical
+43	Design.
+43	-OUTER NOTE &-RAFTER LENGTH BETWEEN SUPPORIS
+43	RaFTers
+43	PREFERABLY BELOW 7.Sm -FOR
+43	ECONOMICAL DESIGN.
+43	NOTE 5 -LAYOUT FOR LARGER AND INTER-
+43	32.5m TO 35m DIA MEdIATE DIAMETERS MAY BE DEVE-
+43	TAnKS LoPed Using Ihese GuiDe Lines
+43	FIG. 9 RECOMMENDED LAYOUT OF COLUMNS FOR NORMAL
+43	SIZE TANKS
+43	40
 # gutter 46 1.0000
 46	IS : 803 - 1976
 46	shall be capable of withstanding a load of 882 N (90 kgf) applied
