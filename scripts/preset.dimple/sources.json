@@ -1,0 +1,77 @@
+{
+ "dataset": "preset.dimple",
+ "retrieved": "2026-12-02",
+ "note": "Snapshots are not redistributed. Download each URL to <sources-dir>/<file>; extract.py refuses a file whose sha256 differs. Web pages change, so a re-download may not match: use the snapshot set the maintainer keeps, or refresh sources.json and observations.csv together in one PR.",
+ "sources": [
+  {
+   "id": "mueller",
+   "publisher": "Paul Mueller Company",
+   "title": "Paul Mueller Company, 'All about Temp-Plate heat transfer products' brochure: materials, metal thicknesses and design pressures (double embossed, single embossed, dimpled type; gauges with mm) and the double-embossed weight chart; 'Stamped Dimple Jacket Heat Transfer Surface' web page (material thickness)",
+   "license": "Public product literature; factual values extracted with attribution",
+   "files": [
+    {
+     "file": "mueller-temp-plate-brochure.pdf",
+     "url": "https://www.paulmueller.com/hubfs/Textiles/Downloads/Paul-Mueller-Company-Temp-Plate-Brochure.pdf",
+     "sha256": "e2987d62e408bee7b7c375175b620767e21e42ac1edb3124d9960e8ad27f44ed"
+    },
+    {
+     "file": "mueller-stamped-dimple-jacket.html",
+     "url": "https://en.paulmueller.com/tank-components/heat-transfer-surfaces/stamped-dimple-jacket-heat-transfer-surface/",
+     "sha256": "9eab1ccbe59898ee19bced2917cdc96df3f8828b5e0e768e41a991d433718f11"
+    }
+   ]
+  },
+  {
+   "id": "dci",
+   "publisher": "DCI, Inc.",
+   "title": "DCI, Inc. technical data sheet X-7258-0 'Heat Transfer Surface Designs' (04/05/2007): plug welded and laser welded (inflated) dimple jacket gauges",
+   "license": "Public product literature; factual values extracted with attribution",
+   "files": [
+    {
+     "file": "dci-x-7258-0-heat-transfer-design-tds.pdf",
+     "url": "https://www.dciinc.com/wp-content/uploads/2018/12/X-7258-0_DCI_Heat_Transfer_Design_TDS.pdf",
+     "sha256": "d68600bdd7b564cc69a58040acedd898acb56d5467ee8bca8eb6f9e8c6390228"
+    }
+   ]
+  },
+  {
+   "id": "holloway",
+   "publisher": "Holloway America",
+   "title": "Holloway America, 'Dimple Heat Transfer Shells' web page: dimple jacket gauges",
+   "license": "Public product literature; factual values extracted with attribution",
+   "files": [
+    {
+     "file": "holloway-dimple-heat-transfer-surfaces.html",
+     "url": "https://www.hollowayamerica.com/tank-components/dimple-heat-transfer-surfaces/",
+     "sha256": "71c353f6f02fe2338bbc91177486909b71bee8cf35b99a7247abbbc3a726fa5b"
+    }
+   ]
+  },
+  {
+   "id": "deltat",
+   "publisher": "Delta T Thermal Solutions",
+   "title": "Delta T Thermal Solutions, PLATECOIL Advantages Guide: 'PLATECOIL Connections and Gauges', standard gauge in. (mm)",
+   "license": "Public product literature; factual values extracted with attribution",
+   "files": [
+    {
+     "file": "deltat-platecoil-advantages-guide.pdf",
+     "url": "https://deltatthermal.com/wp-content/uploads/2023/05/PLATECOIL-Advantages-Guide-3.pdf",
+     "sha256": "c5ccf17317b72525f49b86d845f566edc9e26e063c48e8fb8050de1bf7a9fc17"
+    }
+   ]
+  },
+  {
+   "id": "wikipedia",
+   "publisher": "Wikipedia",
+   "title": "Wikipedia, 'Sheet metal', table 'Standard sheet metal gauges': Manufacturers' Standard Gauge for sheet steel and stainless steel columns",
+   "license": "CC BY-SA 4.0 (factual values extracted with attribution)",
+   "files": [
+    {
+     "file": "wikipedia-sheet-metal.html",
+     "url": "https://en.wikipedia.org/wiki/Sheet_metal",
+     "sha256": "7cc5ac66e009ac781f4b32aa6848c17155dff79d967a4909494cad378c6dea50"
+    }
+   ]
+  }
+ ]
+}
