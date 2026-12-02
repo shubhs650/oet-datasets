@@ -1,0 +1,31 @@
+{
+  "id": "builtin.ring-girder",
+  "name": "Ring girder support",
+  "version": "1.0.0",
+  "scope": "builtin",
+  "category": "support",
+  "tags": ["support", "ring-girder"],
+  "note": "Ring girder (ring support) for a vertical vessel carried on a steel structure: a top and a bottom ring plate of radial width b beyond the shell OD, joined by vertical gussets of height h (clear between the rings) at most s_g apart on the outer edge (count rounded up to a multiple of 4; enter n_g to fix it), and, with web = 1, an outer web plate closing a box girder. Weld metal, shims and holding-down bolts are not included. Approximate defaults with no published source; enter your design's sizes or install a pack.",
+  "inputs": [
+    { "name": "D", "unit": "mm", "default": 2000, "binding": "shell.OD", "$source": "shell OD (binding); default used only without a shell" },
+    { "name": "b", "unit": "mm", "default": 250, "$source": "Tonnage default, no public source (review)" },
+    { "name": "h", "unit": "mm", "default": 300, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_r", "unit": "mm", "default": 20, "$source": "Tonnage default, no public source (review)" },
+    { "name": "t_g", "unit": "mm", "default": 12, "$source": "Tonnage default, no public source (review)" },
+    { "name": "s_g", "unit": "mm", "default": 600, "$source": "Tonnage default, no public source (review)" },
+    { "name": "n_g", "unit": "count", "default": 0, "$source": "0 = count from the spacing s_g; an entered count wins" },
+    { "name": "web", "unit": "count", "default": 0, "$source": "0 = open girder (rings and gussets), 1 = box girder with an outer web (review)" },
+    { "name": "t_w", "unit": "mm", "default": 12, "$source": "Tonnage default, no public source (review); used only with web = 1" }
+  ],
+  "primitives": [
+    { "id": "ring", "kind": "annulus", "form": "plate", "qty": 2,
+      "note": "top and bottom ring plates, shell OD to OD + 2·b",
+      "params": { "od": "D + 2*b", "id": "D", "t": "t_r" } },
+    { "id": "gusset", "kind": "plate-rect", "form": "plate", "qty": "if(n_g > 0, n_g, 4*ceil(PI*(D + 2*b)/(4*s_g)))",
+      "note": "gussets between the rings, radial width b (less the web), height h",
+      "params": { "w": "b - web*t_w", "h": "h", "t": "t_g" } },
+    { "id": "web", "kind": "cylinder", "form": "plate", "qty": "web",
+      "note": "outer web of a box girder, outside diameter D + 2·b, height h",
+      "params": { "d": "D + 2*b", "basis": "OD", "L": "h", "t": "t_w" } }
+  ]
+}

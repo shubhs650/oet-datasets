@@ -56,7 +56,7 @@ class Generated(unittest.TestCase):
 
     def test_one_template_per_part(self):
         self.assertEqual([t.name for t in TEMPLATES], [p.name for p in PARTS])
-        self.assertEqual(len(PARTS), 18)
+        self.assertEqual(len(PARTS), 19)
 
     def test_every_default_has_a_stated_source(self):
         for t in TEMPLATES:
